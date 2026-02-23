@@ -1,0 +1,283 @@
+{
+  "meta": {
+    "version": "v0.1",
+    "source": "standard_src",
+    "file": "role_fit_sourcefield_pattern_to_itemid_rules_v0_1.json"
+  },
+  "sheets": [
+    "evidence_rules_examples"
+  ],
+  "rows": 30,
+  "data": [
+    {
+      "source_field": "skill_trainings",
+      "pattern_or_alias": "(?i)\\bSPIN\\b",
+      "item_id": "A_COMMS",
+      "dimension": "A",
+      "evidence_text_template": "SPINを用いたヒアリング/合意形成の実践（例：{pattern}研修/運用）。",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "source_field": "skill_trainings",
+      "pattern_or_alias": "(?i)\\bBANT\\b",
+      "item_id": "S_CUSTOMER",
+      "dimension": "S",
+      "evidence_text_template": "BANTで要件確認/案件評価を行った経験（例：{pattern}）。",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "source_field": "skill_trainings",
+      "pattern_or_alias": "(?i)\\bMEDDICC?\\b",
+      "item_id": "A_DECIDE",
+      "dimension": "A",
+      "evidence_text_template": "MEDDIC(C)で意思決定プロセス/案件管理を行った経験。",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "source_field": "skill_trainings",
+      "pattern_or_alias": "(?i)\\bChallenger\\b",
+      "item_id": "A_STAKE",
+      "dimension": "A",
+      "evidence_text_template": "Challenger型提案でステークホルダーを動かした経験。",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "source_field": "skill_trainings",
+      "pattern_or_alias": "(?i)\\bNegotiation\\b|交渉|ネゴ",
+      "item_id": "C_CONFLICT",
+      "dimension": "CAPS",
+      "evidence_text_template": "交渉/対立状況で合意形成を行った具体例。",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "source_field": "skill_trainings",
+      "pattern_or_alias": "(?i)\\bScrum\\b|スクラム",
+      "item_id": "S_PROCESS",
+      "dimension": "S",
+      "evidence_text_template": "Scrumでのプロセス運用（スプリント/レビュー/レトロ）経験。",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "source_field": "skill_trainings",
+      "pattern_or_alias": "(?i)\\bKanban\\b|カンバン",
+      "item_id": "S_PROCESS",
+      "dimension": "S",
+      "evidence_text_template": "Kanbanでのフロー管理/ボトルネック改善経験。",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "source_field": "skill_trainings",
+      "pattern_or_alias": "(?i)\\bPRD\\b|要件定義",
+      "item_id": "S_DOC",
+      "dimension": "S",
+      "evidence_text_template": "PRD/要件定義書の作成・更新の実績。",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "source_field": "skill_trainings",
+      "pattern_or_alias": "(?i)\\bOKR\\b",
+      "item_id": "A_PLAN",
+      "dimension": "A",
+      "evidence_text_template": "OKR設計・運用で計画/指標を管理した経験。",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "source_field": "tools",
+      "pattern_or_alias": "(?i)\\bSQL\\b",
+      "item_id": "S_ANALYTICS",
+      "dimension": "S",
+      "evidence_text_template": "SQLで分析/抽出を行った成果（例：クエリ/指標改善）。",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "source_field": "tools",
+      "pattern_or_alias": "(?i)\\bTableau\\b|\\bPower\\s?BI\\b|Looker",
+      "item_id": "S_ANALYTICS",
+      "dimension": "S",
+      "evidence_text_template": "BIツールでダッシュボード/可視化を構築した経験。",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "source_field": "tools",
+      "pattern_or_alias": "(?i)\\bExcel\\b|\\bSheets\\b",
+      "item_id": "S_ANALYTICS",
+      "dimension": "S",
+      "evidence_text_template": "表計算/分析（ピボット/関数）で意思決定を支援した経験。",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "source_field": "certifications",
+      "pattern_or_alias": "(?i)\\bGoogle Analytics\\b|\\bGA4\\b",
+      "item_id": "K_DATA",
+      "dimension": "K",
+      "evidence_text_template": "計測/指標の理解（GA/GA4）を用いた分析経験。",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "source_field": "certifications",
+      "pattern_or_alias": "(?i)\\bAWS\\b|Solutions Architect|SysOps",
+      "item_id": "K_TECH",
+      "dimension": "K",
+      "evidence_text_template": "クラウド基礎（AWS等）の理解/設計経験。",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "source_field": "certifications",
+      "pattern_or_alias": "(?i)\\bKubernetes\\b|K8s",
+      "item_id": "S_TOOL",
+      "dimension": "S",
+      "evidence_text_template": "Kubernetes運用/デプロイ等の実務経験。",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "source_field": "certifications",
+      "pattern_or_alias": "(?i)\\bITIL\\b",
+      "item_id": "S_PROCESS",
+      "dimension": "S",
+      "evidence_text_template": "ITILに基づく運用プロセス設計/運用経験。",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "source_field": "certifications",
+      "pattern_or_alias": "(?i)\\bPMP\\b",
+      "item_id": "A_PLAN",
+      "dimension": "A",
+      "evidence_text_template": "PMP相当の計画/進行管理の知識・運用経験。",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "source_field": "certifications",
+      "pattern_or_alias": "(?i)\\bISO\\s?27001\\b|\\bISMS\\b",
+      "item_id": "H_COMPLIANCE",
+      "dimension": "H",
+      "evidence_text_template": "ISMS/ISO27001に基づく統制/運用経験。",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "source_field": "certifications",
+      "pattern_or_alias": "(?i)\\bCISSP\\b|\\bCEH\\b",
+      "item_id": "K_SEC",
+      "dimension": "K",
+      "evidence_text_template": "セキュリティ資格に基づく原則理解/実務適用。",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "source_field": "experience_text",
+      "pattern_or_alias": "監査|audit|SOX|内部統制",
+      "item_id": "K_GOV",
+      "dimension": "K",
+      "evidence_text_template": "監査/内部統制対応の経験（役割・成果）。",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "source_field": "experience_text",
+      "pattern_or_alias": "リスク評価|incident|インシデント",
+      "item_id": "S_RISKCTRL",
+      "dimension": "S",
+      "evidence_text_template": "インシデント対応/再発防止の具体的実績。",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "source_field": "experience_text",
+      "pattern_or_alias": "規程|ポリシー|policy",
+      "item_id": "H_COMPLIANCE",
+      "dimension": "H",
+      "evidence_text_template": "規程/ポリシー遵守と運用の具体例。",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "source_field": "work_habits",
+      "pattern_or_alias": "期限|締切|納期",
+      "item_id": "H_TIME",
+      "dimension": "H",
+      "evidence_text_template": "締切/納期の管理（優先順位付け/リスケ）具体例。",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "source_field": "work_habits",
+      "pattern_or_alias": "振り返り|レトロ|postmortem|KPT",
+      "item_id": "H_FEEDBACK",
+      "dimension": "H",
+      "evidence_text_template": "振り返り/改善サイクルの運用実績。",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "source_field": "behavioral_examples",
+      "pattern_or_alias": "高圧|炎上|障害対応|クレーム",
+      "item_id": "C_STRESS",
+      "dimension": "CAPS",
+      "evidence_text_template": "高圧状況で安定して対応した事例（状況→行動→結果）。",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "source_field": "behavioral_examples",
+      "pattern_or_alias": "対立|衝突|揉め",
+      "item_id": "C_CONFLICT",
+      "dimension": "CAPS",
+      "evidence_text_template": "対立状況での合意形成事例。",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "source_field": "behavioral_examples",
+      "pattern_or_alias": "曖昧|不明確|手探り",
+      "item_id": "C_AMBIG",
+      "dimension": "CAPS",
+      "evidence_text_template": "曖昧状況で仮説検証し前進した事例。",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "source_field": "behavioral_examples",
+      "pattern_or_alias": "変更|仕様変更|変更多発",
+      "item_id": "C_CHANGE",
+      "dimension": "CAPS",
+      "evidence_text_template": "変更が多い状況で影響評価/再計画した事例。",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "source_field": "behavioral_examples",
+      "pattern_or_alias": "否定|ダメ出し|批判",
+      "item_id": "C_FEEDBACK",
+      "dimension": "CAPS",
+      "evidence_text_template": "否定的フィードバックを改善に転換した事例。",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "source_field": "behavioral_examples",
+      "pattern_or_alias": "倫理|コンプラ|グレー",
+      "item_id": "C_ETHICS",
+      "dimension": "CAPS",
+      "evidence_text_template": "グレー案件で原則に基づき判断した事例。",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    }
+  ]
+}

@@ -1,4 +1,5 @@
 const DEFAULT_TAXONOMY_URL = "/apps/role_fit/data/json/role_fit_taxonomy_v0_2.json";
+const DEFAULT_JOB_FAMILY_STANDARDS_URL = "/apps/role_fit/data/json/job_family_standards_v0_1.json";
 const DEFAULT_JOB_MODELS_URL = "/apps/role_fit/data/json/job_models_v0_2.json";
 
 const DEFAULT_CONTEXT_MAP_URL = "/apps/role_fit/data/json/company_job_context_map_v0_1.json";
@@ -114,6 +115,18 @@ function __rf_normJobModelsShape(j){
   }
 }
 
+
+export async function loadJobFamilyStandards(url = DEFAULT_JOB_FAMILY_STANDARDS_URL){
+  try{
+    const data = await fetchJson(url);
+    if (!data) throw new Error("empty job_family_standards json");
+    return data;
+  }catch(e){
+    console.error("[DATA_LOADER] loadJobFamilyStandards failed:", e);
+    throw e;
+  }
+}
+
 export async function loadJobModels(arg){
   // allow passing url or {url}
   let url = (typeof DEFAULT_JOB_MODELS_URL !== "undefined")
@@ -170,6 +183,33 @@ export async function loadContextMap(url = DEFAULT_CONTEXT_MAP_URL){
     return data;
   }catch(e){
     console.error("[DATA_LOADER] loadContextMap failed:", e);
+    throw e;
+  }
+}
+
+
+// ---- ROLE_FIT standard lib (v0.1) ----
+const DEFAULT_STANDARD_LIB_URL = "/apps/role_fit/data/json/role_fit_standard_lib_v0_1.json";
+const DEFAULT_STANDARD_ROLE_INDEX_URL = "/apps/role_fit/data/json/role_fit_standard_role_index_v0_1.json";
+
+export async function loadStandardLib(url = DEFAULT_STANDARD_LIB_URL){
+  try{
+    const data = await fetchJson(url);
+    if (!data) throw new Error("empty standard_lib json");
+    return data;
+  }catch(e){
+    console.error("[DATA_LOADER] loadStandardLib failed:", e);
+    throw e;
+  }
+}
+
+export async function loadStandardRoleIndex(url = DEFAULT_STANDARD_ROLE_INDEX_URL){
+  try{
+    const data = await fetchJson(url);
+    if (!data) throw new Error("empty standard_role_index json");
+    return data;
+  }catch(e){
+    console.error("[DATA_LOADER] loadStandardRoleIndex failed:", e);
     throw e;
   }
 }

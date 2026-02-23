@@ -52,3 +52,29 @@ apps/role_fit/admin/standards_snapshot_*.json
 
 # ---- ROLE_FIT: backups (do not commit) ----
 apps/role_fit/data/json/*.bak*.json
+
+# --- local env / editor ---
+.venv/
+.vscode/
+
+# --- local source tables (do NOT commit) ---
+*.xlsx
+*.xls
+*.docx
+
+# role_fit standard source folder (keep compiled json only)
+apps/role_fit/standard_src/
+
+# ---- local env ----
+.venv/
+.vscode/
+
+# ---- role_fit standard source files (do NOT commit) ----
+apps/role_fit/standard_src/
+
+# ---- spreadsheets/docs (source only) ----
+*.xlsx
+*.docx
+
+# role_fit admin generated artifacts
+apps/role_fit/admin/model_standard_audit_v0_1.json

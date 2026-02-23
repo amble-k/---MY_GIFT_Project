@@ -6,8 +6,8 @@ function die(msg){
 }
 function ok(msg){ console.log("[OK]", msg); }
 
-const taxPath = "apps/role_fit/data/json/role_fit_taxonomy_v0_1.json";
-const jmPath  = "apps/role_fit/data/json/job_models_v0_1.json";
+const taxPath = "apps/role_fit/data/json/role_fit_taxonomy_v0_2.json";
+const jmPath  = "apps/role_fit/data/json/job_models_v0_2.json";
 const polPath = "apps/role_fit/data/json/policy_v0_1.json";
 
 const TAX = JSON.parse(fs.readFileSync(taxPath, "utf-8"));

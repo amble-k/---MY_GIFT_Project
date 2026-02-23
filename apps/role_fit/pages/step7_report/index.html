@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ROLE FIT · Step7 报告</title>
+  <style>
+    :root{--bg:#f6f7fb;--card:#fff;--text:#0e1220;--muted:rgba(14,18,32,.6);--line:rgba(14,18,32,.10);}
+    body{margin:0;background:var(--bg);font-family:-apple-system,BlinkMacSystemFont,"Noto Sans JP","Hiragino Sans","PingFang SC","Microsoft YaHei",sans-serif;color:var(--text);}
+    .wrap{max-width:980px;margin:0 auto;padding:18px;}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 6px 18px rgba(14,18,32,.05);}
+    h1{margin:0 0 10px 0;font-size:18px;}
+    .sub{font-size:12px;color:var(--muted);line-height:1.6;margin-bottom:12px;}
+    .btn,.btn2{border:none;border-radius:12px;padding:10px 12px;font-size:14px;cursor:pointer;}
+    .btn{background:#111827;color:#fff;}
+    .btn2{background:rgba(14,18,32,.06);color:#111827;}
+    .rowbtn{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end;margin-top:14px;}
+    .mini{font-size:12px;color:var(--muted);}
+    pre{white-space:pre-wrap;word-break:break-word;background:rgba(14,18,32,.04);border:1px solid var(--line);border-radius:12px;padding:12px;font-size:12px;line-height:1.5;}
+    .box{border:1px solid rgba(14,18,32,.10);border-radius:14px;padding:12px;background:rgba(255,255,255,.75);}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="card">
+      <h1>Step7 · 岗位胜任度报告</h1>
+      <div class="sub">
+        读取 Step1~6 的结果，输出给用户看的“可解释报告 + 可验证证据链 + 下一步行动”。（v0.1）
+      </div>
+
+      <div class="box" style="margin-bottom:12px;">
+        <div style="font-weight:900;margin-bottom:6px;">报告正文</div>
+        <div id="reportBox" style="color:rgba(14,18,32,.78);line-height:1.75;font-size:14px;">（生成中）</div>
+      </div>
+
+      <div class="box" style="margin-bottom:12px;">
+        <div style="font-weight:900;margin-bottom:6px;">下一步行动</div>
+        <div id="actionsBox" style="color:rgba(14,18,32,.78);line-height:1.75;font-size:14px;">（生成中）</div>
+      </div>
+
+      <div class="box">
+        <div style="font-weight:900;margin-bottom:6px;">调试数据（Raw）</div>
+        <pre id="rawBox"></pre>
+      </div>
+
+      <div class="rowbtn">
+        <div class="mini" style="margin-right:auto;">如为空：请先完成 Step1~6。</div>
+        <button class="btn2" id="backBtn" type="button">← 返回 Step6</button>
+      </div>
+    </section>
+  </div>
+
+  <script type="module">
+    document.getElementById("backBtn").addEventListener("click", ()=> {
+      location.href = "/apps/role_fit/pages/step6_eval/index.html";
+    });
+  </script>
+
+  <script type="module" src="./step7_report.js"></script>
+</body>
+</html>

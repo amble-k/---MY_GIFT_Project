@@ -2,7 +2,10 @@
   "meta": {
     "version": "0.2",
     "ts": 1771044191056,
-    "key": "role_fit_options"
+    "key": "role_fit_options",
+    "company_categories_version": "v0.3",
+    "company_categories_ts": 1771735373360,
+    "cc_synced_from_ctx_ts": 1771736379027
   },
   "company_categories": [
     {
@@ -44,6 +47,70 @@
     {
       "key": "other",
       "label": "其他"
+    },
+    {
+      "key": "sier",
+      "label": "SIer/系统集成"
+    },
+    {
+      "key": "software_vendor",
+      "label": "软件厂商（B2B）"
+    },
+    {
+      "key": "fintech",
+      "label": "FinTech"
+    },
+    {
+      "key": "automotive",
+      "label": "汽车/出行"
+    },
+    {
+      "key": "electronics",
+      "label": "电子/半导体/硬件"
+    },
+    {
+      "key": "telecom",
+      "label": "通信运营商"
+    },
+    {
+      "key": "ecommerce",
+      "label": "电商"
+    },
+    {
+      "key": "logistics",
+      "label": "物流/仓储/供应链"
+    },
+    {
+      "key": "pharma",
+      "label": "医药/生物"
+    },
+    {
+      "key": "media",
+      "label": "媒体/内容/广告"
+    },
+    {
+      "key": "real_estate",
+      "label": "地产/物业"
+    },
+    {
+      "key": "construction",
+      "label": "建筑/工程"
+    },
+    {
+      "key": "energy",
+      "label": "能源/公用事业"
+    },
+    {
+      "key": "government",
+      "label": "政府/公共机构"
+    },
+    {
+      "key": "ngo",
+      "label": "非营利/公益组织"
+    },
+    {
+      "key": "enterprise",
+      "label": "大型企业（综合集团）"
     }
   ],
   "job_families": [

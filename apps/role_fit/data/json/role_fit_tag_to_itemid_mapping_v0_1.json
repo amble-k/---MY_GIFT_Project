@@ -1,0 +1,373 @@
+{
+  "meta": {
+    "version": "v0.1",
+    "source": "standard_src",
+    "file": "role_fit_tag_to_itemid_mapping_v0_1.json"
+  },
+  "sheets": [
+    "tag_map_examples"
+  ],
+  "rows": 40,
+  "data": [
+    {
+      "tag_key": "req_definition",
+      "item_id": "K_REQ",
+      "dimension": "K",
+      "weight_optional": 1,
+      "note_optional": "Requirement definition / scope",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "domain_knowledge",
+      "item_id": "K_DOMAIN",
+      "dimension": "K",
+      "weight_optional": 1,
+      "note_optional": "Industry/domain knowledge",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "governance_audit",
+      "item_id": "K_GOV",
+      "dimension": "K",
+      "weight_optional": 1,
+      "note_optional": "Governance/audit literacy",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "risk_management",
+      "item_id": "K_RISK",
+      "dimension": "K",
+      "weight_optional": 1,
+      "note_optional": "Risk knowledge",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "data_metrics",
+      "item_id": "K_DATA",
+      "dimension": "K",
+      "weight_optional": 1,
+      "note_optional": "Metrics and data interpretation",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "system_design_basics",
+      "item_id": "K_TECH",
+      "dimension": "K",
+      "weight_optional": 1,
+      "note_optional": "System/product technical basics",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "security_basics",
+      "item_id": "K_SEC",
+      "dimension": "K",
+      "weight_optional": 1,
+      "note_optional": "Security fundamentals",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "finance_basics",
+      "item_id": "K_FIN",
+      "dimension": "K",
+      "weight_optional": 1,
+      "note_optional": "Finance fundamentals",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "structured_thinking",
+      "item_id": "A_STRUCT",
+      "dimension": "A",
+      "weight_optional": 1,
+      "note_optional": "MECE / hypothesis tree",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "root_cause",
+      "item_id": "A_PROB",
+      "dimension": "A",
+      "weight_optional": 1,
+      "note_optional": "Problem finding & RCA",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "decision_making",
+      "item_id": "A_DECIDE",
+      "dimension": "A",
+      "weight_optional": 1,
+      "note_optional": "Trade-off decisions",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "cross_team_alignment",
+      "item_id": "A_COMMS",
+      "dimension": "A",
+      "weight_optional": 1,
+      "note_optional": "Cross-functional alignment",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "planning_roadmap",
+      "item_id": "A_PLAN",
+      "dimension": "A",
+      "weight_optional": 1,
+      "note_optional": "Roadmap/planning",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "learning_agility",
+      "item_id": "A_LEARN",
+      "dimension": "A",
+      "weight_optional": 1,
+      "note_optional": "Learning agility",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "systems_thinking",
+      "item_id": "A_SYSTEM",
+      "dimension": "A",
+      "weight_optional": 1,
+      "note_optional": "System thinking",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "stakeholder_mgmt",
+      "item_id": "A_STAKE",
+      "dimension": "A",
+      "weight_optional": 1,
+      "note_optional": "Stakeholder management",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "tooling",
+      "item_id": "S_TOOL",
+      "dimension": "S",
+      "weight_optional": 1,
+      "note_optional": "Role tools (Jira/GA/Excel etc)",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "documentation",
+      "item_id": "S_DOC",
+      "dimension": "S",
+      "weight_optional": 1,
+      "note_optional": "PRD/spec/report docs",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "execution_delivery",
+      "item_id": "S_EXEC",
+      "dimension": "S",
+      "weight_optional": 1,
+      "note_optional": "Execution & delivery",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "analytics_sql_bi",
+      "item_id": "S_ANALYTICS",
+      "dimension": "S",
+      "weight_optional": 1,
+      "note_optional": "Analytics/SQL/BI",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "process_standardize",
+      "item_id": "S_PROCESS",
+      "dimension": "S",
+      "weight_optional": 1,
+      "note_optional": "Process ops/standardization",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "quality_assurance",
+      "item_id": "S_QUALITY",
+      "dimension": "S",
+      "weight_optional": 1,
+      "note_optional": "Quality assurance",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "customer_solution",
+      "item_id": "S_CUSTOMER",
+      "dimension": "S",
+      "weight_optional": 1,
+      "note_optional": "Customer understanding & proposal",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "risk_control",
+      "item_id": "S_RISKCTRL",
+      "dimension": "S",
+      "weight_optional": 1,
+      "note_optional": "Risk control execution",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "ownership",
+      "item_id": "H_OWN",
+      "dimension": "H",
+      "weight_optional": 1,
+      "note_optional": "Ownership habit",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "time_management",
+      "item_id": "H_TIME",
+      "dimension": "H",
+      "weight_optional": 1,
+      "note_optional": "Time management",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "feedback_iteration",
+      "item_id": "H_FEEDBACK",
+      "dimension": "H",
+      "weight_optional": 1,
+      "note_optional": "Feedback & improvement habit",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "quality_mindset",
+      "item_id": "H_QUALITY",
+      "dimension": "H",
+      "weight_optional": 1,
+      "note_optional": "Quality mindset habit",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "risk_awareness",
+      "item_id": "H_RISK",
+      "dimension": "H",
+      "weight_optional": 1,
+      "note_optional": "Risk awareness habit",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "collaboration",
+      "item_id": "H_COLLAB",
+      "dimension": "H",
+      "weight_optional": 1,
+      "note_optional": "Collaboration habit",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "compliance",
+      "item_id": "H_COMPLIANCE",
+      "dimension": "H",
+      "weight_optional": 1,
+      "note_optional": "Compliance habit",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "continuous_learning",
+      "item_id": "H_LEARN",
+      "dimension": "H",
+      "weight_optional": 1,
+      "note_optional": "Continuous learning habit",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "stress_resilience",
+      "item_id": "C_STRESS",
+      "dimension": "CAPS",
+      "weight_optional": 1,
+      "note_optional": "Under-pressure stability",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "conflict_handling",
+      "item_id": "C_CONFLICT",
+      "dimension": "CAPS",
+      "weight_optional": 1,
+      "note_optional": "Conflict handling script",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "ambiguity_handling",
+      "item_id": "C_AMBIG",
+      "dimension": "CAPS",
+      "weight_optional": 1,
+      "note_optional": "Ambiguity exploration script",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "change_management",
+      "item_id": "C_CHANGE",
+      "dimension": "CAPS",
+      "weight_optional": 1,
+      "note_optional": "Change handling script",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "negative_feedback",
+      "item_id": "C_FEEDBACK",
+      "dimension": "CAPS",
+      "weight_optional": 1,
+      "note_optional": "Negative feedback script",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "ethics_grayzone",
+      "item_id": "C_ETHICS",
+      "dimension": "CAPS",
+      "weight_optional": 1,
+      "note_optional": "Ethics/gray zone judgment",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "customer_incident",
+      "item_id": "C_CUSTOMER",
+      "dimension": "CAPS",
+      "weight_optional": 1,
+      "note_optional": "Customer incident response",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "reprioritization",
+      "item_id": "C_PRIOR",
+      "dimension": "CAPS",
+      "weight_optional": 1,
+      "note_optional": "Reprioritization under overload",
+      "standard_version": "v0.1",
+      "frozen_asof": "2026-01-19"
+    }
+  ]
+}

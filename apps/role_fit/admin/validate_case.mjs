@@ -10,8 +10,45 @@ function uniq(arr){
 function toSet(arr){ return new Set(uniq(arr)); }
 
 function findModel(models, key){
-  const arr = Array.isArray(models) ? models : (models?.models ? models.models : []);
-  return arr.find(m => String(m?.key||"") === String(key||"")) || null;
+  const kk = String(key||"").trim();
+  if (!kk) return null;
+
+  // models can be:
+  // 1) Array<{key,...}>
+  // 2) { models: Array<...> }
+  // 3) { models: { [key]: {...} } }
+  // 4) { [key]: {...} }  (map)
+  if (Array.isArray(models)){
+    return models.find(m => String(m?.key||m?.id||"").trim() === kk) || null;
+  }
+
+  const root = (models && typeof models === "object") ? models : null;
+  if (!root) return null;
+
+  // {models: map}
+  if (root.models && typeof root.models === "object" && !Array.isArray(root.models)){
+    return root.models[kk] || null;
+  }
+
+  // {models: array}
+  if (Array.isArray(root.models)){
+    return root.models.find(m => String(m?.key||m?.id||"").trim() === kk) || null;
+  }
+
+  // map
+  if (Object.prototype.hasOwnProperty.call(root, kk)) {
+    return root[kk] || null
+  }
+
+  // fallback: search values (object map)
+  try{
+    const vals = Object.values(root);
+    for (const m of vals){
+      const k = String((m && (m.key || m.id)) || "").trim();
+      if (k === kk) return m;
+    }
+  }catch(e){}
+  return null;
 }
 
 function coverage(userTags, requiredTags){
@@ -34,8 +71,8 @@ function pickTopEvidence(evidence, requiredSet){
 }
 
 // ---------- load ----------
-const tax = readJson("apps/role_fit/data/json/role_fit_taxonomy_v0_1.json");
-const jmAll = readJson("apps/role_fit/data/json/job_models_v0_1.json");
+const tax = readJson("apps/role_fit/data/json/role_fit_taxonomy_v0_2.json");
+const jmAll = readJson("apps/role_fit/data/json/job_models_v0_2.json");
 const models = Array.isArray(jmAll) ? jmAll : (jmAll.models || jmAll);
 
 const K_TAGS = tax.K_TAGS || [];

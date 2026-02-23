@@ -5,7 +5,40 @@
     "h_dims_norm_version": "v0.2",
     "h_dims_norm_ts": 1771151178289,
     "ts": 1771573619003,
-    "source": "seed_expand_from_v0_1"
+    "source": "seed_expand_from_v0_1",
+    "taxonomy_patch": {
+      "ts": 1771807315348,
+      "addedK": 3,
+      "addedS": 9,
+      "note": "add missing tag keys referenced by standard_lib tag_map (batch v0_2)"
+    },
+    "taxonomy_patch_v0_2_1": {
+      "ts": 1771807847442,
+      "note": "taxonomy_v0_2 patch v0.2.1: add K/S/A/H keys aligned with standard_lib tag_map",
+      "added": {
+        "K": 1,
+        "S": 1,
+        "A": 8,
+        "H": 8
+      }
+    },
+    "taxonomy_patch_v0_2_2": {
+      "ts": 1771808553183,
+      "note": "add missing tag_map keys into taxonomy.H_DIMS (from standard_lib_smoke warn list)",
+      "added_h_dims": 8,
+      "keys": [
+        "collaboration",
+        "continuous_learning",
+        "stress_resilience",
+        "conflict_handling",
+        "ambiguity_handling",
+        "change_management",
+        "negative_feedback",
+        "ethics_grayzone",
+        "customer_incident",
+        "reprioritization"
+      ]
+    }
   },
   "company_categories": [
     {
@@ -422,6 +455,121 @@
         "change management",
         "落地推动"
       ]
+    },
+    {
+      "key": "domain_knowledge",
+      "label": "领域知识",
+      "aliases": [
+        "领域知识",
+        "行业知识",
+        "Domain Knowledge",
+        "行业理解",
+        "业务理解"
+      ]
+    },
+    {
+      "key": "governance_audit",
+      "label": "治理与审计",
+      "aliases": [
+        "治理",
+        "审计",
+        "合规审计",
+        "内控",
+        "Governance",
+        "Audit",
+        "IT审计"
+      ]
+    },
+    {
+      "key": "risk_management",
+      "label": "风险管理",
+      "aliases": [
+        "风险管理",
+        "风控",
+        "Risk Management",
+        "风险识别",
+        "风险评估",
+        "风险控制"
+      ]
+    },
+    {
+      "key": "data_metrics",
+      "label": "数据与指标体系",
+      "aliases": [
+        "指标体系",
+        "Metrics",
+        "KPI",
+        "北极星指标",
+        "数据指标",
+        "Data Metrics"
+      ]
+    },
+    {
+      "key": "system_design_basics",
+      "label": "系统设计基础",
+      "aliases": [
+        "系统设计",
+        "架构基础",
+        "System Design",
+        "基础架构",
+        "系统架构"
+      ]
+    },
+    {
+      "key": "security_basics",
+      "label": "安全基础",
+      "aliases": [
+        "安全基础",
+        "信息安全",
+        "Security",
+        "安全合规",
+        "安全策略",
+        "基础安全"
+      ]
+    },
+    {
+      "key": "risk_control",
+      "label": "风险控制",
+      "aliases": [
+        "风险控制",
+        "风控",
+        "Risk Control",
+        "风险处置",
+        "风险管理"
+      ]
+    },
+    {
+      "key": "risk_awareness",
+      "label": "风险意识",
+      "aliases": [
+        "风险意识",
+        "合规意识",
+        "风控意识",
+        "Risk Awareness",
+        "风险敏感度"
+      ]
+    },
+    {
+      "key": "quality_mindset",
+      "label": "质量意识",
+      "aliases": [
+        "质量意识",
+        "质量标准",
+        "Quality Mindset",
+        "质量观",
+        "严谨性"
+      ]
+    },
+    {
+      "key": "req_definition",
+      "label": "需求/要求理解",
+      "label_zh": "需求/要求理解",
+      "label_jp": "要求理解",
+      "desc": "能把要求转成边界、约束与验收口径",
+      "aliases": [
+        "需求/要求理解",
+        "要求理解"
+      ]
     }
   ],
   "S_TAGS": [
@@ -766,6 +914,201 @@
         "快速学习",
         "自我驱动"
       ]
+    },
+    {
+      "key": "req_definition",
+      "label": "需求定义",
+      "aliases": [
+        "需求定义",
+        "需求澄清",
+        "需求分析",
+        "需求拆解",
+        "PRD",
+        "Req Definition",
+        "Requirement Definition"
+      ]
+    },
+    {
+      "key": "root_cause",
+      "label": "根因分析",
+      "aliases": [
+        "根因分析",
+        "RCA",
+        "5Why",
+        "5W1H",
+        "问题根因",
+        "Root Cause",
+        "Root Cause Analysis"
+      ]
+    },
+    {
+      "key": "decision_making",
+      "label": "决策能力",
+      "aliases": [
+        "决策",
+        "决策能力",
+        "判断",
+        "取舍",
+        "Decision Making",
+        "决策分析"
+      ]
+    },
+    {
+      "key": "cross_team_alignment",
+      "label": "跨团队对齐",
+      "aliases": [
+        "跨团队对齐",
+        "对齐",
+        "协同对齐",
+        "跨部门协作",
+        "Cross-team Alignment",
+        "Alignment"
+      ]
+    },
+    {
+      "key": "planning_roadmap",
+      "label": "规划与路线图",
+      "aliases": [
+        "路线图",
+        "Roadmap",
+        "规划",
+        "计划",
+        "阶段规划",
+        "里程碑规划",
+        "Roadmap Planning"
+      ]
+    },
+    {
+      "key": "systems_thinking",
+      "label": "系统思考",
+      "aliases": [
+        "系统思考",
+        "系统性思维",
+        "整体思维",
+        "端到端",
+        "Systems Thinking",
+        "System Thinking"
+      ]
+    },
+    {
+      "key": "tooling",
+      "label": "工具使用",
+      "aliases": [
+        "工具使用",
+        "Tooling",
+        "工具链",
+        "效率工具",
+        "办公工具",
+        "协作工具"
+      ]
+    },
+    {
+      "key": "documentation",
+      "label": "文档能力",
+      "aliases": [
+        "文档",
+        "文档能力",
+        "Documentation",
+        "资料整理",
+        "文书",
+        "记录"
+      ]
+    },
+    {
+      "key": "execution_delivery",
+      "label": "执行交付",
+      "aliases": [
+        "执行交付",
+        "交付",
+        "Delivery",
+        "推进交付",
+        "按期交付",
+        "落地交付"
+      ]
+    },
+    {
+      "key": "analytics_sql_bi",
+      "label": "SQL/BI 分析",
+      "aliases": [
+        "SQL",
+        "BI",
+        "数据分析",
+        "报表",
+        "看板",
+        "Analytics",
+        "SQL/BI"
+      ]
+    },
+    {
+      "key": "process_standardize",
+      "label": "流程标准化",
+      "aliases": [
+        "流程标准化",
+        "标准化",
+        "SOP",
+        "流程优化",
+        "规范化",
+        "Process Standardize"
+      ]
+    },
+    {
+      "key": "quality_assurance",
+      "label": "质量保障",
+      "aliases": [
+        "质量保障",
+        "QA",
+        "质量检查",
+        "质量验收",
+        "测试",
+        "Quality Assurance"
+      ]
+    },
+    {
+      "key": "customer_solution",
+      "label": "客户解决方案",
+      "aliases": [
+        "客户解决方案",
+        "解决方案",
+        "方案设计",
+        "客户方案",
+        "Solution",
+        "Solutioning"
+      ]
+    },
+    {
+      "key": "time_management",
+      "label": "时间管理",
+      "aliases": [
+        "时间管理",
+        "优先级管理",
+        "排期",
+        "日程管理",
+        "节奏管理",
+        "Time Management"
+      ]
+    },
+    {
+      "key": "feedback_iteration",
+      "label": "反馈迭代",
+      "aliases": [
+        "反馈迭代",
+        "迭代",
+        "复盘迭代",
+        "快速迭代",
+        "持续改进",
+        "Feedback Iteration"
+      ]
+    },
+    {
+      "key": "risk_control",
+      "label": "风险控制技能",
+      "label_zh": "风险控制技能",
+      "label_jp": "リスク対応",
+      "desc": "预案/升级/复盘等降低损失能力",
+      "aliases": [
+        "风险控制技能",
+        "リスク対応"
+      ]
     }
   ],
   "H_DIMS": [
@@ -792,6 +1135,208 @@
     {
       "key": "stability",
       "label": "稳定性/抗波动"
+    },
+    {
+      "key": "ownership",
+      "label": "Ownership/主动性",
+      "label_zh": "Ownership/主动性",
+      "label_jp": "オーナーシップ",
+      "desc": "主动闭环、对结果负责"
+    },
+    {
+      "key": "time_management",
+      "label": "时间管理",
+      "label_zh": "时间管理",
+      "label_jp": "時間管理",
+      "desc": "稳定节奏、优先级与抗干扰"
+    },
+    {
+      "key": "feedback_iteration",
+      "label": "反馈与改进",
+      "label_zh": "反馈与改进",
+      "label_jp": "フィードバック活用",
+      "desc": "主动获取反馈、复盘迭代"
+    },
+    {
+      "key": "quality_mindset",
+      "label": "质量习惯",
+      "label_zh": "质量习惯",
+      "label_jp": "品質志向",
+      "desc": "维持标准、减少“差不多”"
+    },
+    {
+      "key": "risk_awareness",
+      "label": "风险意识",
+      "label_zh": "风险意识",
+      "label_jp": "リスク意識",
+      "desc": "预防性识别与规避风险"
+    },
+    {
+      "key": "collaboration",
+      "label": "协作习惯",
+      "label_zh": "协作习惯",
+      "label_jp": "協働習慣",
+      "desc": "信息共享、降低协作摩擦"
+    },
+    {
+      "key": "compliance",
+      "label": "合规遵守习惯",
+      "label_zh": "合规遵守习惯",
+      "label_jp": "コンプライアンス遵守",
+      "desc": "规则、留痕、权限与数据合规习惯"
+    },
+    {
+      "key": "continuous_learning",
+      "label": "持续学习习惯",
+      "label_zh": "持续学习习惯",
+      "label_jp": "学習習慣",
+      "desc": "稳定学习与沉淀可复用资产"
+    },
+    {
+      "key": "stress_resilience",
+      "label": "抗压韧性",
+      "label_zh": "抗压韧性",
+      "label_jp": "レジリエンス",
+      "desc": "在压力下保持稳定输出与恢复能力"
+    },
+    {
+      "key": "conflict_handling",
+      "label": "冲突处理",
+      "label_zh": "冲突处理",
+      "label_jp": "対立調整",
+      "desc": "在分歧冲突中推进对齐与可执行决策"
+    },
+    {
+      "key": "ambiguity_handling",
+      "label": "不确定性应对",
+      "label_zh": "不确定性应对",
+      "label_jp": "曖昧耐性",
+      "desc": "信息不完整时仍能推进试验与闭环"
+    },
+    {
+      "key": "change_management",
+      "label": "变更管理",
+      "label_zh": "变更管理",
+      "label_jp": "変更管理",
+      "desc": "面对变更能同步影响、控风险、稳交付"
+    },
+    {
+      "key": "negative_feedback",
+      "label": "负面反馈应对",
+      "label_zh": "负面反馈应对",
+      "label_jp": "ネガフィードバック対応",
+      "desc": "吸收批评并转成改进动作，不情绪化"
+    },
+    {
+      "key": "ethics_grayzone",
+      "label": "灰度伦理判断",
+      "label_zh": "灰度伦理判断",
+      "label_jp": "倫理グレーゾーン判断",
+      "desc": "灰度边界下保持合规与底线"
+    },
+    {
+      "key": "customer_incident",
+      "label": "客户事故处置",
+      "label_zh": "客户事故处置",
+      "label_jp": "顧客インシデント対応",
+      "desc": "客户侧事故的响应、升级、复盘能力"
+    },
+    {
+      "key": "reprioritization",
+      "label": "优先级重排",
+      "label_zh": "优先级重排",
+      "label_jp": "優先順位見直し",
+      "desc": "目标变化时重排优先级并保持节奏"
+    }
+  ],
+  "A_TAGS": [
+    {
+      "key": "structured_thinking",
+      "label": "结构化思考",
+      "label_zh": "结构化思考",
+      "label_jp": "構造化思考",
+      "desc": "MECE/假设树/因果链拆解复杂问题",
+      "aliases": [
+        "结构化思考",
+        "構造化思考"
+      ]
+    },
+    {
+      "key": "root_cause",
+      "label": "根因分析",
+      "label_zh": "根因分析",
+      "label_jp": "原因分析",
+      "desc": "从现象到根因，提出可验证对策",
+      "aliases": [
+        "根因分析",
+        "原因分析"
+      ]
+    },
+    {
+      "key": "decision_making",
+      "label": "决策与取舍",
+      "label_zh": "决策与取舍",
+      "label_jp": "意思決定",
+      "desc": "权衡资源/风险做取舍并说明依据",
+      "aliases": [
+        "决策与取舍",
+        "意思決定"
+      ]
+    },
+    {
+      "key": "cross_team_alignment",
+      "label": "跨部门对齐",
+      "label_zh": "跨部门对齐",
+      "label_jp": "合意形成",
+      "desc": "促成一致行动与承诺，解决分歧",
+      "aliases": [
+        "跨部门对齐",
+        "合意形成"
+      ]
+    },
+    {
+      "key": "planning_roadmap",
+      "label": "规划与路线图",
+      "label_zh": "规划与路线图",
+      "label_jp": "計画策定",
+      "desc": "里程碑、资源、风险、指标的计划能力",
+      "aliases": [
+        "规划与路线图",
+        "計画策定"
+      ]
+    },
+    {
+      "key": "learning_agility",
+      "label": "学习敏捷性",
+      "label_zh": "学习敏捷性",
+      "label_jp": "学習敏捷性",
+      "desc": "快速学习并迁移到新场景",
+      "aliases": [
+        "学习敏捷性",
+        "学習敏捷性"
+      ]
+    },
+    {
+      "key": "systems_thinking",
+      "label": "系统思考",
+      "label_zh": "系统思考",
+      "label_jp": "システム思考",
+      "desc": "全局视角做系统最优而非局部最优",
+      "aliases": [
+        "系统思考",
+        "システム思考"
+      ]
+    },
+    {
+      "key": "stakeholder_mgmt",
+      "label": "利益相关方管理",
+      "label_zh": "利益相关方管理",
+      "label_jp": "ステークホルダー管理",
+      "desc": "识别关键人诉求与影响力并制定策略",
+      "aliases": [
+        "利益相关方管理",
+        "ステークホルダー管理"
+      ]
     }
   ]
 }

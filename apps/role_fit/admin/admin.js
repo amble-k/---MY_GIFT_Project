@@ -1,4 +1,4 @@
-import { loadTaxonomy, loadJobModels } from "/apps/role_fit/core/data_loader.js";
+import { loadTaxonomy, loadJobModels, loadJobFamilyStandards } from "/apps/role_fit/core/data_loader.js";
 import { buildRaw, getTagsWithEvidence } from "/apps/role_fit/core/tag_service.js";
 
 const el = (id)=>document.getElementById(id);
@@ -6,8 +6,10 @@ const srcBox = el("srcBox");
 const diagBox = el("diagBox");
 const jmBox  = el("jmBox");
 const stdBox = el("stdBox");
+const famStdBox = el("famStdBox");
 const matchBox = el("matchBox");
 const rawBox = el("raw");
+const stdPreviewBox = el("stdPreviewBox");
 
 const KEY_STEP1 = "ROLE_FIT_STEP1_ROLE_V3";
 const KEY_K     = "ROLE_FIT_STEP2_K_V1";
@@ -18,12 +20,58 @@ const KEY_H_V1  = "ROLE_FIT_STEP5_H_V1";
 const JOB_MODELS_URL = "/apps/role_fit/data/json/job_models_v0_2.json";
 const POLICY_URL     = "/apps/role_fit/data/json/role_fit_policy_v0_1.json";
 
+const STANDARD_LIB_URL = "/apps/role_fit/data/json/role_fit_standard_lib_v0_1.json";
+const JOB_FAMILY_STANDARDS_URL = "/apps/role_fit/data/json/job_family_standards_v0_1.json";
+const JOB_FAMILY_STD_URL = "/apps/role_fit/data/json/job_family_standards_v0_1.json";
+
 let TAX = null;
 let K_TAGS = [];
 let H_DIMS = [];
 let S_TAGS = [];
+let STANDARD_LIB = null;
+
+
+// ---- STD_LIB_RENDER_V0_2 (safe renderer) ----
+function __rf_renderStandardLibV01(){
+  const box = document.getElementById("stdLibBox");
+  if (!box) return;
+
+  try{
+    if (!STANDARD_LIB || typeof STANDARD_LIB !== "object"){
+      box.innerHTML = '<span class="warn">未加载 / 缺失：role_fit_standard_lib_v0_1.json</span>';
+      return;
+    }
+
+    const meta = STANDARD_LIB.meta || {};
+    const tables = STANDARD_LIB.tables || {};
+    const counts = STANDARD_LIB.counts || {};
+    const maps = STANDARD_LIB.mappings || {};
+
+    const wRows = (tables && tables.weights && Number.isFinite(Number(tables.weights.rows))) ? tables.weights.rows : (counts.weights_rows ?? "-");
+    const mRows = (tables && tables.multipliers && Number.isFinite(Number(tables.multipliers.rows))) ? tables.multipliers.rows : (counts.mult_rows ?? "-");
+    const rRows = (tables && tables.roles_calc && Number.isFinite(Number(tables.roles_calc.rows))) ? tables.roles_calc.rows : (counts.roles_rows ?? "-");
+    const vRows = (tables && tables.final_view && Number.isFinite(Number(tables.final_view.rows))) ? tables.final_view.rows : (counts.view_rows ?? "-");
+
+    const roleRows = (maps.rolecode_to_jobmodelkey_rows ?? maps.role_rows ?? "-");
+    const tagRows  = (maps.tag_to_itemid_rows ?? maps.tag_rows ?? "-");
+    const dimRows  = (maps.itemid_to_dims_rows ?? maps.dim_rows ?? "-");
+    const ruleRows = (maps.sourcefield_pattern_to_itemid_rules_rows ?? maps.rule_rows ?? "-");
+
+    box.innerHTML = `
+      <div style="font-weight:900;">标准库 Standard Lib（v0.1）</div>
+      <div>meta: <code>${String(meta.version || meta.schema || "-")}</code></div>
+      <div>counts: weights <code>${wRows}</code> · mult <code>${mRows}</code> · roles <code>${rRows}</code> · view <code>${vRows}</code></div>
+      <div>mappings: role <code>${roleRows}</code> · tag <code>${tagRows}</code> · dim <code>${dimRows}</code> · rule <code>${ruleRows}</code></div>
+    `;
+  }catch(e){
+    box.innerHTML = '<span class="warn">Standard Lib 渲染失败（请看控制台）</span>';
+    try{ console.error("[ADMIN] stdlib render failed", e); }catch(_){ }
+  }
+}
+
 let JOB_MODELS = null;
 let POLICY = null;
+let JOB_FAMILY_STANDARDS = null;
 
 function safeParse(s){ try{ return JSON.parse(s); }catch(e){ return null; } }
 function loadOne(key){ return safeParse(localStorage.getItem(key) || "null"); }
@@ -173,6 +221,29 @@ function findJobModel(jobModels, key){
   return jobModelsArray(jobModels).find(m => toKey(m) === kk) || null;
 }
 
+
+function renderFamilyStandards(F){
+  try{
+    if(!famStdBox) return;
+    if(!F || typeof F!=="object"){
+      famStdBox.innerHTML = '<span class="warn">未加载 / 读取失败</span>';
+      return;
+    }
+    const fams = Array.isArray(F.families) ? F.families : [];
+    const n = fams.length;
+    const keys = fams.map(x=>String(x?.key||"").trim()).filter(Boolean);
+    const uniq = Array.from(new Set(keys));
+    const missing = fams.filter(x=>!String(x?.key||"").trim() || !String(x?.title||x?.label||"").trim());
+    famStdBox.innerHTML = `
+      families: <code>${n}</code> · unique_keys: <code>${uniq.length}</code><br/>
+      sample: <code>${uniq.slice(0,8).join(", ") || "-"}</code><br/>
+      ${missing.length ? `<span class="warn">WARN：缺 key/title 的条目：${missing.length}</span>` : `<span style="font-weight:900">PASS</span>`}
+    `;
+  }catch(e){
+    try{ famStdBox.innerHTML = '<span class="warn">渲染失败</span>'; }catch(_){}
+  }
+}
+
 function standardsCheck(){
   const errs = [];
   const ok = [];
@@ -293,8 +364,25 @@ async function loadSources(){
 
 // job_models/policy: do not block taxonomy if they fail
   try{ JOB_MODELS = await fetchJson(JOB_MODELS_URL); }catch(e){ JOB_MODELS = null; }
-  try{ POLICY = await fetchJson(POLICY_URL); }catch(e){ POLICY = null; }
+  
+  // ---- job_family_standards (best-effort) ----
+  try{
+    const F = await loadJobFamilyStandards();
+    window.__ROLE_FIT_FAMILY_STD__ = F;
+    renderFamilyStandards(F);
+  }catch(e){
+    try{
+      if(famStdBox) famStdBox.innerHTML = '<span class="warn">加载失败：' + String(e?.message||e) + '</span>';
+    }catch(_){}
+  }
 
+try{ POLICY = await fetchJson(POLICY_URL); }catch(e){ POLICY = null; }
+
+  try{ STANDARD_LIB = await fetchJson(STANDARD_LIB_URL); 
+  try{ __rf_renderStandardLibV01(); }catch(e){}
+}catch(e){ STANDARD_LIB = null; }
+
+    try{ JOB_FAMILY_STANDARDS = await fetchJson(JOB_FAMILY_STD_URL); }catch(e){ JOB_FAMILY_STANDARDS = null; }
   const jmArr = jobModelsArray(JOB_MODELS);
 
   // pick default job model from saved step1
@@ -341,12 +429,56 @@ async function loadSources(){
     ${chkHtml}
   `;
 
+  // STD_LIB_RENDER_V0_1: render Standard Lib summary
+  try{
+    const box = el("stdLibBox");
+    if (box){
+      if (!STANDARD_LIB || typeof STANDARD_LIB!=="object"){
+        box.innerHTML = '<span class="warn">未加载 / 缺失：role_fit_standard_lib_v0_1.json</span>';
+      }else{
+        const m = STANDARD_LIB.meta || {};
+        const counts = STANDARD_LIB.counts || {};
+        const maps = STANDARD_LIB.mappings || {};
+        box.innerHTML = `
+          <div>meta: <code>${String(m.version||m.schema||"v0.1")}</code></div>
+          <div>counts: weights <code>${counts.weights_rows ?? "-"}</code> · mult <code>${counts.mult_rows ?? "-"}</code> · roles <code>${counts.roles_rows ?? "-"}</code> · view <code>${counts.view_rows ?? "-"}</code></div>
+          <div>mappings: role <code>${maps.rolecode_to_jobmodelkey_rows ?? maps.role_rows ?? "-"}</code> · tag <code>${maps.tag_to_itemid_rows ?? maps.tag_rows ?? "-"}</code> · dim <code>${maps.itemid_to_dims_rows ?? maps.dim_rows ?? "-"}</code> · rule <code>${maps.sourcefield_pattern_to_itemid_rules_rows ?? maps.rule_rows ?? "-"}</code></div>
+        `;
+      }
+    }
+  }catch(e){}
   // bind the extra button (re-diagnose)
   el("btnDiag2")?.addEventListener("click", ()=>{
     try{ diagnoseUser(); }catch(e){
       diagBox.innerHTML = `<span class="warn">诊断失败：${String(e?.message||e)}</span>`;
     }
+  
   });
+
+
+  // [ADMIN] jobSel change wired
+  el("jobSel")?.addEventListener("change", ()=>{
+    try{ renderStdPreview(); }catch(e){}
+  });
+  // render once (if preselected)
+  try{ renderStdPreview(); }catch(e){}
+  // ---- std preview binding (stable) ----
+  try{
+    const sel = el("jobSel");
+    if (sel){
+      // ensure change handler always exists
+      sel.addEventListener("change", ()=>{
+        try{ renderStdPreview(); }catch(e){}
+      });
+      // render once after select exists
+      try{ renderStdPreview(); }catch(e){}
+      // also render after a short tick (Safari sometimes delays DOM options)
+      setTimeout(()=>{ try{ renderStdPreview(); }catch(e){} }, 0);
+    }else{
+      try{ console.warn("[ADMIN] jobSel not found for std preview"); }catch(e){}
+    }
+  }catch(e){}
+
 
     // ---- job models ----
   let JM = null;
@@ -369,6 +501,102 @@ async function loadSources(){
       policy_keys: POLICY ? Object.keys(POLICY) : null
     }, null, 2);
 
+}
+
+
+function renderStdPreview(){
+  try{
+    if (!stdPreviewBox) return;
+    const sel = el("jobSel");
+    const key = String(sel?.value||"").trim();
+    if (!key){
+      stdPreviewBox.innerHTML = '请选择一个岗位模型以查看：岗位类别标准 / 岗位模型结构（K/S/H/A_target）/ KASH 权重与特点。';
+      return;
+    }
+    const jmArr = jobModelsArray(JOB_MODELS);
+    const jm = jmArr.find(m => String(toKey(m)||"")===key) || null;
+    if (!jm){
+      stdPreviewBox.innerHTML = `<span class="warn">未找到岗位模型：${key}</span>`;
+      return;
+    }
+
+    const pol = (POLICY && (POLICY.policy || POLICY)) || {};
+    const w = pol.overall || {};
+    const A_axis = pol.A_axis || {};
+
+    const esc = (x)=>String(x??"")
+      .replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;")
+      .replaceAll('"',"&quot;").replaceAll("'","&#39;");
+
+    const title = esc(String(jm.title_zh || jm.title || key));
+    const fam = esc(String(jm.family||"-"));
+
+    const reqK = Array.isArray(jm.required_k_tags)? jm.required_k_tags : [];
+    const reqS = Array.isArray(jm.required_s_tags)? jm.required_s_tags : [];
+    const reqH = Array.isArray(jm.required_h_dims)? jm.required_h_dims : [];
+
+    stdPreviewBox.innerHTML = `
+      <div style="font-weight:900;margin-bottom:6px;">岗位模型标准预览</div>
+      <div>模型：<b>${title}</b> <span style="color:rgba(14,18,32,.55)">(${esc(key)})</span></div>
+      <div>岗位类别（family）：<b>${fam}</b></div>
+
+      <div style="margin-top:10px;padding-top:10px;border-top:1px dashed rgba(14,18,32,.18);">
+        <div style="font-weight:900;margin-bottom:6px;">岗位类别标准（family standard）</div>
+        <div style="line-height:1.7;color:rgba(14,18,32,.75);">
+          ${(()=>{
+            try{
+              const famKey = String(jm.family||"").trim();
+              const fs = (JOB_FAMILY_STANDARDS && (JOB_FAMILY_STANDARDS.families || JOB_FAMILY_STANDARDS)) || null;
+              const f = (fs && famKey && fs[famKey]) ? fs[famKey] : null;
+              if(!f) return "(该岗位类别尚未提供标准说明)";
+              const t = String(f.title||famKey);
+              const sum = String(f.summary||"").trim();
+              const core = Array.isArray(f.core_traits)?f.core_traits:[];
+              const hard = Array.isArray(f.hard_to_copy)?f.hard_to_copy:[];
+              const learn = Array.isArray(f.learnable_focus)?f.learnable_focus:[];
+              const kash = f.kash_profile || {};
+              const w = kash.weights || {};
+              const lines = [];
+              lines.push("<b>"+esc(t)+"</b>");
+              if(sum) lines.push(esc(sum));
+              if(core.length) lines.push("核心特性："+core.map(x=>esc(x)).join(" / "));
+              if(hard.length) lines.push("难以复制："+hard.map(x=>esc(x)).join(" / "));
+              if(learn.length) lines.push("可后天补强："+learn.map(x=>esc(x)).join(" / "));
+              if(Object.keys(w).length){
+                lines.push("KASH 权重：K "+(w.K??"-")+" · A "+(w.A??"-")+" · S "+(w.S??"-")+" · H "+(w.H??"-"));
+              }
+              return lines.join("<br/>");
+            }catch(e){ return "(标准解析失败)"; }
+          })()}
+        </div>
+      </div>
+
+      <div style="margin-top:10px;padding-top:10px;border-top:1px dashed rgba(14,18,32,.18);">
+        <div style="font-weight:900;margin-bottom:6px;">结构要求（模型输入→评分要素）</div>
+        <div style="line-height:1.7;">
+          A_target：<b>${esc(jm.a_target ?? "-")}</b> · A_alpha：<b>${esc(jm.a_alpha ?? "-")}</b> · A_floor：<b>${esc(A_axis.floor ?? "-")}</b><br/>
+          K（知识）要求：<code>${esc(reqK.join(", ")||"(空)")}</code><br/>
+          S（技能）要求：<code>${esc(reqS.join(", ")||"(空)")}</code><br/>
+          H（习惯）要求：<code>${esc(reqH.join(", ")||"(空)")}</code>
+        </div>
+      </div>
+
+      <div style="margin-top:10px;padding-top:10px;border-top:1px dashed rgba(14,18,32,.18);">
+        <div style="font-weight:900;margin-bottom:6px;">评分权重（Policy）</div>
+        <div style="line-height:1.7;">
+          Fit = wA·A + wH·H + wCov·Coverage + bonus<br/>
+          wA=<b>${esc(w.wA ?? w.A ?? "-")}</b> · wH=<b>${esc(w.wH ?? w.H ?? "-")}</b> · wCov=<b>${esc(w.wCov ?? w.coverage ?? "-")}</b>
+        </div>
+      </div>
+
+      <div style="margin-top:10px;padding-top:10px;border-top:1px dashed rgba(14,18,32,.18);">
+        <div style="font-weight:900;margin-bottom:6px;">岗位说明（JD）</div>
+        <div style="line-height:1.7;color:rgba(14,18,32,.75);">${esc(jm.jd_text||"(未填写)")}</div>
+      </div>
+    `;
+  }catch(e){
+    try{ console.warn("[ADMIN] renderStdPreview failed", e); }catch(_){}
+  }
 }
 
 function diagnoseUser(){
@@ -517,6 +745,80 @@ el("btnClear")?.addEventListener("click", ()=>{
   });
 // auto-load once (best-effort)
 (async()=>{
-  try{ await loadSources(); await loadStandards(); }
-  catch(e){}
+  try{ await loadSources(); await loadStandards(); try{ renderStandardPreview(); }catch(e){} }
+    catch(e){}
 })();
+
+
+function findFamilyStandard(familyKey){
+  try{
+    const fam = String(familyKey||"").trim();
+    const arr = JOB_FAMILY_STANDARDS && Array.isArray(JOB_FAMILY_STANDARDS.families) ? JOB_FAMILY_STANDARDS.families : [];
+    return arr.find(x=>String(x?.key||"").trim()===fam) || null;
+  }catch(e){ return null; }
+}
+
+function renderStandardPreview(){
+  const box = el("stdPreviewBox");
+  if(!box) return;
+
+  const sel = el("jobSel");
+  const key = String(sel?.value||"").trim();
+  if(!key){
+    box.innerHTML = "请选择一个岗位模型以查看：岗位类别标准 / 岗位模型结构（K/S/H/A_target）/ KASH 权重与特点。";
+    return;
+  }
+
+  const jmArr = jobModelsArray(JOB_MODELS);
+  const jm = jmArr.find(m=>toKey(m)===key) || null;
+  if(!jm){
+    box.innerHTML = '<span class="warn">未找到岗位模型：'+key+'</span>';
+    return;
+  }
+
+  const fam = String(jm.family||"").trim();
+  const fsd = findFamilyStandard(fam);
+
+  const must = (fsd && fsd.standard && fsd.standard.must_have) ? fsd.standard.must_have : null;
+  const kash = (fsd && fsd.standard && fsd.standard.kash) ? fsd.standard.kash : null;
+  const diff = (fsd && fsd.standard && fsd.standard.differentiators) ? fsd.standard.differentiators : null;
+
+  const arr = (x)=> Array.isArray(x) ? x : [];
+  const fmt = (xs)=> arr(xs).length ? arr(xs).map(t=>'<span class="tag">'+String(t)+'</span>').join("") : '<span class="warn">（空）</span>';
+
+  box.innerHTML = `
+    <div><b>岗位模型</b>：<code>${key}</code> · <b>family</b>：<code>${fam||"-"}</code> · <b>title</b>：${String(jm.title_zh||jm.title||"")}</div>
+    <div class="hint" style="margin-top:8px;">
+      <b>模型结构（用于 Step6 计算）</b><br/>
+      required_k_tags：${fmt(jm.required_k_tags)}<br/>
+      required_s_tags：${fmt(jm.required_s_tags)}<br/>
+      required_h_dims：${fmt(jm.required_h_dims)}<br/>
+      A_target：<code>${(jm.a_target ?? "-")}</code> · A_alpha：<code>${(jm.a_alpha ?? "-")}</code>
+    </div>
+
+    <div class="hint" style="margin-top:10px;padding-top:10px;border-top:1px dashed rgba(14,18,32,.18);">
+      <b>岗位类别标准（family standard）</b><br/>
+      ${fsd ? "" : '<span class="warn">未加载/未找到该 family 的标准库</span>'}
+      ${fsd && fsd.standard && fsd.standard.summary ? ("<div style='margin-top:6px;line-height:1.6'>"+String(fsd.standard.summary).replaceAll("\n","<br/>")+"</div>") : ""}
+    </div>
+
+    <div class="hint" style="margin-top:10px;">
+      <b>标准要求（must_have）</b><br/>
+      K：${must ? fmt(must.required_k_tags) : '<span class="warn">（空）</span>'}<br/>
+      S：${must ? fmt(must.required_s_tags) : '<span class="warn">（空）</span>'}<br/>
+      H：${must ? fmt(must.required_h_dims) : '<span class="warn">（空）</span>'}<br/>
+      A：${must ? ('target <code>'+String(must.a_target??"-")+'</code> · alpha <code>'+String(must.a_alpha??"-")+'</code>') : '<span class="warn">（空）</span>'}
+    </div>
+
+    <div class="hint" style="margin-top:10px;">
+      <b>KASH 权重与特点</b><br/>
+      ${kash ? ("K:"+String(kash.K_weight??"-")+" · A:"+String(kash.A_weight??"-")+" · S:"+String(kash.S_weight??"-")+" · H:"+String(kash.H_weight??"-")) : '<span class="warn">（空）</span>'}
+      ${kash && kash.notes ? ("<div style='margin-top:6px;line-height:1.6'>"+String(kash.notes).replaceAll("\n","<br/>")+"</div>") : ""}
+    </div>
+
+    <div class="hint" style="margin-top:10px;">
+      <b>差异化特性（与其他 family 的区别）</b><br/>
+      ${diff && diff.length ? diff.map(x=>'· '+String(x)).join("<br/>") : '<span class="warn">（空）</span>'}
+    </div>
+  `;
+}

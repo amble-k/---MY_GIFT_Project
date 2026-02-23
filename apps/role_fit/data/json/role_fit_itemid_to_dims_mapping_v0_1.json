@@ -1,0 +1,333 @@
+{
+  "meta": {
+    "version": "v0.1",
+    "source": "standard_src",
+    "file": "role_fit_itemid_to_dims_mapping_v0_1.json"
+  },
+  "sheets": [
+    "item_map"
+  ],
+  "rows": 40,
+  "data": [
+    {
+      "item_id": "K_REQ",
+      "dimension": "K",
+      "internal_bucket_suggested": "K_TAGS",
+      "internal_key_suggested": "K_REQ",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "K_DOMAIN",
+      "dimension": "K",
+      "internal_bucket_suggested": "K_TAGS",
+      "internal_key_suggested": "K_DOMAIN",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "K_GOV",
+      "dimension": "K",
+      "internal_bucket_suggested": "K_TAGS",
+      "internal_key_suggested": "K_GOV",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "K_RISK",
+      "dimension": "K",
+      "internal_bucket_suggested": "K_TAGS",
+      "internal_key_suggested": "K_RISK",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "K_DATA",
+      "dimension": "K",
+      "internal_bucket_suggested": "K_TAGS",
+      "internal_key_suggested": "K_DATA",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "K_TECH",
+      "dimension": "K",
+      "internal_bucket_suggested": "K_TAGS",
+      "internal_key_suggested": "K_TECH",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "K_SEC",
+      "dimension": "K",
+      "internal_bucket_suggested": "K_TAGS",
+      "internal_key_suggested": "K_SEC",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "K_FIN",
+      "dimension": "K",
+      "internal_bucket_suggested": "K_TAGS",
+      "internal_key_suggested": "K_FIN",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "A_STRUCT",
+      "dimension": "A",
+      "internal_bucket_suggested": "A_vector",
+      "internal_key_suggested": "A_STRUCT",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "A_PROB",
+      "dimension": "A",
+      "internal_bucket_suggested": "A_vector",
+      "internal_key_suggested": "A_PROB",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "A_DECIDE",
+      "dimension": "A",
+      "internal_bucket_suggested": "A_vector",
+      "internal_key_suggested": "A_DECIDE",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "A_COMMS",
+      "dimension": "A",
+      "internal_bucket_suggested": "A_vector",
+      "internal_key_suggested": "A_COMMS",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "A_PLAN",
+      "dimension": "A",
+      "internal_bucket_suggested": "A_vector",
+      "internal_key_suggested": "A_PLAN",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "A_LEARN",
+      "dimension": "A",
+      "internal_bucket_suggested": "A_vector",
+      "internal_key_suggested": "A_LEARN",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "A_SYSTEM",
+      "dimension": "A",
+      "internal_bucket_suggested": "A_vector",
+      "internal_key_suggested": "A_SYSTEM",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "A_STAKE",
+      "dimension": "A",
+      "internal_bucket_suggested": "A_vector",
+      "internal_key_suggested": "A_STAKE",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "S_TOOL",
+      "dimension": "S",
+      "internal_bucket_suggested": "S_TAGS",
+      "internal_key_suggested": "S_TOOL",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "S_DOC",
+      "dimension": "S",
+      "internal_bucket_suggested": "S_TAGS",
+      "internal_key_suggested": "S_DOC",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "S_EXEC",
+      "dimension": "S",
+      "internal_bucket_suggested": "S_TAGS",
+      "internal_key_suggested": "S_EXEC",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "S_ANALYTICS",
+      "dimension": "S",
+      "internal_bucket_suggested": "S_TAGS",
+      "internal_key_suggested": "S_ANALYTICS",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "S_PROCESS",
+      "dimension": "S",
+      "internal_bucket_suggested": "S_TAGS",
+      "internal_key_suggested": "S_PROCESS",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "S_QUALITY",
+      "dimension": "S",
+      "internal_bucket_suggested": "S_TAGS",
+      "internal_key_suggested": "S_QUALITY",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "S_CUSTOMER",
+      "dimension": "S",
+      "internal_bucket_suggested": "S_TAGS",
+      "internal_key_suggested": "S_CUSTOMER",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "S_RISKCTRL",
+      "dimension": "S",
+      "internal_bucket_suggested": "S_TAGS",
+      "internal_key_suggested": "S_RISKCTRL",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "H_OWN",
+      "dimension": "H",
+      "internal_bucket_suggested": "H_DIMS",
+      "internal_key_suggested": "H_OWN",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "H_TIME",
+      "dimension": "H",
+      "internal_bucket_suggested": "H_DIMS",
+      "internal_key_suggested": "H_TIME",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "H_FEEDBACK",
+      "dimension": "H",
+      "internal_bucket_suggested": "H_DIMS",
+      "internal_key_suggested": "H_FEEDBACK",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "H_QUALITY",
+      "dimension": "H",
+      "internal_bucket_suggested": "H_DIMS",
+      "internal_key_suggested": "H_QUALITY",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "H_RISK",
+      "dimension": "H",
+      "internal_bucket_suggested": "H_DIMS",
+      "internal_key_suggested": "H_RISK",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "H_COLLAB",
+      "dimension": "H",
+      "internal_bucket_suggested": "H_DIMS",
+      "internal_key_suggested": "H_COLLAB",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "H_COMPLIANCE",
+      "dimension": "H",
+      "internal_bucket_suggested": "H_DIMS",
+      "internal_key_suggested": "H_COMPLIANCE",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "H_LEARN",
+      "dimension": "H",
+      "internal_bucket_suggested": "H_DIMS",
+      "internal_key_suggested": "H_LEARN",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "C_STRESS",
+      "dimension": "CAPS",
+      "internal_bucket_suggested": "CAPS_DIMS",
+      "internal_key_suggested": "C_STRESS",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "C_CONFLICT",
+      "dimension": "CAPS",
+      "internal_bucket_suggested": "CAPS_DIMS",
+      "internal_key_suggested": "C_CONFLICT",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "C_AMBIG",
+      "dimension": "CAPS",
+      "internal_bucket_suggested": "CAPS_DIMS",
+      "internal_key_suggested": "C_AMBIG",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "C_CHANGE",
+      "dimension": "CAPS",
+      "internal_bucket_suggested": "CAPS_DIMS",
+      "internal_key_suggested": "C_CHANGE",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "C_FEEDBACK",
+      "dimension": "CAPS",
+      "internal_bucket_suggested": "CAPS_DIMS",
+      "internal_key_suggested": "C_FEEDBACK",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "C_ETHICS",
+      "dimension": "CAPS",
+      "internal_bucket_suggested": "CAPS_DIMS",
+      "internal_key_suggested": "C_ETHICS",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "C_CUSTOMER",
+      "dimension": "CAPS",
+      "internal_bucket_suggested": "CAPS_DIMS",
+      "internal_key_suggested": "C_CUSTOMER",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    },
+    {
+      "item_id": "C_PRIOR",
+      "dimension": "CAPS",
+      "internal_bucket_suggested": "CAPS_DIMS",
+      "internal_key_suggested": "C_PRIOR",
+      "adoption_option": "Use item_id as canonical key (recommended for auditability).",
+      "note": "If legacy keys exist, map internal_key_suggested to existing tag_key/dim_key."
+    }
+  ]
+}

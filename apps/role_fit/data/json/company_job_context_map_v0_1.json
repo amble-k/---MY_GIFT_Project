@@ -4,9 +4,12 @@
     "id": "company_job_context_map",
     "generated_at": "2026-02-20T08:17:37.988Z",
     "source": "role_fit_options_v0_2.json",
-    "company_categories_n": 10,
+    "company_categories_n": 26,
     "job_families_n": 15,
-    "pairs_n": 150
+    "pairs_n": 390,
+    "context_seed_version": "v0.1",
+    "context_seed_ts": 1771735854453,
+    "expanded_by_options_ts": 1771737519316
   },
   "schema": {
     "key": "company_category::job_family",
@@ -48,15 +51,21 @@
       "company_category": "internet",
       "job_family": "sales",
       "overrides": {
-        "add_required_k_tags": [],
-        "add_required_s_tags": [],
+        "add_required_k_tags": [
+          "product_sense"
+        ],
+        "add_required_s_tags": [
+          "negotiation",
+          "stakeholder_mgmt",
+          "presentation"
+        ],
         "add_required_h_dims": [],
         "remove_required_k_tags": [],
         "remove_required_s_tags": [],
         "remove_required_h_dims": [],
         "weights_patch": null,
-        "a_target_patch": null,
-        "notes": ""
+        "a_target_patch": 0.68,
+        "notes": "互联网销售：产品理解+谈判沟通+汇报"
       }
     },
     {
@@ -80,15 +89,22 @@
       "company_category": "internet",
       "job_family": "product",
       "overrides": {
-        "add_required_k_tags": [],
-        "add_required_s_tags": [],
+        "add_required_k_tags": [
+          "product_sense",
+          "data_analysis"
+        ],
+        "add_required_s_tags": [
+          "writing",
+          "stakeholder_mgmt",
+          "problem_solving"
+        ],
         "add_required_h_dims": [],
         "remove_required_k_tags": [],
         "remove_required_s_tags": [],
         "remove_required_h_dims": [],
         "weights_patch": null,
-        "a_target_patch": null,
-        "notes": ""
+        "a_target_patch": 0.7,
+        "notes": "互联网产品：需求/沟通/数据驱动"
       }
     },
     {
@@ -272,15 +288,22 @@
       "company_category": "manufacturing",
       "job_family": "management",
       "overrides": {
-        "add_required_k_tags": [],
-        "add_required_s_tags": [],
+        "add_required_k_tags": [
+          "finance_basics",
+          "industry_domain"
+        ],
+        "add_required_s_tags": [
+          "leadership",
+          "process_improve",
+          "stakeholder_mgmt"
+        ],
         "add_required_h_dims": [],
         "remove_required_k_tags": [],
         "remove_required_s_tags": [],
         "remove_required_h_dims": [],
         "weights_patch": null,
-        "a_target_patch": null,
-        "notes": ""
+        "a_target_patch": 0.68,
+        "notes": "制造管理：跨部门协作+经营基础"
       }
     },
     {
@@ -416,15 +439,21 @@
       "company_category": "manufacturing",
       "job_family": "ops",
       "overrides": {
-        "add_required_k_tags": [],
-        "add_required_s_tags": [],
+        "add_required_k_tags": [
+          "industry_domain",
+          "compliance"
+        ],
+        "add_required_s_tags": [
+          "process_improve",
+          "problem_solving"
+        ],
         "add_required_h_dims": [],
         "remove_required_k_tags": [],
         "remove_required_s_tags": [],
         "remove_required_h_dims": [],
         "weights_patch": null,
-        "a_target_patch": null,
-        "notes": ""
+        "a_target_patch": 0.66,
+        "notes": "制造运营：流程改善+现场问题解决+合规"
       }
     },
     {
@@ -528,15 +557,22 @@
       "company_category": "finance",
       "job_family": "sales",
       "overrides": {
-        "add_required_k_tags": [],
-        "add_required_s_tags": [],
+        "add_required_k_tags": [
+          "compliance",
+          "finance_basics"
+        ],
+        "add_required_s_tags": [
+          "negotiation",
+          "stakeholder_mgmt",
+          "presentation"
+        ],
         "add_required_h_dims": [],
         "remove_required_k_tags": [],
         "remove_required_s_tags": [],
         "remove_required_h_dims": [],
         "weights_patch": null,
-        "a_target_patch": null,
-        "notes": ""
+        "a_target_patch": 0.7,
+        "notes": "金融销售：合规+沟通谈判+汇报"
       }
     },
     {
@@ -624,15 +660,22 @@
       "company_category": "finance",
       "job_family": "finance",
       "overrides": {
-        "add_required_k_tags": [],
-        "add_required_s_tags": [],
+        "add_required_k_tags": [
+          "finance_basics",
+          "compliance",
+          "statistics"
+        ],
+        "add_required_s_tags": [
+          "problem_solving",
+          "presentation"
+        ],
         "add_required_h_dims": [],
         "remove_required_k_tags": [],
         "remove_required_s_tags": [],
         "remove_required_h_dims": [],
         "weights_patch": null,
-        "a_target_patch": null,
-        "notes": ""
+        "a_target_patch": 0.7,
+        "notes": "金融财务：合规+财务基础+数据敏感"
       }
     },
     {
@@ -752,15 +795,23 @@
       "company_category": "consulting",
       "job_family": "management",
       "overrides": {
-        "add_required_k_tags": [],
-        "add_required_s_tags": [],
+        "add_required_k_tags": [
+          "finance_basics",
+          "industry_domain"
+        ],
+        "add_required_s_tags": [
+          "presentation",
+          "stakeholder_mgmt",
+          "problem_solving",
+          "process_improve"
+        ],
         "add_required_h_dims": [],
         "remove_required_k_tags": [],
         "remove_required_s_tags": [],
         "remove_required_h_dims": [],
         "weights_patch": null,
-        "a_target_patch": null,
-        "notes": ""
+        "a_target_patch": 0.72,
+        "notes": "咨询管理：结构化表达/利益相关者/流程改善"
       }
     },
     {
@@ -768,15 +819,23 @@
       "company_category": "consulting",
       "job_family": "sales",
       "overrides": {
-        "add_required_k_tags": [],
-        "add_required_s_tags": [],
+        "add_required_k_tags": [
+          "industry_domain",
+          "compliance"
+        ],
+        "add_required_s_tags": [
+          "presentation",
+          "writing",
+          "stakeholder_mgmt",
+          "problem_solving"
+        ],
         "add_required_h_dims": [],
         "remove_required_k_tags": [],
         "remove_required_s_tags": [],
         "remove_required_h_dims": [],
         "weights_patch": null,
-        "a_target_patch": null,
-        "notes": ""
+        "a_target_patch": 0.72,
+        "notes": "咨询公司做销售：强方案/汇报/结构化解决问题，合规意识更重要"
       }
     },
     {
@@ -1024,15 +1083,22 @@
       "company_category": "retail",
       "job_family": "marketing",
       "overrides": {
-        "add_required_k_tags": [],
-        "add_required_s_tags": [],
+        "add_required_k_tags": [
+          "marketing_basics",
+          "data_analysis"
+        ],
+        "add_required_s_tags": [
+          "data_viz",
+          "research",
+          "problem_solving"
+        ],
         "add_required_h_dims": [],
         "remove_required_k_tags": [],
         "remove_required_s_tags": [],
         "remove_required_h_dims": [],
         "weights_patch": null,
-        "a_target_patch": null,
-        "notes": ""
+        "a_target_patch": 0.65,
+        "notes": "零售市场：数据+调研+转化"
       }
     },
     {
@@ -1248,15 +1314,22 @@
       "company_category": "healthcare",
       "job_family": "sales",
       "overrides": {
-        "add_required_k_tags": [],
-        "add_required_s_tags": [],
+        "add_required_k_tags": [
+          "industry_domain",
+          "compliance"
+        ],
+        "add_required_s_tags": [
+          "negotiation",
+          "stakeholder_mgmt",
+          "presentation"
+        ],
         "add_required_h_dims": [],
         "remove_required_k_tags": [],
         "remove_required_s_tags": [],
         "remove_required_h_dims": [],
         "weights_patch": null,
-        "a_target_patch": null,
-        "notes": ""
+        "a_target_patch": 0.68,
+        "notes": "医药销售：合规+对客沟通+行业知识"
       }
     },
     {
@@ -1264,15 +1337,22 @@
       "company_category": "healthcare",
       "job_family": "marketing",
       "overrides": {
-        "add_required_k_tags": [],
-        "add_required_s_tags": [],
+        "add_required_k_tags": [
+          "industry_domain",
+          "compliance"
+        ],
+        "add_required_s_tags": [
+          "writing",
+          "presentation",
+          "research"
+        ],
         "add_required_h_dims": [],
         "remove_required_k_tags": [],
         "remove_required_s_tags": [],
         "remove_required_h_dims": [],
         "weights_patch": null,
-        "a_target_patch": null,
-        "notes": ""
+        "a_target_patch": 0.66,
+        "notes": "医疗市场：调研/表达/合规"
       }
     },
     {
@@ -2414,6 +2494,3846 @@
     {
       "key": "other::supply_chain",
       "company_category": "other",
+      "job_family": "supply_chain",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "sier::management",
+      "company_category": "sier",
+      "job_family": "management",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "sier::sales",
+      "company_category": "sier",
+      "job_family": "sales",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "sier::marketing",
+      "company_category": "sier",
+      "job_family": "marketing",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "sier::product",
+      "company_category": "sier",
+      "job_family": "product",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "sier::bizdev",
+      "company_category": "sier",
+      "job_family": "bizdev",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "sier::customer_success",
+      "company_category": "sier",
+      "job_family": "customer_success",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "sier::hr",
+      "company_category": "sier",
+      "job_family": "hr",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "sier::finance",
+      "company_category": "sier",
+      "job_family": "finance",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "sier::legal",
+      "company_category": "sier",
+      "job_family": "legal",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "sier::ops",
+      "company_category": "sier",
+      "job_family": "ops",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "sier::engineering",
+      "company_category": "sier",
+      "job_family": "engineering",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "sier::data",
+      "company_category": "sier",
+      "job_family": "data",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "sier::design",
+      "company_category": "sier",
+      "job_family": "design",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "sier::consulting",
+      "company_category": "sier",
+      "job_family": "consulting",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "sier::supply_chain",
+      "company_category": "sier",
+      "job_family": "supply_chain",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "software_vendor::management",
+      "company_category": "software_vendor",
+      "job_family": "management",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "software_vendor::sales",
+      "company_category": "software_vendor",
+      "job_family": "sales",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "software_vendor::marketing",
+      "company_category": "software_vendor",
+      "job_family": "marketing",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "software_vendor::product",
+      "company_category": "software_vendor",
+      "job_family": "product",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "software_vendor::bizdev",
+      "company_category": "software_vendor",
+      "job_family": "bizdev",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "software_vendor::customer_success",
+      "company_category": "software_vendor",
+      "job_family": "customer_success",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "software_vendor::hr",
+      "company_category": "software_vendor",
+      "job_family": "hr",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "software_vendor::finance",
+      "company_category": "software_vendor",
+      "job_family": "finance",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "software_vendor::legal",
+      "company_category": "software_vendor",
+      "job_family": "legal",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "software_vendor::ops",
+      "company_category": "software_vendor",
+      "job_family": "ops",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "software_vendor::engineering",
+      "company_category": "software_vendor",
+      "job_family": "engineering",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "software_vendor::data",
+      "company_category": "software_vendor",
+      "job_family": "data",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "software_vendor::design",
+      "company_category": "software_vendor",
+      "job_family": "design",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "software_vendor::consulting",
+      "company_category": "software_vendor",
+      "job_family": "consulting",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "software_vendor::supply_chain",
+      "company_category": "software_vendor",
+      "job_family": "supply_chain",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "fintech::management",
+      "company_category": "fintech",
+      "job_family": "management",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "fintech::sales",
+      "company_category": "fintech",
+      "job_family": "sales",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "fintech::marketing",
+      "company_category": "fintech",
+      "job_family": "marketing",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "fintech::product",
+      "company_category": "fintech",
+      "job_family": "product",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "fintech::bizdev",
+      "company_category": "fintech",
+      "job_family": "bizdev",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "fintech::customer_success",
+      "company_category": "fintech",
+      "job_family": "customer_success",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "fintech::hr",
+      "company_category": "fintech",
+      "job_family": "hr",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "fintech::finance",
+      "company_category": "fintech",
+      "job_family": "finance",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "fintech::legal",
+      "company_category": "fintech",
+      "job_family": "legal",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "fintech::ops",
+      "company_category": "fintech",
+      "job_family": "ops",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "fintech::engineering",
+      "company_category": "fintech",
+      "job_family": "engineering",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "fintech::data",
+      "company_category": "fintech",
+      "job_family": "data",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "fintech::design",
+      "company_category": "fintech",
+      "job_family": "design",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "fintech::consulting",
+      "company_category": "fintech",
+      "job_family": "consulting",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "fintech::supply_chain",
+      "company_category": "fintech",
+      "job_family": "supply_chain",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "automotive::management",
+      "company_category": "automotive",
+      "job_family": "management",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "automotive::sales",
+      "company_category": "automotive",
+      "job_family": "sales",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "automotive::marketing",
+      "company_category": "automotive",
+      "job_family": "marketing",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "automotive::product",
+      "company_category": "automotive",
+      "job_family": "product",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "automotive::bizdev",
+      "company_category": "automotive",
+      "job_family": "bizdev",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "automotive::customer_success",
+      "company_category": "automotive",
+      "job_family": "customer_success",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "automotive::hr",
+      "company_category": "automotive",
+      "job_family": "hr",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "automotive::finance",
+      "company_category": "automotive",
+      "job_family": "finance",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "automotive::legal",
+      "company_category": "automotive",
+      "job_family": "legal",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "automotive::ops",
+      "company_category": "automotive",
+      "job_family": "ops",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "automotive::engineering",
+      "company_category": "automotive",
+      "job_family": "engineering",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "automotive::data",
+      "company_category": "automotive",
+      "job_family": "data",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "automotive::design",
+      "company_category": "automotive",
+      "job_family": "design",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "automotive::consulting",
+      "company_category": "automotive",
+      "job_family": "consulting",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "automotive::supply_chain",
+      "company_category": "automotive",
+      "job_family": "supply_chain",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "electronics::management",
+      "company_category": "electronics",
+      "job_family": "management",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "electronics::sales",
+      "company_category": "electronics",
+      "job_family": "sales",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "electronics::marketing",
+      "company_category": "electronics",
+      "job_family": "marketing",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "electronics::product",
+      "company_category": "electronics",
+      "job_family": "product",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "electronics::bizdev",
+      "company_category": "electronics",
+      "job_family": "bizdev",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "electronics::customer_success",
+      "company_category": "electronics",
+      "job_family": "customer_success",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "electronics::hr",
+      "company_category": "electronics",
+      "job_family": "hr",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "electronics::finance",
+      "company_category": "electronics",
+      "job_family": "finance",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "electronics::legal",
+      "company_category": "electronics",
+      "job_family": "legal",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "electronics::ops",
+      "company_category": "electronics",
+      "job_family": "ops",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "electronics::engineering",
+      "company_category": "electronics",
+      "job_family": "engineering",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "electronics::data",
+      "company_category": "electronics",
+      "job_family": "data",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "electronics::design",
+      "company_category": "electronics",
+      "job_family": "design",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "electronics::consulting",
+      "company_category": "electronics",
+      "job_family": "consulting",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "electronics::supply_chain",
+      "company_category": "electronics",
+      "job_family": "supply_chain",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "telecom::management",
+      "company_category": "telecom",
+      "job_family": "management",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "telecom::sales",
+      "company_category": "telecom",
+      "job_family": "sales",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "telecom::marketing",
+      "company_category": "telecom",
+      "job_family": "marketing",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "telecom::product",
+      "company_category": "telecom",
+      "job_family": "product",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "telecom::bizdev",
+      "company_category": "telecom",
+      "job_family": "bizdev",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "telecom::customer_success",
+      "company_category": "telecom",
+      "job_family": "customer_success",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "telecom::hr",
+      "company_category": "telecom",
+      "job_family": "hr",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "telecom::finance",
+      "company_category": "telecom",
+      "job_family": "finance",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "telecom::legal",
+      "company_category": "telecom",
+      "job_family": "legal",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "telecom::ops",
+      "company_category": "telecom",
+      "job_family": "ops",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "telecom::engineering",
+      "company_category": "telecom",
+      "job_family": "engineering",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "telecom::data",
+      "company_category": "telecom",
+      "job_family": "data",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "telecom::design",
+      "company_category": "telecom",
+      "job_family": "design",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "telecom::consulting",
+      "company_category": "telecom",
+      "job_family": "consulting",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "telecom::supply_chain",
+      "company_category": "telecom",
+      "job_family": "supply_chain",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "ecommerce::management",
+      "company_category": "ecommerce",
+      "job_family": "management",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "ecommerce::sales",
+      "company_category": "ecommerce",
+      "job_family": "sales",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "ecommerce::marketing",
+      "company_category": "ecommerce",
+      "job_family": "marketing",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "ecommerce::product",
+      "company_category": "ecommerce",
+      "job_family": "product",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "ecommerce::bizdev",
+      "company_category": "ecommerce",
+      "job_family": "bizdev",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "ecommerce::customer_success",
+      "company_category": "ecommerce",
+      "job_family": "customer_success",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "ecommerce::hr",
+      "company_category": "ecommerce",
+      "job_family": "hr",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "ecommerce::finance",
+      "company_category": "ecommerce",
+      "job_family": "finance",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "ecommerce::legal",
+      "company_category": "ecommerce",
+      "job_family": "legal",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "ecommerce::ops",
+      "company_category": "ecommerce",
+      "job_family": "ops",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "ecommerce::engineering",
+      "company_category": "ecommerce",
+      "job_family": "engineering",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "ecommerce::data",
+      "company_category": "ecommerce",
+      "job_family": "data",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "ecommerce::design",
+      "company_category": "ecommerce",
+      "job_family": "design",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "ecommerce::consulting",
+      "company_category": "ecommerce",
+      "job_family": "consulting",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "ecommerce::supply_chain",
+      "company_category": "ecommerce",
+      "job_family": "supply_chain",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "logistics::management",
+      "company_category": "logistics",
+      "job_family": "management",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "logistics::sales",
+      "company_category": "logistics",
+      "job_family": "sales",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "logistics::marketing",
+      "company_category": "logistics",
+      "job_family": "marketing",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "logistics::product",
+      "company_category": "logistics",
+      "job_family": "product",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "logistics::bizdev",
+      "company_category": "logistics",
+      "job_family": "bizdev",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "logistics::customer_success",
+      "company_category": "logistics",
+      "job_family": "customer_success",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "logistics::hr",
+      "company_category": "logistics",
+      "job_family": "hr",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "logistics::finance",
+      "company_category": "logistics",
+      "job_family": "finance",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "logistics::legal",
+      "company_category": "logistics",
+      "job_family": "legal",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "logistics::ops",
+      "company_category": "logistics",
+      "job_family": "ops",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "logistics::engineering",
+      "company_category": "logistics",
+      "job_family": "engineering",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "logistics::data",
+      "company_category": "logistics",
+      "job_family": "data",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "logistics::design",
+      "company_category": "logistics",
+      "job_family": "design",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "logistics::consulting",
+      "company_category": "logistics",
+      "job_family": "consulting",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "logistics::supply_chain",
+      "company_category": "logistics",
+      "job_family": "supply_chain",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "pharma::management",
+      "company_category": "pharma",
+      "job_family": "management",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "pharma::sales",
+      "company_category": "pharma",
+      "job_family": "sales",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "pharma::marketing",
+      "company_category": "pharma",
+      "job_family": "marketing",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "pharma::product",
+      "company_category": "pharma",
+      "job_family": "product",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "pharma::bizdev",
+      "company_category": "pharma",
+      "job_family": "bizdev",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "pharma::customer_success",
+      "company_category": "pharma",
+      "job_family": "customer_success",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "pharma::hr",
+      "company_category": "pharma",
+      "job_family": "hr",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "pharma::finance",
+      "company_category": "pharma",
+      "job_family": "finance",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "pharma::legal",
+      "company_category": "pharma",
+      "job_family": "legal",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "pharma::ops",
+      "company_category": "pharma",
+      "job_family": "ops",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "pharma::engineering",
+      "company_category": "pharma",
+      "job_family": "engineering",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "pharma::data",
+      "company_category": "pharma",
+      "job_family": "data",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "pharma::design",
+      "company_category": "pharma",
+      "job_family": "design",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "pharma::consulting",
+      "company_category": "pharma",
+      "job_family": "consulting",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "pharma::supply_chain",
+      "company_category": "pharma",
+      "job_family": "supply_chain",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "media::management",
+      "company_category": "media",
+      "job_family": "management",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "media::sales",
+      "company_category": "media",
+      "job_family": "sales",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "media::marketing",
+      "company_category": "media",
+      "job_family": "marketing",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "media::product",
+      "company_category": "media",
+      "job_family": "product",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "media::bizdev",
+      "company_category": "media",
+      "job_family": "bizdev",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "media::customer_success",
+      "company_category": "media",
+      "job_family": "customer_success",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "media::hr",
+      "company_category": "media",
+      "job_family": "hr",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "media::finance",
+      "company_category": "media",
+      "job_family": "finance",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "media::legal",
+      "company_category": "media",
+      "job_family": "legal",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "media::ops",
+      "company_category": "media",
+      "job_family": "ops",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "media::engineering",
+      "company_category": "media",
+      "job_family": "engineering",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "media::data",
+      "company_category": "media",
+      "job_family": "data",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "media::design",
+      "company_category": "media",
+      "job_family": "design",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "media::consulting",
+      "company_category": "media",
+      "job_family": "consulting",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "media::supply_chain",
+      "company_category": "media",
+      "job_family": "supply_chain",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "real_estate::management",
+      "company_category": "real_estate",
+      "job_family": "management",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "real_estate::sales",
+      "company_category": "real_estate",
+      "job_family": "sales",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "real_estate::marketing",
+      "company_category": "real_estate",
+      "job_family": "marketing",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "real_estate::product",
+      "company_category": "real_estate",
+      "job_family": "product",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "real_estate::bizdev",
+      "company_category": "real_estate",
+      "job_family": "bizdev",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "real_estate::customer_success",
+      "company_category": "real_estate",
+      "job_family": "customer_success",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "real_estate::hr",
+      "company_category": "real_estate",
+      "job_family": "hr",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "real_estate::finance",
+      "company_category": "real_estate",
+      "job_family": "finance",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "real_estate::legal",
+      "company_category": "real_estate",
+      "job_family": "legal",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "real_estate::ops",
+      "company_category": "real_estate",
+      "job_family": "ops",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "real_estate::engineering",
+      "company_category": "real_estate",
+      "job_family": "engineering",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "real_estate::data",
+      "company_category": "real_estate",
+      "job_family": "data",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "real_estate::design",
+      "company_category": "real_estate",
+      "job_family": "design",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "real_estate::consulting",
+      "company_category": "real_estate",
+      "job_family": "consulting",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "real_estate::supply_chain",
+      "company_category": "real_estate",
+      "job_family": "supply_chain",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "construction::management",
+      "company_category": "construction",
+      "job_family": "management",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "construction::sales",
+      "company_category": "construction",
+      "job_family": "sales",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "construction::marketing",
+      "company_category": "construction",
+      "job_family": "marketing",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "construction::product",
+      "company_category": "construction",
+      "job_family": "product",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "construction::bizdev",
+      "company_category": "construction",
+      "job_family": "bizdev",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "construction::customer_success",
+      "company_category": "construction",
+      "job_family": "customer_success",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "construction::hr",
+      "company_category": "construction",
+      "job_family": "hr",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "construction::finance",
+      "company_category": "construction",
+      "job_family": "finance",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "construction::legal",
+      "company_category": "construction",
+      "job_family": "legal",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "construction::ops",
+      "company_category": "construction",
+      "job_family": "ops",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "construction::engineering",
+      "company_category": "construction",
+      "job_family": "engineering",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "construction::data",
+      "company_category": "construction",
+      "job_family": "data",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "construction::design",
+      "company_category": "construction",
+      "job_family": "design",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "construction::consulting",
+      "company_category": "construction",
+      "job_family": "consulting",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "construction::supply_chain",
+      "company_category": "construction",
+      "job_family": "supply_chain",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "energy::management",
+      "company_category": "energy",
+      "job_family": "management",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "energy::sales",
+      "company_category": "energy",
+      "job_family": "sales",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "energy::marketing",
+      "company_category": "energy",
+      "job_family": "marketing",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "energy::product",
+      "company_category": "energy",
+      "job_family": "product",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "energy::bizdev",
+      "company_category": "energy",
+      "job_family": "bizdev",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "energy::customer_success",
+      "company_category": "energy",
+      "job_family": "customer_success",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "energy::hr",
+      "company_category": "energy",
+      "job_family": "hr",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "energy::finance",
+      "company_category": "energy",
+      "job_family": "finance",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "energy::legal",
+      "company_category": "energy",
+      "job_family": "legal",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "energy::ops",
+      "company_category": "energy",
+      "job_family": "ops",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "energy::engineering",
+      "company_category": "energy",
+      "job_family": "engineering",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "energy::data",
+      "company_category": "energy",
+      "job_family": "data",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "energy::design",
+      "company_category": "energy",
+      "job_family": "design",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "energy::consulting",
+      "company_category": "energy",
+      "job_family": "consulting",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "energy::supply_chain",
+      "company_category": "energy",
+      "job_family": "supply_chain",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "government::management",
+      "company_category": "government",
+      "job_family": "management",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "government::sales",
+      "company_category": "government",
+      "job_family": "sales",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "government::marketing",
+      "company_category": "government",
+      "job_family": "marketing",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "government::product",
+      "company_category": "government",
+      "job_family": "product",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "government::bizdev",
+      "company_category": "government",
+      "job_family": "bizdev",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "government::customer_success",
+      "company_category": "government",
+      "job_family": "customer_success",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "government::hr",
+      "company_category": "government",
+      "job_family": "hr",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "government::finance",
+      "company_category": "government",
+      "job_family": "finance",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "government::legal",
+      "company_category": "government",
+      "job_family": "legal",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "government::ops",
+      "company_category": "government",
+      "job_family": "ops",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "government::engineering",
+      "company_category": "government",
+      "job_family": "engineering",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "government::data",
+      "company_category": "government",
+      "job_family": "data",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "government::design",
+      "company_category": "government",
+      "job_family": "design",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "government::consulting",
+      "company_category": "government",
+      "job_family": "consulting",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "government::supply_chain",
+      "company_category": "government",
+      "job_family": "supply_chain",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "ngo::management",
+      "company_category": "ngo",
+      "job_family": "management",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "ngo::sales",
+      "company_category": "ngo",
+      "job_family": "sales",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "ngo::marketing",
+      "company_category": "ngo",
+      "job_family": "marketing",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "ngo::product",
+      "company_category": "ngo",
+      "job_family": "product",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "ngo::bizdev",
+      "company_category": "ngo",
+      "job_family": "bizdev",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "ngo::customer_success",
+      "company_category": "ngo",
+      "job_family": "customer_success",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "ngo::hr",
+      "company_category": "ngo",
+      "job_family": "hr",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "ngo::finance",
+      "company_category": "ngo",
+      "job_family": "finance",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "ngo::legal",
+      "company_category": "ngo",
+      "job_family": "legal",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "ngo::ops",
+      "company_category": "ngo",
+      "job_family": "ops",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "ngo::engineering",
+      "company_category": "ngo",
+      "job_family": "engineering",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "ngo::data",
+      "company_category": "ngo",
+      "job_family": "data",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "ngo::design",
+      "company_category": "ngo",
+      "job_family": "design",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "ngo::consulting",
+      "company_category": "ngo",
+      "job_family": "consulting",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "ngo::supply_chain",
+      "company_category": "ngo",
+      "job_family": "supply_chain",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "enterprise::management",
+      "company_category": "enterprise",
+      "job_family": "management",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "enterprise::sales",
+      "company_category": "enterprise",
+      "job_family": "sales",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "enterprise::marketing",
+      "company_category": "enterprise",
+      "job_family": "marketing",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "enterprise::product",
+      "company_category": "enterprise",
+      "job_family": "product",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "enterprise::bizdev",
+      "company_category": "enterprise",
+      "job_family": "bizdev",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "enterprise::customer_success",
+      "company_category": "enterprise",
+      "job_family": "customer_success",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "enterprise::hr",
+      "company_category": "enterprise",
+      "job_family": "hr",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "enterprise::finance",
+      "company_category": "enterprise",
+      "job_family": "finance",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "enterprise::legal",
+      "company_category": "enterprise",
+      "job_family": "legal",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "enterprise::ops",
+      "company_category": "enterprise",
+      "job_family": "ops",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "enterprise::engineering",
+      "company_category": "enterprise",
+      "job_family": "engineering",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "enterprise::data",
+      "company_category": "enterprise",
+      "job_family": "data",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "enterprise::design",
+      "company_category": "enterprise",
+      "job_family": "design",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "enterprise::consulting",
+      "company_category": "enterprise",
+      "job_family": "consulting",
+      "overrides": {
+        "add_required_k_tags": [],
+        "add_required_s_tags": [],
+        "add_required_h_dims": [],
+        "remove_required_k_tags": [],
+        "remove_required_s_tags": [],
+        "remove_required_h_dims": [],
+        "weights_patch": null,
+        "a_target_patch": null,
+        "notes": ""
+      }
+    },
+    {
+      "key": "enterprise::supply_chain",
+      "company_category": "enterprise",
       "job_family": "supply_chain",
       "overrides": {
         "add_required_k_tags": [],

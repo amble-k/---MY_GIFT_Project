@@ -1,0 +1,1309 @@
+{
+  "meta": {
+    "version": "v0.2",
+    "ts": 1771745608769,
+    "source": "role_fit_options_v0_2.job_families",
+    "updated_ts": 1771750269009
+  },
+  "families": [
+    {
+      "key": "management",
+      "title": "经营/管理",
+      "summary": "该类别岗位的核心工作目标、协作方式与衡量指标会围绕「经营/管理」展开。",
+      "kash_weights": {
+        "K": 0.35,
+        "S": 0.35,
+        "A": 0.2,
+        "H": 0.1
+      },
+      "core_K_tags": [],
+      "core_S_tags": [],
+      "core_H_dims": [],
+      "a_target_default": 0.7,
+      "a_alpha_default": 1,
+      "notes": "",
+      "standard": {
+        "key": "management",
+        "label_zh": "",
+        "positioning": {
+          "what_it_is": "",
+          "what_it_is_not": "",
+          "typical_outputs": []
+        },
+        "standard_model": {
+          "summary": "",
+          "differentiators": [],
+          "core_success_factors": []
+        },
+        "kash": {
+          "weights": {
+            "K": 0.3,
+            "S": 0.35,
+            "A": 0.2,
+            "H": 0.15
+          },
+          "K_focus": [],
+          "S_focus": [],
+          "H_focus": [],
+          "A_focus_note": ""
+        },
+        "scoring_guidance": {
+          "what_user_inputs_matter": [],
+          "how_to_validate": [],
+          "common_false_positives": []
+        },
+        "growth_path": {
+          "hard_to_copy": [],
+          "learnable_in_2_weeks": [],
+          "learnable_in_2_months": []
+        },
+        "must_have": {
+          "required_k_tags": [
+            "cs_basics",
+            "sql",
+            "data_analysis"
+          ],
+          "required_s_tags": [
+            "writing",
+            "presentation",
+            "stakeholder_mgmt",
+            "project_mgmt"
+          ],
+          "required_h_dims": [
+            "punctuality",
+            "followthrough",
+            "planning",
+            "execution"
+          ],
+          "a_target": 0.7,
+          "a_alpha": 1
+        },
+        "kash_weights": {
+          "K": 0.2,
+          "S": 0.35,
+          "A": 0.25,
+          "H": 0.2
+        }
+      }
+    },
+    {
+      "key": "sales",
+      "title": "销售",
+      "summary": "该类别岗位的核心工作目标、协作方式与衡量指标会围绕「销售」展开。",
+      "kash_weights": {
+        "K": 0.35,
+        "S": 0.35,
+        "A": 0.2,
+        "H": 0.1
+      },
+      "core_K_tags": [],
+      "core_S_tags": [],
+      "core_H_dims": [],
+      "a_target_default": 0.7,
+      "a_alpha_default": 1,
+      "notes": "",
+      "standard": {
+        "key": "sales",
+        "label_zh": "销售",
+        "positioning": {
+          "what_it_is": "以客户价值与商业结果为导向，推进从需求识别→方案→谈判→成交→续约的闭环。",
+          "what_it_is_not": "不是单纯“口才好/会聊天”；核心是结构化推进与结果负责。",
+          "typical_outputs": [
+            "客户分层与机会清单",
+            "方案/报价/条款版本迭代",
+            "谈判纪要与推进计划",
+            "复盘：赢单/丢单原因与动作"
+          ]
+        },
+        "standard_model": {
+          "summary": "销售类岗位的标准是“可重复的成交机制”：能把复杂协作拆成可推进的步骤，并在关键节点拿到客户承诺。",
+          "differentiators": [
+            "与市场不同：市场做线索与认知，销售对成交结果负责",
+            "与客户成功不同：CS偏交付与续约，销售偏开拓与成交"
+          ],
+          "core_success_factors": [
+            "需求洞察与问题定义",
+            "利益相关者管理",
+            "谈判与推进节奏控制",
+            "结果导向复盘"
+          ]
+        },
+        "kash": {
+          "weights": {
+            "K": 0.25,
+            "S": 0.45,
+            "A": 0.15,
+            "H": 0.15
+          },
+          "K_focus": [
+            "industry_domain",
+            "project_mgmt",
+            "marketing_basics"
+          ],
+          "S_focus": [
+            "stakeholder_mgmt",
+            "negotiation",
+            "problem_solving",
+            "presentation",
+            "writing"
+          ],
+          "H_focus": [
+            "execution",
+            "followthrough",
+            "reflection"
+          ],
+          "A_focus_note": "更看重外向沟通与推进力，但高压场景下的稳定性同样关键。"
+        },
+        "scoring_guidance": {
+          "what_user_inputs_matter": [
+            "可量化业绩/指标",
+            "典型成交案例（背景/行动/结果）",
+            "谈判或跨团队推进的证据",
+            "复盘习惯与方法"
+          ],
+          "how_to_validate": [
+            "提供1页案例：客户/目标/动作/结果/复盘",
+            "展示谈判纪要或推进计划（脱敏）",
+            "用指标证明可重复（连续季度/漏斗）"
+          ],
+          "common_false_positives": [
+            "只描述沟通但无结果",
+            "只有头衔/年限没有案例",
+            "把执行当成‘加班’而非闭环能力"
+          ]
+        },
+        "growth_path": {
+          "hard_to_copy": [
+            "高压下保持节奏推进",
+            "跨多方利益的谈判取舍"
+          ],
+          "learnable_in_2_weeks": [
+            "整理2个可讲的成交案例（STAR+数字）",
+            "做一份标准推进模板（会议纪要/下一步）",
+            "补齐常用汇报结构（1页）"
+          ],
+          "learnable_in_2_months": [
+            "搭建个人漏斗与复盘体系",
+            "形成行业话术与异议库"
+          ]
+        },
+        "must_have": {
+          "required_k_tags": [
+            "cs_basics",
+            "sql",
+            "data_analysis"
+          ],
+          "required_s_tags": [
+            "writing",
+            "presentation",
+            "stakeholder_mgmt",
+            "project_mgmt"
+          ],
+          "required_h_dims": [
+            "punctuality",
+            "followthrough",
+            "planning",
+            "execution"
+          ],
+          "a_target": 0.7,
+          "a_alpha": 1
+        },
+        "kash_weights": {
+          "K": 0.2,
+          "S": 0.35,
+          "A": 0.25,
+          "H": 0.2
+        }
+      }
+    },
+    {
+      "key": "marketing",
+      "title": "市场/品牌",
+      "summary": "该类别岗位的核心工作目标、协作方式与衡量指标会围绕「市场/品牌」展开。",
+      "kash_weights": {
+        "K": 0.35,
+        "S": 0.35,
+        "A": 0.2,
+        "H": 0.1
+      },
+      "core_K_tags": [],
+      "core_S_tags": [],
+      "core_H_dims": [],
+      "a_target_default": 0.7,
+      "a_alpha_default": 1,
+      "notes": "",
+      "standard": {
+        "key": "marketing",
+        "label_zh": "",
+        "positioning": {
+          "what_it_is": "",
+          "what_it_is_not": "",
+          "typical_outputs": []
+        },
+        "standard_model": {
+          "summary": "",
+          "differentiators": [],
+          "core_success_factors": []
+        },
+        "kash": {
+          "weights": {
+            "K": 0.3,
+            "S": 0.35,
+            "A": 0.2,
+            "H": 0.15
+          },
+          "K_focus": [],
+          "S_focus": [],
+          "H_focus": [],
+          "A_focus_note": ""
+        },
+        "scoring_guidance": {
+          "what_user_inputs_matter": [],
+          "how_to_validate": [],
+          "common_false_positives": []
+        },
+        "growth_path": {
+          "hard_to_copy": [],
+          "learnable_in_2_weeks": [],
+          "learnable_in_2_months": []
+        },
+        "must_have": {
+          "required_k_tags": [
+            "cs_basics",
+            "sql",
+            "data_analysis"
+          ],
+          "required_s_tags": [
+            "writing",
+            "presentation",
+            "stakeholder_mgmt",
+            "project_mgmt"
+          ],
+          "required_h_dims": [
+            "punctuality",
+            "followthrough",
+            "planning",
+            "execution"
+          ],
+          "a_target": 0.7,
+          "a_alpha": 1
+        },
+        "kash_weights": {
+          "K": 0.2,
+          "S": 0.35,
+          "A": 0.25,
+          "H": 0.2
+        }
+      }
+    },
+    {
+      "key": "product",
+      "title": "产品",
+      "summary": "该类别岗位的核心工作目标、协作方式与衡量指标会围绕「产品」展开。",
+      "kash_weights": {
+        "K": 0.35,
+        "S": 0.35,
+        "A": 0.2,
+        "H": 0.1
+      },
+      "core_K_tags": [],
+      "core_S_tags": [],
+      "core_H_dims": [],
+      "a_target_default": 0.7,
+      "a_alpha_default": 1,
+      "notes": "",
+      "standard": {
+        "key": "product",
+        "label_zh": "",
+        "positioning": {
+          "what_it_is": "",
+          "what_it_is_not": "",
+          "typical_outputs": []
+        },
+        "standard_model": {
+          "summary": "",
+          "differentiators": [],
+          "core_success_factors": []
+        },
+        "kash": {
+          "weights": {
+            "K": 0.3,
+            "S": 0.35,
+            "A": 0.2,
+            "H": 0.15
+          },
+          "K_focus": [],
+          "S_focus": [],
+          "H_focus": [],
+          "A_focus_note": ""
+        },
+        "scoring_guidance": {
+          "what_user_inputs_matter": [],
+          "how_to_validate": [],
+          "common_false_positives": []
+        },
+        "growth_path": {
+          "hard_to_copy": [],
+          "learnable_in_2_weeks": [],
+          "learnable_in_2_months": []
+        },
+        "must_have": {
+          "required_k_tags": [
+            "cs_basics",
+            "sql",
+            "data_analysis"
+          ],
+          "required_s_tags": [
+            "writing",
+            "presentation",
+            "stakeholder_mgmt",
+            "project_mgmt"
+          ],
+          "required_h_dims": [
+            "punctuality",
+            "followthrough",
+            "planning",
+            "execution"
+          ],
+          "a_target": 0.7,
+          "a_alpha": 1
+        },
+        "kash_weights": {
+          "K": 0.2,
+          "S": 0.35,
+          "A": 0.25,
+          "H": 0.2
+        }
+      }
+    },
+    {
+      "key": "bizdev",
+      "title": "业务发展/联盟",
+      "summary": "该类别岗位的核心工作目标、协作方式与衡量指标会围绕「业务发展/联盟」展开。",
+      "kash_weights": {
+        "K": 0.35,
+        "S": 0.35,
+        "A": 0.2,
+        "H": 0.1
+      },
+      "core_K_tags": [],
+      "core_S_tags": [],
+      "core_H_dims": [],
+      "a_target_default": 0.7,
+      "a_alpha_default": 1,
+      "notes": "",
+      "standard": {
+        "key": "bizdev",
+        "label_zh": "",
+        "positioning": {
+          "what_it_is": "",
+          "what_it_is_not": "",
+          "typical_outputs": []
+        },
+        "standard_model": {
+          "summary": "",
+          "differentiators": [],
+          "core_success_factors": []
+        },
+        "kash": {
+          "weights": {
+            "K": 0.3,
+            "S": 0.35,
+            "A": 0.2,
+            "H": 0.15
+          },
+          "K_focus": [],
+          "S_focus": [],
+          "H_focus": [],
+          "A_focus_note": ""
+        },
+        "scoring_guidance": {
+          "what_user_inputs_matter": [],
+          "how_to_validate": [],
+          "common_false_positives": []
+        },
+        "growth_path": {
+          "hard_to_copy": [],
+          "learnable_in_2_weeks": [],
+          "learnable_in_2_months": []
+        },
+        "must_have": {
+          "required_k_tags": [
+            "cs_basics",
+            "sql",
+            "data_analysis"
+          ],
+          "required_s_tags": [
+            "writing",
+            "presentation",
+            "stakeholder_mgmt",
+            "project_mgmt"
+          ],
+          "required_h_dims": [
+            "punctuality",
+            "followthrough",
+            "planning",
+            "execution"
+          ],
+          "a_target": 0.7,
+          "a_alpha": 1
+        },
+        "kash_weights": {
+          "K": 0.2,
+          "S": 0.35,
+          "A": 0.25,
+          "H": 0.2
+        }
+      }
+    },
+    {
+      "key": "customer_success",
+      "title": "客户成功/客服",
+      "summary": "该类别岗位的核心工作目标、协作方式与衡量指标会围绕「客户成功/客服」展开。",
+      "kash_weights": {
+        "K": 0.35,
+        "S": 0.35,
+        "A": 0.2,
+        "H": 0.1
+      },
+      "core_K_tags": [],
+      "core_S_tags": [],
+      "core_H_dims": [],
+      "a_target_default": 0.7,
+      "a_alpha_default": 1,
+      "notes": "",
+      "standard": {
+        "key": "customer_success",
+        "label_zh": "",
+        "positioning": {
+          "what_it_is": "",
+          "what_it_is_not": "",
+          "typical_outputs": []
+        },
+        "standard_model": {
+          "summary": "",
+          "differentiators": [],
+          "core_success_factors": []
+        },
+        "kash": {
+          "weights": {
+            "K": 0.3,
+            "S": 0.35,
+            "A": 0.2,
+            "H": 0.15
+          },
+          "K_focus": [],
+          "S_focus": [],
+          "H_focus": [],
+          "A_focus_note": ""
+        },
+        "scoring_guidance": {
+          "what_user_inputs_matter": [],
+          "how_to_validate": [],
+          "common_false_positives": []
+        },
+        "growth_path": {
+          "hard_to_copy": [],
+          "learnable_in_2_weeks": [],
+          "learnable_in_2_months": []
+        },
+        "must_have": {
+          "required_k_tags": [
+            "cs_basics",
+            "sql",
+            "data_analysis"
+          ],
+          "required_s_tags": [
+            "writing",
+            "presentation",
+            "stakeholder_mgmt",
+            "project_mgmt"
+          ],
+          "required_h_dims": [
+            "punctuality",
+            "followthrough",
+            "planning",
+            "execution"
+          ],
+          "a_target": 0.7,
+          "a_alpha": 1
+        },
+        "kash_weights": {
+          "K": 0.2,
+          "S": 0.35,
+          "A": 0.25,
+          "H": 0.2
+        }
+      }
+    },
+    {
+      "key": "hr",
+      "title": "人力资源",
+      "summary": "该类别岗位的核心工作目标、协作方式与衡量指标会围绕「人力资源」展开。",
+      "kash_weights": {
+        "K": 0.35,
+        "S": 0.35,
+        "A": 0.2,
+        "H": 0.1
+      },
+      "core_K_tags": [],
+      "core_S_tags": [],
+      "core_H_dims": [],
+      "a_target_default": 0.7,
+      "a_alpha_default": 1,
+      "notes": "",
+      "standard": {
+        "key": "hr",
+        "label_zh": "",
+        "positioning": {
+          "what_it_is": "",
+          "what_it_is_not": "",
+          "typical_outputs": []
+        },
+        "standard_model": {
+          "summary": "",
+          "differentiators": [],
+          "core_success_factors": []
+        },
+        "kash": {
+          "weights": {
+            "K": 0.3,
+            "S": 0.35,
+            "A": 0.2,
+            "H": 0.15
+          },
+          "K_focus": [],
+          "S_focus": [],
+          "H_focus": [],
+          "A_focus_note": ""
+        },
+        "scoring_guidance": {
+          "what_user_inputs_matter": [],
+          "how_to_validate": [],
+          "common_false_positives": []
+        },
+        "growth_path": {
+          "hard_to_copy": [],
+          "learnable_in_2_weeks": [],
+          "learnable_in_2_months": []
+        },
+        "must_have": {
+          "required_k_tags": [
+            "cs_basics",
+            "sql",
+            "data_analysis"
+          ],
+          "required_s_tags": [
+            "writing",
+            "presentation",
+            "stakeholder_mgmt",
+            "project_mgmt"
+          ],
+          "required_h_dims": [
+            "punctuality",
+            "followthrough",
+            "planning",
+            "execution"
+          ],
+          "a_target": 0.7,
+          "a_alpha": 1
+        },
+        "kash_weights": {
+          "K": 0.2,
+          "S": 0.35,
+          "A": 0.25,
+          "H": 0.2
+        }
+      }
+    },
+    {
+      "key": "finance",
+      "title": "财务/会计",
+      "summary": "该类别岗位的核心工作目标、协作方式与衡量指标会围绕「财务/会计」展开。",
+      "kash_weights": {
+        "K": 0.35,
+        "S": 0.35,
+        "A": 0.2,
+        "H": 0.1
+      },
+      "core_K_tags": [],
+      "core_S_tags": [],
+      "core_H_dims": [],
+      "a_target_default": 0.7,
+      "a_alpha_default": 1,
+      "notes": "",
+      "standard": {
+        "key": "finance",
+        "label_zh": "",
+        "positioning": {
+          "what_it_is": "",
+          "what_it_is_not": "",
+          "typical_outputs": []
+        },
+        "standard_model": {
+          "summary": "",
+          "differentiators": [],
+          "core_success_factors": []
+        },
+        "kash": {
+          "weights": {
+            "K": 0.3,
+            "S": 0.35,
+            "A": 0.2,
+            "H": 0.15
+          },
+          "K_focus": [],
+          "S_focus": [],
+          "H_focus": [],
+          "A_focus_note": ""
+        },
+        "scoring_guidance": {
+          "what_user_inputs_matter": [],
+          "how_to_validate": [],
+          "common_false_positives": []
+        },
+        "growth_path": {
+          "hard_to_copy": [],
+          "learnable_in_2_weeks": [],
+          "learnable_in_2_months": []
+        },
+        "must_have": {
+          "required_k_tags": [
+            "cs_basics",
+            "sql",
+            "data_analysis"
+          ],
+          "required_s_tags": [
+            "writing",
+            "presentation",
+            "stakeholder_mgmt",
+            "project_mgmt"
+          ],
+          "required_h_dims": [
+            "punctuality",
+            "followthrough",
+            "planning",
+            "execution"
+          ],
+          "a_target": 0.7,
+          "a_alpha": 1
+        },
+        "kash_weights": {
+          "K": 0.2,
+          "S": 0.35,
+          "A": 0.25,
+          "H": 0.2
+        }
+      }
+    },
+    {
+      "key": "legal",
+      "title": "法务/合规",
+      "summary": "该类别岗位的核心工作目标、协作方式与衡量指标会围绕「法务/合规」展开。",
+      "kash_weights": {
+        "K": 0.35,
+        "S": 0.35,
+        "A": 0.2,
+        "H": 0.1
+      },
+      "core_K_tags": [],
+      "core_S_tags": [],
+      "core_H_dims": [],
+      "a_target_default": 0.7,
+      "a_alpha_default": 1,
+      "notes": "",
+      "standard": {
+        "key": "legal",
+        "label_zh": "",
+        "positioning": {
+          "what_it_is": "",
+          "what_it_is_not": "",
+          "typical_outputs": []
+        },
+        "standard_model": {
+          "summary": "",
+          "differentiators": [],
+          "core_success_factors": []
+        },
+        "kash": {
+          "weights": {
+            "K": 0.3,
+            "S": 0.35,
+            "A": 0.2,
+            "H": 0.15
+          },
+          "K_focus": [],
+          "S_focus": [],
+          "H_focus": [],
+          "A_focus_note": ""
+        },
+        "scoring_guidance": {
+          "what_user_inputs_matter": [],
+          "how_to_validate": [],
+          "common_false_positives": []
+        },
+        "growth_path": {
+          "hard_to_copy": [],
+          "learnable_in_2_weeks": [],
+          "learnable_in_2_months": []
+        },
+        "must_have": {
+          "required_k_tags": [
+            "cs_basics",
+            "sql",
+            "data_analysis"
+          ],
+          "required_s_tags": [
+            "writing",
+            "presentation",
+            "stakeholder_mgmt",
+            "project_mgmt"
+          ],
+          "required_h_dims": [
+            "punctuality",
+            "followthrough",
+            "planning",
+            "execution"
+          ],
+          "a_target": 0.7,
+          "a_alpha": 1
+        },
+        "kash_weights": {
+          "K": 0.2,
+          "S": 0.35,
+          "A": 0.25,
+          "H": 0.2
+        }
+      }
+    },
+    {
+      "key": "ops",
+      "title": "运营/支持",
+      "summary": "该类别岗位的核心工作目标、协作方式与衡量指标会围绕「运营/支持」展开。",
+      "kash_weights": {
+        "K": 0.35,
+        "S": 0.35,
+        "A": 0.2,
+        "H": 0.1
+      },
+      "core_K_tags": [],
+      "core_S_tags": [],
+      "core_H_dims": [],
+      "a_target_default": 0.7,
+      "a_alpha_default": 1,
+      "notes": "",
+      "standard": {
+        "key": "ops",
+        "label_zh": "",
+        "positioning": {
+          "what_it_is": "",
+          "what_it_is_not": "",
+          "typical_outputs": []
+        },
+        "standard_model": {
+          "summary": "",
+          "differentiators": [],
+          "core_success_factors": []
+        },
+        "kash": {
+          "weights": {
+            "K": 0.3,
+            "S": 0.35,
+            "A": 0.2,
+            "H": 0.15
+          },
+          "K_focus": [],
+          "S_focus": [],
+          "H_focus": [],
+          "A_focus_note": ""
+        },
+        "scoring_guidance": {
+          "what_user_inputs_matter": [],
+          "how_to_validate": [],
+          "common_false_positives": []
+        },
+        "growth_path": {
+          "hard_to_copy": [],
+          "learnable_in_2_weeks": [],
+          "learnable_in_2_months": []
+        },
+        "must_have": {
+          "required_k_tags": [
+            "cs_basics",
+            "sql",
+            "data_analysis"
+          ],
+          "required_s_tags": [
+            "writing",
+            "presentation",
+            "stakeholder_mgmt",
+            "project_mgmt"
+          ],
+          "required_h_dims": [
+            "punctuality",
+            "followthrough",
+            "planning",
+            "execution"
+          ],
+          "a_target": 0.7,
+          "a_alpha": 1
+        },
+        "kash_weights": {
+          "K": 0.2,
+          "S": 0.35,
+          "A": 0.25,
+          "H": 0.2
+        }
+      }
+    },
+    {
+      "key": "engineering",
+      "title": "工程",
+      "summary": "该类别岗位的核心工作目标、协作方式与衡量指标会围绕「工程」展开。",
+      "kash_weights": {
+        "K": 0.35,
+        "S": 0.35,
+        "A": 0.2,
+        "H": 0.1
+      },
+      "core_K_tags": [],
+      "core_S_tags": [],
+      "core_H_dims": [],
+      "a_target_default": 0.7,
+      "a_alpha_default": 1,
+      "notes": "",
+      "standard": {
+        "key": "engineering",
+        "label_zh": "",
+        "positioning": {
+          "what_it_is": "",
+          "what_it_is_not": "",
+          "typical_outputs": []
+        },
+        "standard_model": {
+          "summary": "",
+          "differentiators": [],
+          "core_success_factors": []
+        },
+        "kash": {
+          "weights": {
+            "K": 0.3,
+            "S": 0.35,
+            "A": 0.2,
+            "H": 0.15
+          },
+          "K_focus": [],
+          "S_focus": [],
+          "H_focus": [],
+          "A_focus_note": ""
+        },
+        "scoring_guidance": {
+          "what_user_inputs_matter": [],
+          "how_to_validate": [],
+          "common_false_positives": []
+        },
+        "growth_path": {
+          "hard_to_copy": [],
+          "learnable_in_2_weeks": [],
+          "learnable_in_2_months": []
+        },
+        "must_have": {
+          "required_k_tags": [
+            "cs_basics",
+            "sql",
+            "data_analysis"
+          ],
+          "required_s_tags": [
+            "writing",
+            "presentation",
+            "stakeholder_mgmt",
+            "project_mgmt"
+          ],
+          "required_h_dims": [
+            "punctuality",
+            "followthrough",
+            "planning",
+            "execution"
+          ],
+          "a_target": 0.7,
+          "a_alpha": 1
+        },
+        "kash_weights": {
+          "K": 0.2,
+          "S": 0.35,
+          "A": 0.25,
+          "H": 0.2
+        }
+      }
+    },
+    {
+      "key": "data",
+      "title": "数据",
+      "summary": "该类别岗位的核心工作目标、协作方式与衡量指标会围绕「数据」展开。",
+      "kash_weights": {
+        "K": 0.35,
+        "S": 0.35,
+        "A": 0.2,
+        "H": 0.1
+      },
+      "core_K_tags": [],
+      "core_S_tags": [],
+      "core_H_dims": [],
+      "a_target_default": 0.7,
+      "a_alpha_default": 1,
+      "notes": "",
+      "standard": {
+        "key": "data",
+        "label_zh": "",
+        "positioning": {
+          "what_it_is": "",
+          "what_it_is_not": "",
+          "typical_outputs": []
+        },
+        "standard_model": {
+          "summary": "",
+          "differentiators": [],
+          "core_success_factors": []
+        },
+        "kash": {
+          "weights": {
+            "K": 0.3,
+            "S": 0.35,
+            "A": 0.2,
+            "H": 0.15
+          },
+          "K_focus": [],
+          "S_focus": [],
+          "H_focus": [],
+          "A_focus_note": ""
+        },
+        "scoring_guidance": {
+          "what_user_inputs_matter": [],
+          "how_to_validate": [],
+          "common_false_positives": []
+        },
+        "growth_path": {
+          "hard_to_copy": [],
+          "learnable_in_2_weeks": [],
+          "learnable_in_2_months": []
+        },
+        "must_have": {
+          "required_k_tags": [
+            "cs_basics",
+            "sql",
+            "data_analysis"
+          ],
+          "required_s_tags": [
+            "writing",
+            "presentation",
+            "stakeholder_mgmt",
+            "project_mgmt"
+          ],
+          "required_h_dims": [
+            "punctuality",
+            "followthrough",
+            "planning",
+            "execution"
+          ],
+          "a_target": 0.7,
+          "a_alpha": 1
+        },
+        "kash_weights": {
+          "K": 0.2,
+          "S": 0.35,
+          "A": 0.25,
+          "H": 0.2
+        }
+      }
+    },
+    {
+      "key": "design",
+      "title": "设计/创意",
+      "summary": "该类别岗位的核心工作目标、协作方式与衡量指标会围绕「设计/创意」展开。",
+      "kash_weights": {
+        "K": 0.35,
+        "S": 0.35,
+        "A": 0.2,
+        "H": 0.1
+      },
+      "core_K_tags": [],
+      "core_S_tags": [],
+      "core_H_dims": [],
+      "a_target_default": 0.7,
+      "a_alpha_default": 1,
+      "notes": "",
+      "standard": {
+        "key": "design",
+        "label_zh": "",
+        "positioning": {
+          "what_it_is": "",
+          "what_it_is_not": "",
+          "typical_outputs": []
+        },
+        "standard_model": {
+          "summary": "",
+          "differentiators": [],
+          "core_success_factors": []
+        },
+        "kash": {
+          "weights": {
+            "K": 0.3,
+            "S": 0.35,
+            "A": 0.2,
+            "H": 0.15
+          },
+          "K_focus": [],
+          "S_focus": [],
+          "H_focus": [],
+          "A_focus_note": ""
+        },
+        "scoring_guidance": {
+          "what_user_inputs_matter": [],
+          "how_to_validate": [],
+          "common_false_positives": []
+        },
+        "growth_path": {
+          "hard_to_copy": [],
+          "learnable_in_2_weeks": [],
+          "learnable_in_2_months": []
+        },
+        "must_have": {
+          "required_k_tags": [
+            "cs_basics",
+            "sql",
+            "data_analysis"
+          ],
+          "required_s_tags": [
+            "writing",
+            "presentation",
+            "stakeholder_mgmt",
+            "project_mgmt"
+          ],
+          "required_h_dims": [
+            "punctuality",
+            "followthrough",
+            "planning",
+            "execution"
+          ],
+          "a_target": 0.7,
+          "a_alpha": 1
+        },
+        "kash_weights": {
+          "K": 0.2,
+          "S": 0.35,
+          "A": 0.25,
+          "H": 0.2
+        }
+      }
+    },
+    {
+      "key": "consulting",
+      "title": "咨询/专业服务",
+      "summary": "该类别岗位的核心工作目标、协作方式与衡量指标会围绕「咨询/专业服务」展开。",
+      "kash_weights": {
+        "K": 0.35,
+        "S": 0.35,
+        "A": 0.2,
+        "H": 0.1
+      },
+      "core_K_tags": [],
+      "core_S_tags": [],
+      "core_H_dims": [],
+      "a_target_default": 0.7,
+      "a_alpha_default": 1,
+      "notes": "",
+      "standard": {
+        "key": "consulting",
+        "label_zh": "咨询/专业服务",
+        "positioning": {
+          "what_it_is": "用结构化方法解决复杂问题：诊断→拆解→方案→落地路线图，并能清晰汇报。",
+          "what_it_is_not": "不是“写 PPT 很漂亮”；核心是逻辑、证据与可执行方案。",
+          "typical_outputs": [
+            "问题树/假设树",
+            "调研与数据证据",
+            "方案与路线图",
+            "汇报材料与行动清单"
+          ]
+        },
+        "standard_model": {
+          "summary": "咨询类岗位标准是“可解释的决策”：观点有证据支撑、逻辑链完整、建议可执行。",
+          "differentiators": [
+            "与产品不同：产品对长期迭代负责，咨询更强调阶段性交付与清晰汇报",
+            "与运营不同：运营强调日常执行效率，咨询强调问题定义与方案质量"
+          ],
+          "core_success_factors": [
+            "问题解决与结构化",
+            "表达与汇报",
+            "利益相关者对齐",
+            "高质量文档与证据"
+          ]
+        },
+        "kash": {
+          "weights": {
+            "K": 0.3,
+            "S": 0.4,
+            "A": 0.15,
+            "H": 0.15
+          },
+          "K_focus": [
+            "industry_domain",
+            "project_mgmt",
+            "data_analysis"
+          ],
+          "S_focus": [
+            "problem_solving",
+            "presentation",
+            "writing",
+            "stakeholder_mgmt"
+          ],
+          "H_focus": [
+            "planning",
+            "followthrough",
+            "reflection"
+          ],
+          "A_focus_note": "更偏理性与结构化风格；稳定抗压与持续产出同样重要。"
+        },
+        "scoring_guidance": {
+          "what_user_inputs_matter": [
+            "案例：问题→分析→方案→影响",
+            "结构化材料（PPT/文档/框架）",
+            "数据或访谈证据",
+            "复盘与方法论"
+          ],
+          "how_to_validate": [
+            "1页结构化案例（含证据）",
+            "展示问题树/指标口径",
+            "给出落地路线图与风险"
+          ],
+          "common_false_positives": [
+            "只有观点没有证据",
+            "只会罗列工具名",
+            "材料很多但逻辑不清"
+          ]
+        },
+        "growth_path": {
+          "hard_to_copy": [
+            "高质量问题定义",
+            "在不确定中做结构化推进"
+          ],
+          "learnable_in_2_weeks": [
+            "做1份问题树+结论页模板",
+            "把经历改写成‘诊断-方案-落地’",
+            "补齐汇报口径（1页）"
+          ],
+          "learnable_in_2_months": [
+            "积累行业研究框架",
+            "形成个人方法论与案例库"
+          ]
+        },
+        "must_have": {
+          "required_k_tags": [
+            "cs_basics",
+            "sql",
+            "data_analysis"
+          ],
+          "required_s_tags": [
+            "writing",
+            "presentation",
+            "stakeholder_mgmt",
+            "project_mgmt"
+          ],
+          "required_h_dims": [
+            "punctuality",
+            "followthrough",
+            "planning",
+            "execution"
+          ],
+          "a_target": 0.7,
+          "a_alpha": 1
+        },
+        "kash_weights": {
+          "K": 0.2,
+          "S": 0.35,
+          "A": 0.25,
+          "H": 0.2
+        }
+      }
+    },
+    {
+      "key": "supply_chain",
+      "title": "供应链/采购",
+      "summary": "该类别岗位的核心工作目标、协作方式与衡量指标会围绕「供应链/采购」展开。",
+      "kash_weights": {
+        "K": 0.35,
+        "S": 0.35,
+        "A": 0.2,
+        "H": 0.1
+      },
+      "core_K_tags": [],
+      "core_S_tags": [],
+      "core_H_dims": [],
+      "a_target_default": 0.7,
+      "a_alpha_default": 1,
+      "notes": "",
+      "standard": {
+        "key": "supply_chain",
+        "label_zh": "",
+        "positioning": {
+          "what_it_is": "",
+          "what_it_is_not": "",
+          "typical_outputs": []
+        },
+        "standard_model": {
+          "summary": "",
+          "differentiators": [],
+          "core_success_factors": []
+        },
+        "kash": {
+          "weights": {
+            "K": 0.3,
+            "S": 0.35,
+            "A": 0.2,
+            "H": 0.15
+          },
+          "K_focus": [],
+          "S_focus": [],
+          "H_focus": [],
+          "A_focus_note": ""
+        },
+        "scoring_guidance": {
+          "what_user_inputs_matter": [],
+          "how_to_validate": [],
+          "common_false_positives": []
+        },
+        "growth_path": {
+          "hard_to_copy": [],
+          "learnable_in_2_weeks": [],
+          "learnable_in_2_months": []
+        },
+        "must_have": {
+          "required_k_tags": [
+            "cs_basics",
+            "sql",
+            "data_analysis"
+          ],
+          "required_s_tags": [
+            "writing",
+            "presentation",
+            "stakeholder_mgmt",
+            "project_mgmt"
+          ],
+          "required_h_dims": [
+            "punctuality",
+            "followthrough",
+            "planning",
+            "execution"
+          ],
+          "a_target": 0.7,
+          "a_alpha": 1
+        },
+        "kash_weights": {
+          "K": 0.2,
+          "S": 0.35,
+          "A": 0.25,
+          "H": 0.2
+        }
+      }
+    }
+  ]
+}

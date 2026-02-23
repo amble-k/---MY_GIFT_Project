@@ -43,20 +43,20 @@
       <div class="rowbtn">
         <div class="mini" style="margin-right:auto;">如 K/S 为空：通常是没在 Step2/3 点“下一步保存”。</div>
         <button class="btn2" id="backBtn" type="button">← 返回 Step5_H</button>
-        <button class="btn" id="nextBtn" type="button">下一步 →（Step7 报告，待建）</button>
+        <button class="btn" id="nextBtn" type="button">下一步 → Step7 报告</button>
       </div>
     </section>
   </div>
 
   <script type="module">
-    // 简单导航（不依赖 history.back）
-    document.getElementById("backBtn").addEventListener("click", ()=> {
-      location.href = "/apps/role_fit/pages/step5_h/index.html";
-    });
-    document.getElementById("nextBtn").addEventListener("click", ()=> {
-      alert("Step7 报告页尚未创建（下一步再做）");
-    });
-  </script>
+  // 简单导航（不依赖 history.back）
+  document.getElementById("backBtn").addEventListener("click", ()=> {
+    location.href = "/apps/role_fit/pages/step5_h/index.html";
+  });
+  document.getElementById("nextBtn").addEventListener("click", ()=> {
+    location.href = "/apps/role_fit/pages/step7_report/index.html";
+  });
+</script>
 
   <script type="module" src="./step6_eval.js"></script>
 </body>
