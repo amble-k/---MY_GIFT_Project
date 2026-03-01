@@ -2,12 +2,14 @@
   "meta": {
     "version": "v0.1",
     "source": "standard_src",
-    "file": "role_fit_tag_to_itemid_mapping_v0_1.json"
+    "file": "role_fit_tag_to_itemid_mapping_v0_1.json",
+    "patched_ts": 1772245136040,
+    "patched_note": "added presentation/writing tag mapping"
   },
   "sheets": [
     "tag_map_examples"
   ],
-  "rows": 40,
+  "rows": 42,
   "data": [
     {
       "tag_key": "req_definition",
@@ -368,6 +370,18 @@
       "note_optional": "Reprioritization under overload",
       "standard_version": "v0.1",
       "frozen_asof": "2026-01-19"
+    },
+    {
+      "tag_key": "presentation",
+      "item_id": "S_PRESENT",
+      "dimension": "S",
+      "note": "auto-added v0.1: presentation -> S_PRESENT"
+    },
+    {
+      "tag_key": "writing",
+      "item_id": "S_WRITE",
+      "dimension": "S",
+      "note": "auto-added v0.1: writing -> S_WRITE"
     }
   ]
 }

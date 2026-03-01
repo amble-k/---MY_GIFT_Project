@@ -6,6 +6,57 @@ let TAXONOMY = null;
 let K_TAGS = [];
 let S_TAGS = [];
 
+// ---- SSOT_EVIDENCE_V0_2_1 (rules -> item_id -> tag_key) ----
+const SSOT_RULES_URL_V0_2_1 = "/apps/role_fit/data/json/role_fit_evidence_rules_itemid_v0_2_1.json";
+const SSOT_TAGMAP_URL_V0_2_1 = "/apps/role_fit/data/json/role_fit_ssot_tag_item_taxonomy_v0_2_1.json";
+let __RF_SSOT_RULES = null;
+let __RF_SSOT_TAGMAP = null;
+
+function __rf_normStr(x){ return String(x??"").trim(); }
+function __rf_normArr(x){ return Array.isArray(x) ? x.map(v=>__rf_normStr(v)).filter(Boolean) : []; }
+
+// very simple SSOT matcher: substring match on patterns -> hit item_ids with evidence
+function __rf_ssotHitItems(text, rulesRows){
+  const t = String(text||"");
+  const out = [];
+  const seen = new Set();
+  const rows = Array.isArray(rulesRows) ? rulesRows : [];
+  for (const r of rows){
+    const pat = __rf_normStr(r?.pattern || r?.regex || r?.keyword || r?.match || "");
+    const item = __rf_normStr(r?.item_id || r?.itemid || r?.item || r?.id || "");
+    if (!pat || !item) continue;
+    if (pat.length < 2) continue;
+    if (t.includes(pat)){
+      const k = item + "::" + pat;
+      if (!seen.has(k)){
+        seen.add(k);
+        out.push({ item_id: item, matchedBy: pat, mode: "substr", score: 0.7 });
+      }
+    }
+  }
+  return out;
+}
+
+// item_id -> tag_keys (then intersect with current taxonomy K/S keys to guarantee alignment)
+function __rf_ssotItemsToTags(itemHits, tagMapRows, allowedTagSet){
+  const items = new Set((itemHits||[]).map(x=>__rf_normStr(x?.item_id)).filter(Boolean));
+  const rows = Array.isArray(tagMapRows) ? tagMapRows : [];
+  const tags = [];
+  const seen = new Set();
+  for (const r of rows){
+    const tag = __rf_normStr(r?.tag_key || r?.tag || r?.key || "");
+    const item = __rf_normStr(r?.item_id || r?.itemid || r?.item || "");
+    if (!tag || !item) continue;
+    if (!items.has(item)) continue;
+    if (allowedTagSet && allowedTagSet.size && !allowedTagSet.has(tag)) continue;
+    if (seen.has(tag)) continue;
+    seen.add(tag);
+    tags.push(tag);
+  }
+  return tags;
+}
+
+
 // ---- tag-service helpers (Step6 centralized matching + evidence) ----
 function __rf_buildKRawFromSaved(k){
   if (!k || typeof k !== "object") return "";
@@ -450,7 +501,34 @@ const h = loadAny([KEY_H_V1, KEY_H_V01]).data;
 __DBG("K_TAGS_n", Array.isArray(K_TAGS)?K_TAGS.length:0);
     __DBG("K_RAW", __rf_K_RAW);
     __DBG("K_DERIVED", (__rf_K_RES&&__rf_K_RES.tags)||[]);
-  const __rf_S_RES = getTagsWithEvidence(__rf_S_RAW, S_TAGS || []);
+  
+    // SSOT_LOAD_AND_USE_V0_2_1: load SSOT rules/tag_map once
+    try{
+      if (!__RF_SSOT_RULES) __RF_SSOT_RULES = await fetch(SSOT_RULES_URL_V0_2_1, { cache:"no-store" }).then(r=>r.json());
+      if (!__RF_SSOT_TAGMAP) __RF_SSOT_TAGMAP = await fetch(SSOT_TAGMAP_URL_V0_2_1, { cache:"no-store" }).then(r=>r.json());
+    }catch(e){
+      try{ console.warn("[SSOT] load failed", String(e?.message||e)); }catch(_){}
+      __RF_SSOT_RULES = null; __RF_SSOT_TAGMAP = null;
+    }
+
+    // SSOT tags (preferred): rules -> item_id -> tag_key
+    const __K_ALLOWED = new Set((Array.isArray(K_TAGS)?K_TAGS:[]).map(x=>String(x?.key||x?.id||x?.value||"").trim()).filter(Boolean));
+    const __S_ALLOWED = new Set((Array.isArray(S_TAGS)?S_TAGS:[]).map(x=>String(x?.key||x?.id||x?.value||"").trim()).filter(Boolean));
+
+    const __SSOT_RULE_ROWS = __RF_SSOT_RULES?.rows || __RF_SSOT_RULES?.data || [];
+    const __SSOT_TAG_ROWS  = __RF_SSOT_TAGMAP?.rows || __RF_SSOT_TAGMAP?.data || [];
+
+    const __ssotK_items = __rf_ssotHitItems(__rf_K_RAW, __SSOT_RULE_ROWS);
+    const __ssotS_items = __rf_ssotHitItems(__rf_S_RAW, __SSOT_RULE_ROWS);
+
+    const __ssotK_tags = __rf_ssotItemsToTags(__ssotK_items, __SSOT_TAG_ROWS, __K_ALLOWED);
+    const __ssotS_tags = __rf_ssotItemsToTags(__ssotS_items, __SSOT_TAG_ROWS, __S_ALLOWED);
+
+    // expose for debug
+    try{ window.__ROLE_FIT_STEP6_SSOT__ = { k_tags: __ssotK_tags, s_tags: __ssotS_tags, k_items: __ssotK_items.slice(0,12), s_items: __ssotS_items.slice(0,12) }; }catch(e){}
+
+
+const __rf_S_RES = getTagsWithEvidence(__rf_S_RAW, S_TAGS || []);
     __rf_S_EVID = Array.isArray(__rf_S_RES?.evidence) ? __rf_S_RES.evidence : [];
     __DBG("S_TAGS_n", Array.isArray(S_TAGS)?S_TAGS.length:0);
     __DBG("S_RAW", __rf_S_RAW);
@@ -594,11 +672,33 @@ __DBG("K_TAGS_n", Array.isArray(K_TAGS)?K_TAGS.length:0);
           Afit: A.score, Hfit: H.score,
           Kcov: __Kcov, Scov: __Scov, Cov: __Cov,
           Bonus: __Bonus, Fit: O,
-          required: { K: K_req || [], S: S_req || [], H: (jm_eff?.required_h_dims || jm?.required_h_dims || []) },
-          hit: { K: K_hit || [], S: S_hit || [] },
-          miss:{ K: K_miss || [], S: S_miss || [] },
-          evidence: { K: __rf_K_EVID || [], S: __rf_S_EVID || [] },
-          missingFlags: {
+          // IMPORTANT: explain uses strict (required ∩ derived) to avoid mismatch between pages
+          required: {
+          // bind to computed coverage details (truth source)
+          K: (K && K.detail && Array.isArray(K.detail.required)) ? K.detail.required : [],
+          S: (S && S.detail && Array.isArray(S.detail.required)) ? S.detail.required : [],
+          H: (jm_eff && Array.isArray(jm_eff.required_h_dims)) ? jm_eff.required_h_dims : []
+        },
+        hit: {
+          K: (K && K.detail && Array.isArray(K.detail.hit)) ? K.detail.hit : [],
+          S: (S && S.detail && Array.isArray(S.detail.hit)) ? S.detail.hit : []
+        },
+        miss: {
+          K: (K && K.detail && Array.isArray(K.detail.miss)) ? K.detail.miss
+             : ((K && K.detail && Array.isArray(K.detail.required) && Array.isArray(K.detail.hit))
+                ? K.detail.required.filter(t=>!K.detail.hit.includes(t))
+                : []),
+          S: (S && S.detail && Array.isArray(S.detail.miss)) ? S.detail.miss
+             : ((S && S.detail && Array.isArray(S.detail.required) && Array.isArray(S.detail.hit))
+                ? S.detail.required.filter(t=>!S.detail.hit.includes(t))
+                : [])
+        },
+        evidence: {
+          // bind to Step6 matcher evidence arrays used in UI
+          K: (typeof __rf_K_EVID !== "undefined" && Array.isArray(__rf_K_EVID)) ? __rf_K_EVID : [],
+          S: (typeof __rf_S_EVID !== "undefined" && Array.isArray(__rf_S_EVID)) ? __rf_S_EVID : []
+        },
+missingFlags: {
             role: !step1,
             k: !k,
             s: !s,
@@ -866,18 +966,25 @@ const rawObj = {
       Bonus: (typeof Bonus!=="undefined") ? Bonus : 0,
       Fit: (typeof O!=="undefined") ? O : 0,
       required: {
-        K: (__rf_Kcov && (__rf_Kcov.required || (__rf_Kcov.detail && __rf_Kcov.detail.required))) || [],
-        S: (__rf_Scov && (__rf_Scov.required || (__rf_Scov.detail && __rf_Scov.detail.required))) || [],
-        H: (jm && jm_eff?.required_h_dims) ? jm_eff?.required_h_dims : []
-      },
-      hit: {
-        K: (__rf_Kcov && (__rf_Kcov.hit || (__rf_Kcov.detail && __rf_Kcov.detail.hit))) || [],
-        S: (__rf_Scov && (__rf_Scov.hit || (__rf_Scov.detail && __rf_Scov.detail.hit))) || []
-      },
-      miss: {
-        K: (__rf_Kcov && (__rf_Kcov.miss)) || [],
-        S: (__rf_Scov && (__rf_Scov.miss)) || []
-      },
+          // bind to computed coverage details (truth source)
+          K: (K && K.detail && Array.isArray(K.detail.required)) ? K.detail.required : [],
+          S: (S && S.detail && Array.isArray(S.detail.required)) ? S.detail.required : [],
+          H: (jm_eff && Array.isArray(jm_eff.required_h_dims)) ? jm_eff.required_h_dims : []
+        },
+        hit: {
+          K: (K && K.detail && Array.isArray(K.detail.hit)) ? K.detail.hit : [],
+          S: (S && S.detail && Array.isArray(S.detail.hit)) ? S.detail.hit : []
+        },
+        miss: {
+          K: (K && K.detail && Array.isArray(K.detail.miss)) ? K.detail.miss
+             : ((K && K.detail && Array.isArray(K.detail.required) && Array.isArray(K.detail.hit))
+                ? K.detail.required.filter(t=>!K.detail.hit.includes(t))
+                : []),
+          S: (S && S.detail && Array.isArray(S.detail.miss)) ? S.detail.miss
+             : ((S && S.detail && Array.isArray(S.detail.required) && Array.isArray(S.detail.hit))
+                ? S.detail.required.filter(t=>!S.detail.hit.includes(t))
+                : [])
+        },
       evidence: {
         K: (typeof K_evidence!=="undefined") ? K_evidence : {},
         S: (typeof S_evidence!=="undefined") ? S_evidence : {}
@@ -912,9 +1019,26 @@ const rawObj = {
           Kcov: K?.score, Scov: S?.score, Cov: avg([K?.score, S?.score]),
           Bonus: (typeof bonus_w!=="undefined") ? (bonus_w * avg([K_ability.score, S_ability.score]) * clamp01(A.score)) : 0,
           Fit: (typeof O!=="undefined") ? O : (typeof O_match!=="undefined" ? O_match : 0),
-          required: { K: (jm_eff?.required_k_tags||jm?.required_k_tags||[]), S: (jm_eff?.required_s_tags||jm?.required_s_tags||[]), H: (jm_eff?.required_h_dims||jm?.required_h_dims||[]) },
-          hit: { K: (typeof K_hit!=="undefined" ? K_hit : []), S: (typeof S_hit!=="undefined" ? S_hit : []) },
-          miss:{ K: (typeof K_miss!=="undefined"? K_miss: []), S: (typeof S_miss!=="undefined"? S_miss: []) },
+          required: {
+          // bind to computed coverage details (truth source)
+          K: (K && K.detail && Array.isArray(K.detail.required)) ? K.detail.required : [],
+          S: (S && S.detail && Array.isArray(S.detail.required)) ? S.detail.required : [],
+          H: (jm_eff && Array.isArray(jm_eff.required_h_dims)) ? jm_eff.required_h_dims : []
+        },
+        hit: {
+          K: (K && K.detail && Array.isArray(K.detail.hit)) ? K.detail.hit : [],
+          S: (S && S.detail && Array.isArray(S.detail.hit)) ? S.detail.hit : []
+        },
+        miss: {
+          K: (K && K.detail && Array.isArray(K.detail.miss)) ? K.detail.miss
+             : ((K && K.detail && Array.isArray(K.detail.required) && Array.isArray(K.detail.hit))
+                ? K.detail.required.filter(t=>!K.detail.hit.includes(t))
+                : []),
+          S: (S && S.detail && Array.isArray(S.detail.miss)) ? S.detail.miss
+             : ((S && S.detail && Array.isArray(S.detail.required) && Array.isArray(S.detail.hit))
+                ? S.detail.required.filter(t=>!S.detail.hit.includes(t))
+                : [])
+        },
           evidence:{ K: (typeof __rf_K_EVID!=="undefined"? __rf_K_EVID: []), S: (typeof __rf_S_EVID!=="undefined"? __rf_S_EVID: []) },
           missingFlags:{}
         })

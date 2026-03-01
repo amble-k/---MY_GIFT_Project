@@ -1,0 +1,484 @@
+{
+  "meta": {
+    "version": "v0.2.1",
+    "source": "Step6_7_SourceData_Pack_v0.2.1.xlsx",
+    "sheet": "required_tags_output"
+  },
+  "rows": [
+    {
+      "job_model_key": "data_analyst_l3",
+      "required_k_json": "[\"data_metrics\", \"domain_knowledge\", \"req_definition\", \"system_design_basics\"]",
+      "required_s_json": "[\"analytics_sql_bi\", \"execution_delivery\", \"documentation\", \"process_standardize\", \"tooling\"]",
+      "required_h_json": "[\"ownership\", \"collaboration\", \"time_management\", \"quality_mindset\"]",
+      "required_a_json": "[\"cross_team_alignment\", \"structured_thinking\", \"planning_roadmap\", \"root_cause\", \"systems_thinking\"]",
+      "required_caps_json": "[\"ambiguity_handling\", \"reprioritization\"]",
+      "rule_version": "required_tags_compiler_v0.1",
+      "note": "TopN by mean(weight_final_norm) within dimension; K/S/H/A Top6, CAPS Top4."
+    },
+    {
+      "job_model_key": "data_analyst_l4",
+      "required_k_json": "[\"data_metrics\", \"domain_knowledge\", \"req_definition\", \"system_design_basics\"]",
+      "required_s_json": "[\"analytics_sql_bi\", \"execution_delivery\", \"documentation\", \"process_standardize\", \"tooling\"]",
+      "required_h_json": "[\"ownership\", \"collaboration\", \"time_management\", \"quality_mindset\"]",
+      "required_a_json": "[\"cross_team_alignment\", \"structured_thinking\", \"planning_roadmap\", \"root_cause\", \"systems_thinking\"]",
+      "required_caps_json": "[\"ambiguity_handling\", \"reprioritization\"]",
+      "rule_version": "required_tags_compiler_v0.1",
+      "note": "TopN by mean(weight_final_norm) within dimension; K/S/H/A Top6, CAPS Top4."
+    },
+    {
+      "job_model_key": "finance_manager_l4",
+      "required_k_json": "[\"governance_audit\", \"finance_basics\", \"data_metrics\", \"domain_knowledge\", \"req_definition\", \"risk_management\"]",
+      "required_s_json": "[\"analytics_sql_bi\", \"execution_delivery\", \"documentation\", \"process_standardize\"]",
+      "required_h_json": "[\"compliance\", \"ownership\", \"collaboration\", \"time_management\", \"risk_awareness\"]",
+      "required_a_json": "[\"cross_team_alignment\", \"decision_making\", \"structured_thinking\", \"planning_roadmap\", \"root_cause\"]",
+      "required_caps_json": "[\"ethics_grayzone\", \"reprioritization\"]",
+      "rule_version": "required_tags_compiler_v0.1",
+      "note": "TopN by mean(weight_final_norm) within dimension; K/S/H/A Top6, CAPS Top4."
+    },
+    {
+      "job_model_key": "itops_engineer_l3",
+      "required_k_json": "[\"data_metrics\", \"domain_knowledge\", \"req_definition\", \"risk_management\", \"security_basics\", \"system_design_basics\"]",
+      "required_s_json": "[\"risk_control\", \"process_standardize\", \"execution_delivery\", \"documentation\", \"tooling\"]",
+      "required_h_json": "[\"quality_mindset\", \"ownership\", \"collaboration\", \"time_management\", \"risk_awareness\", \"compliance\"]",
+      "required_a_json": "[\"cross_team_alignment\", \"structured_thinking\", \"planning_roadmap\", \"root_cause\"]",
+      "required_caps_json": "[\"change_management\"]",
+      "rule_version": "required_tags_compiler_v0.1",
+      "note": "TopN by mean(weight_final_norm) within dimension; K/S/H/A Top6, CAPS Top4."
+    },
+    {
+      "job_model_key": "key_account_manager_l3",
+      "required_k_json": "[\"data_metrics\", \"domain_knowledge\", \"req_definition\"]",
+      "required_s_json": "[\"execution_delivery\", \"customer_solution\", \"documentation\", \"tooling\"]",
+      "required_h_json": "[\"ownership\", \"collaboration\", \"time_management\", \"feedback_iteration\"]",
+      "required_a_json": "[\"cross_team_alignment\", \"stakeholder_mgmt\", \"structured_thinking\", \"planning_roadmap\", \"root_cause\", \"decision_making\"]",
+      "required_caps_json": "[\"conflict_handling\", \"stress_resilience\", \"customer_incident\"]",
+      "rule_version": "required_tags_compiler_v0.1",
+      "note": "TopN by mean(weight_final_norm) within dimension; K/S/H/A Top6, CAPS Top4."
+    },
+    {
+      "job_model_key": "legal_manager_l4",
+      "required_k_json": "[\"governance_audit\", \"data_metrics\", \"domain_knowledge\", \"req_definition\", \"risk_management\"]",
+      "required_s_json": "[\"documentation\", \"execution_delivery\", \"process_standardize\"]",
+      "required_h_json": "[\"compliance\", \"ownership\", \"collaboration\", \"time_management\", \"risk_awareness\"]",
+      "required_a_json": "[\"cross_team_alignment\", \"decision_making\", \"structured_thinking\", \"planning_roadmap\", \"root_cause\", \"stakeholder_mgmt\"]",
+      "required_caps_json": "[\"ethics_grayzone\", \"conflict_handling\"]",
+      "rule_version": "required_tags_compiler_v0.1",
+      "note": "TopN by mean(weight_final_norm) within dimension; K/S/H/A Top6, CAPS Top4."
+    },
+    {
+      "job_model_key": "marketing_director_l5",
+      "required_k_json": "[\"data_metrics\", \"domain_knowledge\", \"req_definition\"]",
+      "required_s_json": "[\"analytics_sql_bi\", \"execution_delivery\", \"documentation\", \"tooling\"]",
+      "required_h_json": "[\"ownership\", \"collaboration\", \"time_management\", \"feedback_iteration\"]",
+      "required_a_json": "[\"systems_thinking\", \"cross_team_alignment\", \"structured_thinking\", \"planning_roadmap\", \"root_cause\", \"decision_making\"]",
+      "required_caps_json": "[\"ambiguity_handling\", \"reprioritization\"]",
+      "rule_version": "required_tags_compiler_v0.1",
+      "note": "TopN by mean(weight_final_norm) within dimension; K/S/H/A Top6, CAPS Top4."
+    },
+    {
+      "job_model_key": "product_manager_l4",
+      "required_k_json": "[\"data_metrics\", \"domain_knowledge\", \"req_definition\", \"governance_audit\", \"system_design_basics\"]",
+      "required_s_json": "[\"execution_delivery\", \"documentation\", \"process_standardize\", \"tooling\"]",
+      "required_h_json": "[\"risk_awareness\", \"ownership\", \"collaboration\", \"time_management\", \"quality_mindset\"]",
+      "required_a_json": "[\"cross_team_alignment\", \"decision_making\", \"stakeholder_mgmt\", \"structured_thinking\", \"planning_roadmap\", \"root_cause\"]",
+      "required_caps_json": "[\"change_management\", \"ambiguity_handling\"]",
+      "rule_version": "required_tags_compiler_v0.1",
+      "note": "TopN by mean(weight_final_norm) within dimension; K/S/H/A Top6, CAPS Top4."
+    },
+    {
+      "job_model_key": "project_manager_l4",
+      "required_k_json": "[\"data_metrics\", \"domain_knowledge\", \"req_definition\", \"governance_audit\", \"system_design_basics\"]",
+      "required_s_json": "[\"execution_delivery\", \"documentation\", \"process_standardize\", \"tooling\"]",
+      "required_h_json": "[\"risk_awareness\", \"ownership\", \"collaboration\", \"time_management\", \"quality_mindset\"]",
+      "required_a_json": "[\"cross_team_alignment\", \"decision_making\", \"stakeholder_mgmt\", \"structured_thinking\", \"planning_roadmap\", \"root_cause\"]",
+      "required_caps_json": "[\"change_management\", \"ambiguity_handling\"]",
+      "rule_version": "required_tags_compiler_v0.1",
+      "note": "TopN by mean(weight_final_norm) within dimension; K/S/H/A Top6, CAPS Top4."
+    },
+    {
+      "job_model_key": "risk_specialist_l3",
+      "required_k_json": "[\"risk_management\", \"data_metrics\", \"domain_knowledge\", \"req_definition\", \"governance_audit\"]",
+      "required_s_json": "[\"risk_control\", \"process_standardize\", \"execution_delivery\", \"documentation\"]",
+      "required_h_json": "[\"risk_awareness\", \"ownership\", \"collaboration\", \"time_management\"]",
+      "required_a_json": "[\"cross_team_alignment\", \"structured_thinking\", \"planning_roadmap\", \"root_cause\", \"systems_thinking\", \"decision_making\"]",
+      "required_caps_json": "[\"ethics_grayzone\", \"stress_resilience\"]",
+      "rule_version": "required_tags_compiler_v0.1",
+      "note": "TopN by mean(weight_final_norm) within dimension; K/S/H/A Top6, CAPS Top4."
+    },
+    {
+      "job_model_key": "security_manager_l4",
+      "required_k_json": "[\"security_basics\", \"data_metrics\", \"domain_knowledge\", \"req_definition\", \"risk_management\", \"system_design_basics\"]",
+      "required_s_json": "[\"risk_control\", \"execution_delivery\", \"documentation\", \"process_standardize\", \"tooling\"]",
+      "required_h_json": "[\"compliance\", \"ownership\", \"collaboration\", \"time_management\", \"risk_awareness\"]",
+      "required_a_json": "[\"cross_team_alignment\", \"structured_thinking\", \"planning_roadmap\", \"root_cause\", \"systems_thinking\"]",
+      "required_caps_json": "[\"stress_resilience\"]",
+      "rule_version": "required_tags_compiler_v0.1",
+      "note": "TopN by mean(weight_final_norm) within dimension; K/S/H/A Top6, CAPS Top4."
+    }
+  ],
+  "index": {
+    "data_analyst_l3": {
+      "required_k_tags": [
+        "data_metrics",
+        "domain_knowledge",
+        "req_definition",
+        "system_design_basics"
+      ],
+      "required_s_tags": [
+        "analytics_sql_bi",
+        "execution_delivery",
+        "documentation",
+        "process_standardize",
+        "tooling"
+      ],
+      "required_h_dims": [
+        "ownership",
+        "collaboration",
+        "time_management",
+        "quality_mindset"
+      ],
+      "required_a_tags": [
+        "cross_team_alignment",
+        "structured_thinking",
+        "planning_roadmap",
+        "root_cause",
+        "systems_thinking"
+      ],
+      "required_caps": [
+        "ambiguity_handling",
+        "reprioritization"
+      ]
+    },
+    "data_analyst_l4": {
+      "required_k_tags": [
+        "data_metrics",
+        "domain_knowledge",
+        "req_definition",
+        "system_design_basics"
+      ],
+      "required_s_tags": [
+        "analytics_sql_bi",
+        "execution_delivery",
+        "documentation",
+        "process_standardize",
+        "tooling"
+      ],
+      "required_h_dims": [
+        "ownership",
+        "collaboration",
+        "time_management",
+        "quality_mindset"
+      ],
+      "required_a_tags": [
+        "cross_team_alignment",
+        "structured_thinking",
+        "planning_roadmap",
+        "root_cause",
+        "systems_thinking"
+      ],
+      "required_caps": [
+        "ambiguity_handling",
+        "reprioritization"
+      ]
+    },
+    "finance_manager_l4": {
+      "required_k_tags": [
+        "governance_audit",
+        "finance_basics",
+        "data_metrics",
+        "domain_knowledge",
+        "req_definition",
+        "risk_management"
+      ],
+      "required_s_tags": [
+        "analytics_sql_bi",
+        "execution_delivery",
+        "documentation",
+        "process_standardize"
+      ],
+      "required_h_dims": [
+        "compliance",
+        "ownership",
+        "collaboration",
+        "time_management",
+        "risk_awareness"
+      ],
+      "required_a_tags": [
+        "cross_team_alignment",
+        "decision_making",
+        "structured_thinking",
+        "planning_roadmap",
+        "root_cause"
+      ],
+      "required_caps": [
+        "ethics_grayzone",
+        "reprioritization"
+      ]
+    },
+    "itops_engineer_l3": {
+      "required_k_tags": [
+        "data_metrics",
+        "domain_knowledge",
+        "req_definition",
+        "risk_management",
+        "security_basics",
+        "system_design_basics"
+      ],
+      "required_s_tags": [
+        "risk_control",
+        "process_standardize",
+        "execution_delivery",
+        "documentation",
+        "tooling"
+      ],
+      "required_h_dims": [
+        "quality_mindset",
+        "ownership",
+        "collaboration",
+        "time_management",
+        "risk_awareness",
+        "compliance"
+      ],
+      "required_a_tags": [
+        "cross_team_alignment",
+        "structured_thinking",
+        "planning_roadmap",
+        "root_cause"
+      ],
+      "required_caps": [
+        "change_management"
+      ]
+    },
+    "key_account_manager_l3": {
+      "required_k_tags": [
+        "data_metrics",
+        "domain_knowledge",
+        "req_definition"
+      ],
+      "required_s_tags": [
+        "execution_delivery",
+        "customer_solution",
+        "documentation",
+        "tooling"
+      ],
+      "required_h_dims": [
+        "ownership",
+        "collaboration",
+        "time_management",
+        "feedback_iteration"
+      ],
+      "required_a_tags": [
+        "cross_team_alignment",
+        "stakeholder_mgmt",
+        "structured_thinking",
+        "planning_roadmap",
+        "root_cause",
+        "decision_making"
+      ],
+      "required_caps": [
+        "conflict_handling",
+        "stress_resilience",
+        "customer_incident"
+      ]
+    },
+    "legal_manager_l4": {
+      "required_k_tags": [
+        "governance_audit",
+        "data_metrics",
+        "domain_knowledge",
+        "req_definition",
+        "risk_management"
+      ],
+      "required_s_tags": [
+        "documentation",
+        "execution_delivery",
+        "process_standardize"
+      ],
+      "required_h_dims": [
+        "compliance",
+        "ownership",
+        "collaboration",
+        "time_management",
+        "risk_awareness"
+      ],
+      "required_a_tags": [
+        "cross_team_alignment",
+        "decision_making",
+        "structured_thinking",
+        "planning_roadmap",
+        "root_cause",
+        "stakeholder_mgmt"
+      ],
+      "required_caps": [
+        "ethics_grayzone",
+        "conflict_handling"
+      ]
+    },
+    "marketing_director_l5": {
+      "required_k_tags": [
+        "data_metrics",
+        "domain_knowledge",
+        "req_definition"
+      ],
+      "required_s_tags": [
+        "analytics_sql_bi",
+        "execution_delivery",
+        "documentation",
+        "tooling"
+      ],
+      "required_h_dims": [
+        "ownership",
+        "collaboration",
+        "time_management",
+        "feedback_iteration"
+      ],
+      "required_a_tags": [
+        "systems_thinking",
+        "cross_team_alignment",
+        "structured_thinking",
+        "planning_roadmap",
+        "root_cause",
+        "decision_making"
+      ],
+      "required_caps": [
+        "ambiguity_handling",
+        "reprioritization"
+      ]
+    },
+    "product_manager_l4": {
+      "required_k_tags": [
+        "data_metrics",
+        "domain_knowledge",
+        "req_definition",
+        "governance_audit",
+        "system_design_basics"
+      ],
+      "required_s_tags": [
+        "execution_delivery",
+        "documentation",
+        "process_standardize",
+        "tooling"
+      ],
+      "required_h_dims": [
+        "risk_awareness",
+        "ownership",
+        "collaboration",
+        "time_management",
+        "quality_mindset"
+      ],
+      "required_a_tags": [
+        "cross_team_alignment",
+        "decision_making",
+        "stakeholder_mgmt",
+        "structured_thinking",
+        "planning_roadmap",
+        "root_cause"
+      ],
+      "required_caps": [
+        "change_management",
+        "ambiguity_handling"
+      ]
+    },
+    "project_manager_l4": {
+      "required_k_tags": [
+        "data_metrics",
+        "domain_knowledge",
+        "req_definition",
+        "governance_audit",
+        "system_design_basics"
+      ],
+      "required_s_tags": [
+        "execution_delivery",
+        "documentation",
+        "process_standardize",
+        "tooling"
+      ],
+      "required_h_dims": [
+        "risk_awareness",
+        "ownership",
+        "collaboration",
+        "time_management",
+        "quality_mindset"
+      ],
+      "required_a_tags": [
+        "cross_team_alignment",
+        "decision_making",
+        "stakeholder_mgmt",
+        "structured_thinking",
+        "planning_roadmap",
+        "root_cause"
+      ],
+      "required_caps": [
+        "change_management",
+        "ambiguity_handling"
+      ]
+    },
+    "risk_specialist_l3": {
+      "required_k_tags": [
+        "risk_management",
+        "data_metrics",
+        "domain_knowledge",
+        "req_definition",
+        "governance_audit"
+      ],
+      "required_s_tags": [
+        "risk_control",
+        "process_standardize",
+        "execution_delivery",
+        "documentation"
+      ],
+      "required_h_dims": [
+        "risk_awareness",
+        "ownership",
+        "collaboration",
+        "time_management"
+      ],
+      "required_a_tags": [
+        "cross_team_alignment",
+        "structured_thinking",
+        "planning_roadmap",
+        "root_cause",
+        "systems_thinking",
+        "decision_making"
+      ],
+      "required_caps": [
+        "ethics_grayzone",
+        "stress_resilience"
+      ]
+    },
+    "security_manager_l4": {
+      "required_k_tags": [
+        "security_basics",
+        "data_metrics",
+        "domain_knowledge",
+        "req_definition",
+        "risk_management",
+        "system_design_basics"
+      ],
+      "required_s_tags": [
+        "risk_control",
+        "execution_delivery",
+        "documentation",
+        "process_standardize",
+        "tooling"
+      ],
+      "required_h_dims": [
+        "compliance",
+        "ownership",
+        "collaboration",
+        "time_management",
+        "risk_awareness"
+      ],
+      "required_a_tags": [
+        "cross_team_alignment",
+        "structured_thinking",
+        "planning_roadmap",
+        "root_cause",
+        "systems_thinking"
+      ],
+      "required_caps": [
+        "stress_resilience"
+      ]
+    }
+  }
+}

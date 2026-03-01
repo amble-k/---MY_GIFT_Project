@@ -37,72 +37,22 @@
       "a_target": 0.7,
       "a_alpha": 1.35,
       "standard": {
-        "version": "standard_v0_1",
-        "summary": "**岗位标准（为什么这样构成）**：产品经理 的核心是把“目标→方案→协作→结果”落到可验证的产出。\n**典型产出方式**：负责需求分析、路线规划、跨团队协作与指标达成。\n因此，模型把胜任度拆成 4 个部分：\n- **A（风格/天赋）**：你做事方式是否贴合岗位目标的“默认节奏与决策方式”。\n- **K（知识）**：你是否具备理解问题域与方法论的知识底座。\n- **S（技能）**：你是否能把事情做出来（沟通、解决问题、落地等）。\n- **H（习惯）**：你是否能稳定重复高质量产出（守时、闭环、复盘等）。",
-        "standard_components": {
-          "K_required": [
-            "产品认知",
-            "项目管理",
-            "行业知识"
-          ],
-          "S_required": [
-            "文档写作",
-            "表达与汇报",
-            "利益相关者管理",
-            "问题解决"
-          ],
-          "H_required": [
-            "守时与可靠性",
-            "坚持与闭环",
-            "计划性",
-            "执行推进",
-            "复盘习惯",
-            "稳定性/抗波动"
-          ]
-        },
-        "evidence_guidance": {
-          "K": [
-            "把与你的专业/证书/培训相关的关键词补全到知识页（越具体越好）。",
-            "用 1 个案例说明你如何使用这些知识做出判断/设计方案（可复盘）。"
-          ],
-          "S": [
-            "补充 1 个可展示材料（PPT/方案/复盘/邮件纪要/流程图），证明你具备关键技能。",
-            "每个技能最好能对应一个‘情境→动作→结果（指标/对比）’。"
-          ],
-          "H": [
-            "用 2~3 个细节证明你的习惯稳定：守时、闭环、计划、复盘、抗波动。",
-            "可用‘周报/复盘模板/项目节奏’等作为证据。"
-          ],
-          "A": [
-            "用一个真实情境描述你的决策/推进方式，并说明对结果的贡献。",
-            "如果你的风格与岗位不同，也可以说明你如何调整策略。"
-          ]
-        },
-        "kash_schema": {
-          "K": [
-            "product_sense",
-            "project_mgmt",
-            "industry_domain"
-          ],
-          "S": [
-            "writing",
-            "presentation",
-            "stakeholder_mgmt",
-            "problem_solving"
-          ],
-          "H": [
-            "punctuality",
-            "followthrough",
-            "planning",
-            "execution",
-            "reflection",
-            "stability"
-          ],
-          "A": {
-            "target": 0.7,
-            "alpha": 1.35
-          }
-        }
+        "summary": "负责从需求到交付的全链路推进，做优先级取舍与跨团队对齐，用数据验证价值并持续迭代。",
+        "core_traits": [
+          "跨团队对齐与推动",
+          "决策取舍与风险意识",
+          "目标拆解与节奏管理"
+        ],
+        "trainable_traits": [
+          "PRD/文档沉淀",
+          "指标体系与实验方法",
+          "工具熟练度（Jira/分析/看板）"
+        ],
+        "evidence_templates": [
+          "提供1份PRD/需求文档（背景→目标→范围→验收标准）。",
+          "提供1个里程碑计划（时间线/资源/风险/依赖）与实际交付记录。",
+          "提供1个指标复盘（指标口径→变化→原因→改进动作）。"
+        ]
       },
       "standard_ref": {
         "family": "product",
@@ -137,72 +87,22 @@
       "a_target": 0.7,
       "a_alpha": 1.25,
       "standard": {
-        "version": "standard_v0_1",
-        "summary": "**岗位标准（为什么这样构成）**：数据分析师 的核心是把“目标→方案→协作→结果”落到可验证的产出。\n**典型产出方式**：指标体系、数据分析、洞察输出与业务决策支持。\n因此，模型把胜任度拆成 4 个部分：\n- **A（风格/天赋）**：你做事方式是否贴合岗位目标的“默认节奏与决策方式”。\n- **K（知识）**：你是否具备理解问题域与方法论的知识底座。\n- **S（技能）**：你是否能把事情做出来（沟通、解决问题、落地等）。\n- **H（习惯）**：你是否能稳定重复高质量产出（守时、闭环、复盘等）。",
-        "standard_components": {
-          "K_required": [
-            "数据分析",
-            "SQL",
-            "统计学",
-            "行业知识"
-          ],
-          "S_required": [
-            "数据可视化",
-            "问题解决",
-            "表达与汇报"
-          ],
-          "H_required": [
-            "守时与可靠性",
-            "坚持与闭环",
-            "计划性",
-            "执行推进",
-            "复盘习惯",
-            "稳定性/抗波动"
-          ]
-        },
-        "evidence_guidance": {
-          "K": [
-            "把与你的专业/证书/培训相关的关键词补全到知识页（越具体越好）。",
-            "用 1 个案例说明你如何使用这些知识做出判断/设计方案（可复盘）。"
-          ],
-          "S": [
-            "补充 1 个可展示材料（PPT/方案/复盘/邮件纪要/流程图），证明你具备关键技能。",
-            "每个技能最好能对应一个‘情境→动作→结果（指标/对比）’。"
-          ],
-          "H": [
-            "用 2~3 个细节证明你的习惯稳定：守时、闭环、计划、复盘、抗波动。",
-            "可用‘周报/复盘模板/项目节奏’等作为证据。"
-          ],
-          "A": [
-            "用一个真实情境描述你的决策/推进方式，并说明对结果的贡献。",
-            "如果你的风格与岗位不同，也可以说明你如何调整策略。"
-          ]
-        },
-        "kash_schema": {
-          "K": [
-            "data_analysis",
-            "sql",
-            "statistics",
-            "industry_domain"
-          ],
-          "S": [
-            "data_viz",
-            "problem_solving",
-            "presentation"
-          ],
-          "H": [
-            "punctuality",
-            "followthrough",
-            "planning",
-            "execution",
-            "reflection",
-            "stability"
-          ],
-          "A": {
-            "target": 0.7,
-            "alpha": 1.25
-          }
-        }
+        "summary": "负责指标体系与数据分析，澄清口径并产出洞察，支持决策与增长/运营优化，形成可复用分析资产。",
+        "core_traits": [
+          "指标口径与数据解释",
+          "分析拆解与洞察输出",
+          "业务对齐与建议落地"
+        ],
+        "trainable_traits": [
+          "SQL/BI与可视化",
+          "实验与因果推断基础",
+          "数据产品化（埋点/报表）"
+        ],
+        "evidence_templates": [
+          "提供一次分析报告（问题→方法→结论→建议→影响）。",
+          "提供关键指标仪表板或SQL样例（口径说明）。",
+          "提供一次实验/AB或策略评估复盘。"
+        ]
       },
       "standard_ref": {
         "family": "engineering",
@@ -1298,84 +1198,22 @@
       "a_target": 0.7,
       "a_alpha": 1,
       "standard": {
-        "version": "standard_v0_1",
-        "summary": "**岗位标准（为什么这样构成）**：财务经理 的核心是把“目标→方案→协作→结果”落到可验证的产出。\n**典型产出方式**：【财务经理】负责财务核算/分析/预算与经营指标，形成可解释的报表与经营洞察；与业务/管理层对齐目标并输出材料，推动合规与风险控制。\n因此，模型把胜任度拆成 4 个部分：\n- **A（风格/天赋）**：你做事方式是否贴合岗位目标的“默认节奏与决策方式”。\n- **K（知识）**：你是否具备理解问题域与方法论的知识底座。\n- **S（技能）**：你是否能把事情做出来（沟通、解决问题、落地等）。\n- **H（习惯）**：你是否能稳定重复高质量产出（守时、闭环、复盘等）。",
-        "standard_components": {
-          "K_required": [
-            "财务基础",
-            "FP&A/经营企划",
-            "风险与合规",
-            "文档与汇报产出",
-            "利益相关方分析",
-            "会计",
-            "数据素养"
-          ],
-          "S_required": [
-            "分析能力",
-            "表达与汇报",
-            "利益相关者管理",
-            "文档写作",
-            "问题解决",
-            "沟通协作"
-          ],
-          "H_required": [
-            "守时与可靠性",
-            "坚持与闭环",
-            "计划性",
-            "执行推进",
-            "复盘习惯",
-            "稳定性/抗波动"
-          ]
-        },
-        "evidence_guidance": {
-          "K": [
-            "把与你的专业/证书/培训相关的关键词补全到知识页（越具体越好）。",
-            "用 1 个案例说明你如何使用这些知识做出判断/设计方案（可复盘）。"
-          ],
-          "S": [
-            "补充 1 个可展示材料（PPT/方案/复盘/邮件纪要/流程图），证明你具备关键技能。",
-            "每个技能最好能对应一个‘情境→动作→结果（指标/对比）’。"
-          ],
-          "H": [
-            "用 2~3 个细节证明你的习惯稳定：守时、闭环、计划、复盘、抗波动。",
-            "可用‘周报/复盘模板/项目节奏’等作为证据。"
-          ],
-          "A": [
-            "用一个真实情境描述你的决策/推进方式，并说明对结果的贡献。",
-            "如果你的风格与岗位不同，也可以说明你如何调整策略。"
-          ]
-        },
-        "kash_schema": {
-          "K": [
-            "finance_basic",
-            "fp_and_a",
-            "risk_compliance",
-            "ppt_doc",
-            "stakeholder_map",
-            "accounting",
-            "data_literacy"
-          ],
-          "S": [
-            "analysis",
-            "presentation",
-            "stakeholder_mgmt",
-            "writing",
-            "problem_solving",
-            "communication"
-          ],
-          "H": [
-            "punctuality",
-            "followthrough",
-            "planning",
-            "execution",
-            "reflection",
-            "stability"
-          ],
-          "A": {
-            "target": 0.7,
-            "alpha": 1
-          }
-        }
+        "summary": "负责预算、核算与经营分析，建立财务口径与风险控制，支持资源决策并确保合规与可审计。",
+        "core_traits": [
+          "财务口径与分析判断",
+          "合规/审计意识与风险控制",
+          "资源配置与决策支持"
+        ],
+        "trainable_traits": [
+          "建模与报表自动化",
+          "业务理解与沟通表达",
+          "流程优化与标准化"
+        ],
+        "evidence_templates": [
+          "提供预算/滚动预测样例（假设→口径→差异分析）。",
+          "提供经营分析报告（关键指标→驱动因素→建议）。",
+          "提供一次审计/内控配合材料清单与结论。"
+        ]
       },
       "standard_ref": {
         "family": "finance",
@@ -1995,78 +1833,22 @@
       "a_target": 0.7,
       "a_alpha": 1,
       "standard": {
-        "version": "standard_v0_1",
-        "summary": "**岗位标准（为什么这样构成）**：大客户经理（KA） 的核心是把“目标→方案→协作→结果”落到可验证的产出。\n**典型产出方式**：负责大客户（Key Account）开发与经营，推动方案落地与续约增长。\n关键能力：客户沟通与谈判、跨部门协同、推进与拿结果。\n因此，模型把胜任度拆成 4 个部分：\n- **A（风格/天赋）**：你做事方式是否贴合岗位目标的“默认节奏与决策方式”。\n- **K（知识）**：你是否具备理解问题域与方法论的知识底座。\n- **S（技能）**：你是否能把事情做出来（沟通、解决问题、落地等）。\n- **H（习惯）**：你是否能稳定重复高质量产出（守时、闭环、复盘等）。",
-        "standard_components": {
-          "K_required": [
-            "行业知识"
-          ],
-          "S_required": [
-            "利益相关者管理",
-            "谈判沟通",
-            "问题解决",
-            "领导力"
-          ],
-          "H_required": [
-            "守时与可靠性",
-            "坚持与闭环",
-            "计划性",
-            "执行推进",
-            "复盘习惯",
-            "稳定性/抗波动"
-          ]
-        },
-        "evidence_guidance": {
-          "K": [
-            "把与你的专业/证书/培训相关的关键词补全到知识页（越具体越好）。",
-            "用 1 个案例说明你如何使用这些知识做出判断/设计方案（可复盘）。"
-          ],
-          "S": [
-            "补充 1 个可展示材料（PPT/方案/复盘/邮件纪要/流程图），证明你具备关键技能。",
-            "每个技能最好能对应一个‘情境→动作→结果（指标/对比）’。"
-          ],
-          "H": [
-            "用 2~3 个细节证明你的习惯稳定：守时、闭环、计划、复盘、抗波动。",
-            "可用‘周报/复盘模板/项目节奏’等作为证据。"
-          ],
-          "A": [
-            "用一个真实情境描述你的决策/推进方式，并说明对结果的贡献。",
-            "如果你的风格与岗位不同，也可以说明你如何调整策略。"
-          ]
-        },
-        "kash_schema": {
-          "K": [
-            "industry_domain"
-          ],
-          "S": [
-            "stakeholder_mgmt",
-            "negotiation",
-            "problem_solving",
-            "leadership"
-          ],
-          "H": [
-            "punctuality",
-            "followthrough",
-            "planning",
-            "execution",
-            "reflection",
-            "stability"
-          ],
-          "A": {
-            "target": 0.7,
-            "alpha": 1
-          }
-        },
-        "updated_ts": 1771735135365,
-        "role_intro": "大客户经理（KA）是“复杂客户的长期经营”岗位：要在长周期、多人决策、预算约束中，建立信任、推动方案、拿到成交并持续续约。\n它不是单纯销售话术，而是“客户问题解决 + 组织协作推进 + 商务谈判”。",
-        "why_this_role": "KA 的难点在“复杂协作”：客户方多角色、内部多团队、方案多约束。\n因此模型强调：干系人管理、谈判沟通、问题解决、领导力（推进跨团队）。",
-        "a_mapping": "KA 的 A（风格）更偏“外部推动+内部协调”：\n- I/D 较高：利于建立关系与推动决策；\n- C/S 适中：保证交付与承诺可信。\n模型用 A_target 作为参考点：不是越高越好，而是“稳定可复制”。",
-        "k_standard": "K（知识）偏“业务理解与组织协作”：\n- industry_domain：理解客户行业与业务痛点\n- project_mgmt：能推进方案落地与交付节奏",
-        "s_standard": "S（技能）是 KA 的核心交付面：\n- stakeholder_mgmt：识别决策链并经营关键人\n- negotiation：谈判与条件博弈（价格/范围/交期/责任）\n- problem_solving：把客户诉求变成可落地方案\n- leadership：推进内部跨团队协作",
-        "h_standard": "H（习惯）是 KA 的信誉底座：守时、闭环、计划与复盘，直接影响客户信任与续约。",
-        "evidence_rules": "证据优先级：\n1) 客户经营案例：关键人/决策链→你做了什么→成交/续约结果\n2) 方案材料：客户方案/投标/汇报PPT\n3) 训练/方法论：SPIN/大客户经营/ToB销售体系\n4) 泛泛描述（弱）",
-        "pitfalls": "常见误区：\n- 只讲“关系”，没有业务与方案\n- 只会谈判，不会交付推进\n- 只有个人能力，没有跨团队协作证据",
-        "adjacent_roles": "相邻赛道：\n客户成功/渠道BD/解决方案顾问/销售运营/项目型运营等。"
+        "summary": "负责关键客户经营与方案推进，识别需求与决策链条，协调内部资源成交并维护长期关系。",
+        "core_traits": [
+          "客户需求洞察与提案",
+          "影响与谈判/冲突处理",
+          "机会推进与节奏把控"
+        ],
+        "trainable_traits": [
+          "销售方法论（SPIN/BANT等）",
+          "产品知识与行业知识",
+          "CRM与数据化管理"
+        ],
+        "evidence_templates": [
+          "提供1个关键客户提案（现状→痛点→方案→价值→报价/条款）。",
+          "提供1条机会推进记录（决策链→里程碑→阻塞→解决）。",
+          "提供1个客户成功/续约案例（目标→行动→结果→复盘）。"
+        ]
       },
       "standard_ref": {
         "family": "sales",
@@ -3343,6 +3125,318 @@
         "family": "marketing",
         "version": "v0.2",
         "family_key": "marketing"
+      }
+    },
+    "itops_engineer": {
+      "key": "itops_engineer",
+      "title_zh": "IT运维工程师",
+      "family": "engineering",
+      "jd_text": "系统设计、编码、测试、上线与性能优化。",
+      "required_k_tags": [
+        "cs_basics",
+        "industry_domain"
+      ],
+      "required_s_tags": [
+        "coding",
+        "problem_solving",
+        "execution"
+      ],
+      "required_h_dims": [
+        "punctuality",
+        "followthrough",
+        "planning",
+        "execution",
+        "reflection",
+        "stability"
+      ],
+      "a_target": 0.7,
+      "a_alpha": 1.2,
+      "standard": {
+        "summary": "负责系统稳定运行与变更管理，优化运维流程与监控告警，保障可用性并降低事故与波动。",
+        "core_traits": [
+          "稳定性与变更控制",
+          "流程化运维与标准化",
+          "事故响应与复盘能力"
+        ],
+        "trainable_traits": [
+          "云/容器/自动化工具",
+          "容量与性能优化",
+          "文档化与交接机制"
+        ],
+        "evidence_templates": [
+          "提供监控/告警规则与一次优化前后对比。",
+          "提供变更流程与发布记录（审批→执行→回滚预案）。",
+          "提供一次事故复盘（影响→时间线→根因→改进）。"
+        ]
+      },
+      "standard_ref": {
+        "family": "engineering",
+        "version": "v0.2",
+        "family_key": "engineering"
+      }
+    },
+    "legal_manager": {
+      "key": "legal_manager",
+      "title_zh": "法务经理",
+      "family": "legal",
+      "jd_text": "【（待补全）legal】负责合规与风险控制：识别风险→提出建议→推动整改/制度化；通过清晰文档与沟通保障业务稳健推进。",
+      "required_k_tags": [
+        "risk_compliance",
+        "ppt_doc",
+        "biz_analysis"
+      ],
+      "required_s_tags": [
+        "writing",
+        "problem_solving",
+        "stakeholder_mgmt",
+        "communication",
+        "presentation"
+      ],
+      "required_h_dims": [
+        "punctuality",
+        "followthrough",
+        "planning",
+        "execution",
+        "reflection",
+        "stability"
+      ],
+      "a_target": 0.7,
+      "a_alpha": 1,
+      "standard": {
+        "summary": "负责合同与合规风险把控，提供法律判断与条款设计，推动制度落地并形成可审计的合规链路。",
+        "core_traits": [
+          "法律判断与条款设计",
+          "风险识别与边界控制",
+          "合规落地与留痕治理"
+        ],
+        "trainable_traits": [
+          "业务场景理解",
+          "沟通协商与对齐",
+          "模板化与流程化能力"
+        ],
+        "evidence_templates": [
+          "提供合同审阅要点清单（风险点→建议条款→替代方案）。",
+          "提供1个合规流程或制度文件（范围→责任→留痕）。",
+          "提供一次争议/冲突处理案例（立场→方案→结果）。"
+        ]
+      },
+      "standard_ref": {
+        "family": "legal",
+        "version": "v0.2",
+        "family_key": "legal"
+      }
+    },
+    "marketing_director": {
+      "key": "marketing_director",
+      "title_zh": "市场总监",
+      "family": "marketing",
+      "jd_text": "【增长营销】负责市场洞察与策略/内容/投放协同，通过数据指标评估效果并迭代；输出对内对外材料，推动跨部门落地。",
+      "required_k_tags": [
+        "digital_marketing",
+        "data_literacy",
+        "research",
+        "marketing_basic",
+        "ppt_doc"
+      ],
+      "required_s_tags": [
+        "analysis",
+        "problem_solving",
+        "stakeholder_mgmt",
+        "communication",
+        "writing",
+        "presentation"
+      ],
+      "required_h_dims": [
+        "punctuality",
+        "followthrough",
+        "planning",
+        "execution",
+        "reflection",
+        "stability"
+      ],
+      "a_target": 0.7,
+      "a_alpha": 1,
+      "standard": {
+        "summary": "负责增长与品牌目标，制定策略与预算分配，驱动投放/内容/渠道协同，用数据评估ROI并迭代。",
+        "core_traits": [
+          "增长策略与资源配置",
+          "数据驱动的评估与复盘",
+          "跨团队协同与执行牵引"
+        ],
+        "trainable_traits": [
+          "渠道/投放工具",
+          "内容生产流程",
+          "实验设计与归因方法"
+        ],
+        "evidence_templates": [
+          "提供年度/季度营销计划（目标→策略→预算→渠道→指标）。",
+          "提供投放或活动复盘（花费→转化→ROI→优化动作）。",
+          "提供一次跨部门协同案例（目标→分工→结果）。"
+        ]
+      },
+      "standard_ref": {
+        "family": "marketing",
+        "version": "v0.2",
+        "family_key": "marketing"
+      }
+    },
+    "project_manager": {
+      "key": "project_manager",
+      "title_zh": "项目经理",
+      "family": "ops",
+      "jd_text": "【（待补全）management】负责目标设定与资源协调：制定方向→拆解计划→推动跨部门执行→复盘迭代；管理团队与关键干系人。",
+      "required_k_tags": [
+        "strategy",
+        "stakeholder_map",
+        "ppt_doc",
+        "finance_basic",
+        "change_mgmt",
+        "project_mgmt"
+      ],
+      "required_s_tags": [
+        "leadership",
+        "stakeholder_mgmt",
+        "problem_solving",
+        "presentation",
+        "writing",
+        "communication"
+      ],
+      "required_h_dims": [
+        "punctuality",
+        "followthrough",
+        "planning",
+        "execution",
+        "reflection",
+        "stability"
+      ],
+      "a_target": 0.7,
+      "a_alpha": 1,
+      "standard": {
+        "summary": "负责项目计划、进度与风险控制，协调资源与依赖，确保按期交付并形成可审计的过程记录。",
+        "core_traits": [
+          "计划与进度控制",
+          "风险识别与升级处理",
+          "跨团队沟通与协作"
+        ],
+        "trainable_traits": [
+          "会议机制与文档化",
+          "工具与流程（WBS/看板）",
+          "复盘与改进方法"
+        ],
+        "evidence_templates": [
+          "提供项目章程/范围说明与WBS或看板截图（含负责人/截止日期）。",
+          "提供风险台账（风险→影响→措施→状态）及一次升级处理记录。",
+          "提供一次项目复盘（问题→根因→行动→效果）。"
+        ]
+      },
+      "standard_ref": {
+        "family": "management",
+        "version": "v0.2",
+        "family_key": "management"
+      }
+    },
+    "risk_specialist": {
+      "key": "risk_specialist",
+      "title_zh": "风险专员",
+      "family": "finance",
+      "jd_text": "【财务经理】负责财务核算/分析/预算与经营指标，形成可解释的报表与经营洞察；与业务/管理层对齐目标并输出材料，推动合规与风险控制。",
+      "required_k_tags": [
+        "finance_basic",
+        "fp_and_a",
+        "risk_compliance",
+        "ppt_doc",
+        "stakeholder_map",
+        "accounting",
+        "data_literacy"
+      ],
+      "required_s_tags": [
+        "analysis",
+        "presentation",
+        "stakeholder_mgmt",
+        "writing",
+        "problem_solving",
+        "communication"
+      ],
+      "required_h_dims": [
+        "punctuality",
+        "followthrough",
+        "planning",
+        "execution",
+        "reflection",
+        "stability"
+      ],
+      "a_target": 0.7,
+      "a_alpha": 1,
+      "standard": {
+        "summary": "负责风险识别、评估与控制措施设计，建立风险台账与应对机制，支撑治理与持续改进。",
+        "core_traits": [
+          "风险识别与评估",
+          "控制措施与流程设计",
+          "事件应对与复盘改进"
+        ],
+        "trainable_traits": [
+          "行业合规知识",
+          "数据化监控与指标",
+          "跨部门沟通推进"
+        ],
+        "evidence_templates": [
+          "提供风险评估表（风险→概率/影响→控制→负责人）。",
+          "提供一次事件处置记录（时间线→措施→复盘）。",
+          "提供控制措施落地证明（流程/检查表/抽检记录）。"
+        ]
+      },
+      "standard_ref": {
+        "family": "finance",
+        "version": "v0.2",
+        "family_key": "finance"
+      }
+    },
+    "security_manager": {
+      "key": "security_manager",
+      "title_zh": "安全经理",
+      "family": "engineering",
+      "jd_text": "系统设计、编码、测试、上线与性能优化。",
+      "required_k_tags": [
+        "cs_basics",
+        "industry_domain"
+      ],
+      "required_s_tags": [
+        "coding",
+        "problem_solving",
+        "execution"
+      ],
+      "required_h_dims": [
+        "punctuality",
+        "followthrough",
+        "planning",
+        "execution",
+        "reflection",
+        "stability"
+      ],
+      "a_target": 0.7,
+      "a_alpha": 1.2,
+      "standard": {
+        "summary": "负责安全风险治理与制度落地，组织漏洞/事件响应，推动安全工程与合规要求满足业务发展。",
+        "core_traits": [
+          "安全风险治理与优先级",
+          "事件响应与协调能力",
+          "合规意识与制度落地"
+        ],
+        "trainable_traits": [
+          "安全工具与自动化",
+          "威胁建模与评审方法",
+          "安全宣导与协作机制"
+        ],
+        "evidence_templates": [
+          "提供安全策略/基线或权限治理方案（范围→措施→成效）。",
+          "提供一次安全事件响应复盘（检测→处置→根因→改进）。",
+          "提供漏洞管理记录（发现→修复→验证→SLA）。"
+        ]
+      },
+      "standard_ref": {
+        "family": "engineering",
+        "version": "v0.2",
+        "family_key": "engineering"
       }
     }
   }

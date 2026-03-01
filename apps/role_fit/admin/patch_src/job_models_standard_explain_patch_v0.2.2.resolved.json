@@ -1,0 +1,574 @@
+{
+  "version": "job_models_v0_2_standard_explain_patch_v0.2.2",
+  "frozen_asof": "2026-01-19",
+  "job_models": {
+    "data_analyst": {
+      "standard": {
+        "summary": "负责指标体系与数据分析，澄清口径并产出洞察，支持决策与增长/运营优化，形成可复用分析资产。",
+        "core_traits": [
+          "指标口径与数据解释",
+          "分析拆解与洞察输出",
+          "业务对齐与建议落地"
+        ],
+        "trainable_traits": [
+          "SQL/BI与可视化",
+          "实验与因果推断基础",
+          "数据产品化（埋点/报表）"
+        ],
+        "category_diff": "偏“指标口径+洞察落地”；相较纯报表，更强调决策支持与建议可执行。",
+        "core_traits_struct": [
+          {
+            "trait": "指标口径与数据解释",
+            "linked_item_ids": [
+              "A_COMMS",
+              "A_STRUCT",
+              "A_PLAN"
+            ],
+            "linked_tag_keys": [
+              "cross_team_alignment",
+              "structured_thinking",
+              "planning_roadmap"
+            ],
+            "dimension_focus": "A"
+          },
+          {
+            "trait": "分析拆解与洞察输出",
+            "linked_item_ids": [
+              "H_OWN",
+              "H_COLLAB",
+              "H_TIME"
+            ],
+            "linked_tag_keys": [
+              "ownership",
+              "collaboration",
+              "time_management"
+            ],
+            "dimension_focus": "H"
+          },
+          {
+            "trait": "业务对齐与建议落地",
+            "linked_item_ids": [
+              "S_ANALYTICS",
+              "S_EXEC",
+              "S_DOC"
+            ],
+            "linked_tag_keys": [
+              "analytics_sql_bi",
+              "execution_delivery",
+              "documentation"
+            ],
+            "dimension_focus": "S"
+          }
+        ],
+        "trainable_traits_struct": [
+          {
+            "trait": "SQL/BI与可视化",
+            "linked_item_ids": [
+              "S_ANALYTICS",
+              "S_EXEC",
+              "S_DOC"
+            ],
+            "linked_tag_keys": [
+              "analytics_sql_bi",
+              "execution_delivery",
+              "documentation"
+            ],
+            "dimension_focus": "S"
+          },
+          {
+            "trait": "实验与因果推断基础",
+            "linked_item_ids": [
+              "K_DATA",
+              "K_DOMAIN",
+              "K_REQ"
+            ],
+            "linked_tag_keys": [
+              "data_metrics",
+              "domain_knowledge",
+              "req_definition"
+            ],
+            "dimension_focus": "K"
+          },
+          {
+            "trait": "数据产品化（埋点/报表）",
+            "linked_item_ids": [
+              "H_OWN",
+              "H_COLLAB",
+              "H_TIME"
+            ],
+            "linked_tag_keys": [
+              "ownership",
+              "collaboration",
+              "time_management"
+            ],
+            "dimension_focus": "H"
+          }
+        ],
+        "evidence_templates": [
+          "提供一次分析报告（问题→方法→结论→建议→影响）。",
+          "提供关键指标仪表板或SQL样例（口径说明）。",
+          "提供一次实验/AB或策略评估复盘。"
+        ],
+        "required_tags": {
+          "k": [
+            "data_metrics",
+            "domain_knowledge",
+            "req_definition",
+            "system_design_basics"
+          ],
+          "s": [
+            "analytics_sql_bi",
+            "execution_delivery",
+            "documentation",
+            "process_standardize",
+            "tooling"
+          ],
+          "h": [
+            "ownership",
+            "collaboration",
+            "time_management",
+            "quality_mindset"
+          ],
+          "a": [
+            "cross_team_alignment",
+            "structured_thinking",
+            "planning_roadmap",
+            "root_cause",
+            "systems_thinking"
+          ],
+          "caps": [
+            "ambiguity_handling",
+            "reprioritization"
+          ]
+        }
+      }
+    },
+    "finance_manager": {
+      "standard": {
+        "summary": "负责预算、核算与经营分析，建立财务口径与风险控制，支持资源决策并确保合规与可审计。",
+        "core_traits": [
+          "财务口径与分析判断",
+          "合规/审计意识与风险控制",
+          "资源配置与决策支持"
+        ],
+        "trainable_traits": [
+          "建模与报表自动化",
+          "业务理解与沟通表达",
+          "流程优化与标准化"
+        ],
+        "category_diff": "偏“经营分析+合规治理”；相较出纳/核算，更强调决策支持与风险控制。",
+        "core_traits_struct": [
+          {
+            "trait": "财务口径与分析判断",
+            "linked_item_ids": [
+              "A_COMMS",
+              "A_DECIDE",
+              "A_STRUCT"
+            ],
+            "linked_tag_keys": [
+              "cross_team_alignment",
+              "decision_making",
+              "structured_thinking"
+            ],
+            "dimension_focus": "A"
+          },
+          {
+            "trait": "合规/审计意识与风险控制",
+            "linked_item_ids": [
+              "H_COMPLIANCE",
+              "H_OWN",
+              "H_COLLAB"
+            ],
+            "linked_tag_keys": [
+              "compliance",
+              "ownership",
+              "collaboration"
+            ],
+            "dimension_focus": "H"
+          },
+          {
+            "trait": "资源配置与决策支持",
+            "linked_item_ids": [
+              "S_ANALYTICS",
+              "S_EXEC",
+              "S_DOC"
+            ],
+            "linked_tag_keys": [
+              "analytics_sql_bi",
+              "execution_delivery",
+              "documentation"
+            ],
+            "dimension_focus": "S"
+          }
+        ],
+        "trainable_traits_struct": [
+          {
+            "trait": "建模与报表自动化",
+            "linked_item_ids": [
+              "S_ANALYTICS",
+              "S_EXEC",
+              "S_DOC"
+            ],
+            "linked_tag_keys": [
+              "analytics_sql_bi",
+              "execution_delivery",
+              "documentation"
+            ],
+            "dimension_focus": "S"
+          },
+          {
+            "trait": "业务理解与沟通表达",
+            "linked_item_ids": [
+              "K_GOV",
+              "K_FIN",
+              "K_DATA"
+            ],
+            "linked_tag_keys": [
+              "governance_audit",
+              "finance_basics",
+              "data_metrics"
+            ],
+            "dimension_focus": "K"
+          },
+          {
+            "trait": "流程优化与标准化",
+            "linked_item_ids": [
+              "H_COMPLIANCE",
+              "H_OWN",
+              "H_COLLAB"
+            ],
+            "linked_tag_keys": [
+              "compliance",
+              "ownership",
+              "collaboration"
+            ],
+            "dimension_focus": "H"
+          }
+        ],
+        "evidence_templates": [
+          "提供预算/滚动预测样例（假设→口径→差异分析）。",
+          "提供经营分析报告（关键指标→驱动因素→建议）。",
+          "提供一次审计/内控配合材料清单与结论。"
+        ],
+        "required_tags": {
+          "k": [
+            "governance_audit",
+            "finance_basics",
+            "data_metrics",
+            "domain_knowledge",
+            "req_definition",
+            "risk_management"
+          ],
+          "s": [
+            "analytics_sql_bi",
+            "execution_delivery",
+            "documentation",
+            "process_standardize"
+          ],
+          "h": [
+            "compliance",
+            "ownership",
+            "collaboration",
+            "time_management",
+            "risk_awareness"
+          ],
+          "a": [
+            "cross_team_alignment",
+            "decision_making",
+            "structured_thinking",
+            "planning_roadmap",
+            "root_cause"
+          ],
+          "caps": [
+            "ethics_grayzone",
+            "reprioritization"
+          ]
+        }
+      }
+    },
+    "key_account_manager": {
+      "standard": {
+        "summary": "负责关键客户经营与方案推进，识别需求与决策链条，协调内部资源成交并维护长期关系。",
+        "core_traits": [
+          "客户需求洞察与提案",
+          "影响与谈判/冲突处理",
+          "机会推进与节奏把控"
+        ],
+        "trainable_traits": [
+          "销售方法论（SPIN/BANT等）",
+          "产品知识与行业知识",
+          "CRM与数据化管理"
+        ],
+        "category_diff": "偏“客户经营与成交推进”；相较一般销售，更强调决策链经营与长期关系。",
+        "core_traits_struct": [
+          {
+            "trait": "客户需求洞察与提案",
+            "linked_item_ids": [
+              "A_COMMS",
+              "A_STAKE",
+              "A_STRUCT"
+            ],
+            "linked_tag_keys": [
+              "cross_team_alignment",
+              "stakeholder_mgmt",
+              "structured_thinking"
+            ],
+            "dimension_focus": "A"
+          },
+          {
+            "trait": "影响与谈判/冲突处理",
+            "linked_item_ids": [
+              "H_OWN",
+              "H_COLLAB",
+              "H_TIME"
+            ],
+            "linked_tag_keys": [
+              "ownership",
+              "collaboration",
+              "time_management"
+            ],
+            "dimension_focus": "H"
+          },
+          {
+            "trait": "机会推进与节奏把控",
+            "linked_item_ids": [
+              "S_EXEC",
+              "S_CUSTOMER",
+              "S_DOC"
+            ],
+            "linked_tag_keys": [
+              "execution_delivery",
+              "customer_solution",
+              "documentation"
+            ],
+            "dimension_focus": "S"
+          }
+        ],
+        "trainable_traits_struct": [
+          {
+            "trait": "销售方法论（SPIN/BANT等）",
+            "linked_item_ids": [
+              "S_EXEC",
+              "S_CUSTOMER",
+              "S_DOC"
+            ],
+            "linked_tag_keys": [
+              "execution_delivery",
+              "customer_solution",
+              "documentation"
+            ],
+            "dimension_focus": "S"
+          },
+          {
+            "trait": "产品知识与行业知识",
+            "linked_item_ids": [
+              "K_DATA",
+              "K_DOMAIN",
+              "K_REQ"
+            ],
+            "linked_tag_keys": [
+              "data_metrics",
+              "domain_knowledge",
+              "req_definition"
+            ],
+            "dimension_focus": "K"
+          },
+          {
+            "trait": "CRM与数据化管理",
+            "linked_item_ids": [
+              "H_OWN",
+              "H_COLLAB",
+              "H_TIME"
+            ],
+            "linked_tag_keys": [
+              "ownership",
+              "collaboration",
+              "time_management"
+            ],
+            "dimension_focus": "H"
+          }
+        ],
+        "evidence_templates": [
+          "提供1个关键客户提案（现状→痛点→方案→价值→报价/条款）。",
+          "提供1条机会推进记录（决策链→里程碑→阻塞→解决）。",
+          "提供1个续约/增购案例（目标→行动→结果→复盘）。"
+        ],
+        "required_tags": {
+          "k": [
+            "data_metrics",
+            "domain_knowledge",
+            "req_definition"
+          ],
+          "s": [
+            "execution_delivery",
+            "customer_solution",
+            "documentation",
+            "tooling"
+          ],
+          "h": [
+            "ownership",
+            "collaboration",
+            "time_management",
+            "feedback_iteration"
+          ],
+          "a": [
+            "cross_team_alignment",
+            "stakeholder_mgmt",
+            "structured_thinking",
+            "planning_roadmap",
+            "root_cause",
+            "decision_making"
+          ],
+          "caps": [
+            "conflict_handling",
+            "stress_resilience",
+            "customer_incident"
+          ]
+        }
+      }
+    },
+    "product_manager": {
+      "standard": {
+        "summary": "负责从需求到交付的全链路推进，做优先级取舍与跨团队对齐，用数据验证价值并持续迭代。",
+        "core_traits": [
+          "跨团队对齐与推动",
+          "决策取舍与风险意识",
+          "目标拆解与节奏管理"
+        ],
+        "trainable_traits": [
+          "PRD/文档沉淀",
+          "指标体系与实验方法",
+          "工具熟练度（Jira/分析/看板）"
+        ],
+        "category_diff": "偏“对齐与取舍”的产品推进型；相较项目管理，更强调价值验证与优先级决策。",
+        "core_traits_struct": [
+          {
+            "trait": "跨团队对齐与推动",
+            "linked_item_ids": [
+              "A_COMMS",
+              "A_DECIDE",
+              "A_STAKE"
+            ],
+            "linked_tag_keys": [
+              "cross_team_alignment",
+              "decision_making",
+              "stakeholder_mgmt"
+            ],
+            "dimension_focus": "A"
+          },
+          {
+            "trait": "决策取舍与风险意识",
+            "linked_item_ids": [
+              "H_RISK",
+              "H_OWN",
+              "H_COLLAB"
+            ],
+            "linked_tag_keys": [
+              "risk_awareness",
+              "ownership",
+              "collaboration"
+            ],
+            "dimension_focus": "H"
+          },
+          {
+            "trait": "目标拆解与节奏管理",
+            "linked_item_ids": [
+              "S_EXEC",
+              "S_DOC",
+              "S_PROCESS"
+            ],
+            "linked_tag_keys": [
+              "execution_delivery",
+              "documentation",
+              "process_standardize"
+            ],
+            "dimension_focus": "S"
+          }
+        ],
+        "trainable_traits_struct": [
+          {
+            "trait": "PRD/文档沉淀",
+            "linked_item_ids": [
+              "S_EXEC",
+              "S_DOC",
+              "S_PROCESS"
+            ],
+            "linked_tag_keys": [
+              "execution_delivery",
+              "documentation",
+              "process_standardize"
+            ],
+            "dimension_focus": "S"
+          },
+          {
+            "trait": "指标体系与实验方法",
+            "linked_item_ids": [
+              "K_DATA",
+              "K_DOMAIN",
+              "K_REQ"
+            ],
+            "linked_tag_keys": [
+              "data_metrics",
+              "domain_knowledge",
+              "req_definition"
+            ],
+            "dimension_focus": "K"
+          },
+          {
+            "trait": "工具熟练度（Jira/分析/看板）",
+            "linked_item_ids": [
+              "H_RISK",
+              "H_OWN",
+              "H_COLLAB"
+            ],
+            "linked_tag_keys": [
+              "risk_awareness",
+              "ownership",
+              "collaboration"
+            ],
+            "dimension_focus": "H"
+          }
+        ],
+        "evidence_templates": [
+          "提供1份PRD/需求文档（背景→目标→范围→验收标准）。",
+          "提供1个里程碑计划（时间线/资源/风险/依赖）与实际交付记录。",
+          "提供1个指标复盘（口径→变化→原因→改进动作）。"
+        ],
+        "required_tags": {
+          "k": [
+            "data_metrics",
+            "domain_knowledge",
+            "req_definition",
+            "governance_audit",
+            "system_design_basics"
+          ],
+          "s": [
+            "execution_delivery",
+            "documentation",
+            "process_standardize",
+            "tooling"
+          ],
+          "h": [
+            "risk_awareness",
+            "ownership",
+            "collaboration",
+            "time_management",
+            "quality_mindset"
+          ],
+          "a": [
+            "cross_team_alignment",
+            "decision_making",
+            "stakeholder_mgmt",
+            "structured_thinking",
+            "planning_roadmap",
+            "root_cause"
+          ],
+          "caps": [
+            "change_management",
+            "ambiguity_handling"
+          ]
+        }
+      }
+    }
+  }
+}

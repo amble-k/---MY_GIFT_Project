@@ -1,0 +1,2319 @@
+{
+  "meta": {
+    "version": "v0.2.1",
+    "source": "Step6_7_SourceData_Pack_v0.2.1.xlsx",
+    "sheet": "required_items_audit"
+  },
+  "rows": [
+    {
+      "job_model_key": "data_analyst_l3",
+      "dimension": "A",
+      "item_id": "A_COMMS",
+      "importance": 0.2720601860430641,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "cross_team_alignment",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "data_analyst_l3",
+      "dimension": "A",
+      "item_id": "A_STRUCT",
+      "importance": 0.2720601860430641,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "structured_thinking",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "data_analyst_l3",
+      "dimension": "A",
+      "item_id": "A_PLAN",
+      "importance": 0.1813734573620427,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "planning_roadmap",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "data_analyst_l3",
+      "dimension": "A",
+      "item_id": "A_PROB",
+      "importance": 0.1813734573620427,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "root_cause",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "data_analyst_l3",
+      "dimension": "A",
+      "item_id": "A_SYSTEM",
+      "importance": 0.09313271318978612,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "systems_thinking",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "data_analyst_l3",
+      "dimension": "CAPS",
+      "item_id": "C_AMBIG",
+      "importance": 0.7453931203931204,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "ambiguity_handling",
+      "bucket": "CAPS_DIMS"
+    },
+    {
+      "job_model_key": "data_analyst_l3",
+      "dimension": "CAPS",
+      "item_id": "C_PRIOR",
+      "importance": 0.2546068796068796,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "reprioritization",
+      "bucket": "CAPS_DIMS"
+    },
+    {
+      "job_model_key": "data_analyst_l3",
+      "dimension": "H",
+      "item_id": "H_OWN",
+      "importance": 0.3733370288248337,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "ownership",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "data_analyst_l3",
+      "dimension": "H",
+      "item_id": "H_COLLAB",
+      "importance": 0.2488913525498891,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "collaboration",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "data_analyst_l3",
+      "dimension": "H",
+      "item_id": "H_TIME",
+      "importance": 0.2488913525498891,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "time_management",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "data_analyst_l3",
+      "dimension": "H",
+      "item_id": "H_QUALITY",
+      "importance": 0.128880266075388,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "quality_mindset",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "data_analyst_l3",
+      "dimension": "K",
+      "item_id": "K_DATA",
+      "importance": 0.3810516406670253,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "data_metrics",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "data_analyst_l3",
+      "dimension": "K",
+      "item_id": "K_DOMAIN",
+      "importance": 0.2475793437331899,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "domain_knowledge",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "data_analyst_l3",
+      "dimension": "K",
+      "item_id": "K_REQ",
+      "importance": 0.2475793437331899,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "req_definition",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "data_analyst_l3",
+      "dimension": "K",
+      "item_id": "K_TECH",
+      "importance": 0.123789671866595,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "system_design_basics",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "data_analyst_l3",
+      "dimension": "S",
+      "item_id": "S_ANALYTICS",
+      "importance": 0.3041437453624338,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "analytics_sql_bi",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "data_analyst_l3",
+      "dimension": "S",
+      "item_id": "S_EXEC",
+      "importance": 0.2963142542793542,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "execution_delivery",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "data_analyst_l3",
+      "dimension": "S",
+      "item_id": "S_DOC",
+      "importance": 0.1975428361862361,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "documentation",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "data_analyst_l3",
+      "dimension": "S",
+      "item_id": "S_PROCESS",
+      "importance": 0.1032277460788578,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "process_standardize",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "data_analyst_l3",
+      "dimension": "S",
+      "item_id": "S_TOOL",
+      "importance": 0.09877141809311807,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "tooling",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "data_analyst_l4",
+      "dimension": "A",
+      "item_id": "A_COMMS",
+      "importance": 0.2720601860430641,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "cross_team_alignment",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "data_analyst_l4",
+      "dimension": "A",
+      "item_id": "A_STRUCT",
+      "importance": 0.2720601860430641,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "structured_thinking",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "data_analyst_l4",
+      "dimension": "A",
+      "item_id": "A_PLAN",
+      "importance": 0.1813734573620427,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "planning_roadmap",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "data_analyst_l4",
+      "dimension": "A",
+      "item_id": "A_PROB",
+      "importance": 0.1813734573620427,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "root_cause",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "data_analyst_l4",
+      "dimension": "A",
+      "item_id": "A_SYSTEM",
+      "importance": 0.09313271318978612,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "systems_thinking",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "data_analyst_l4",
+      "dimension": "CAPS",
+      "item_id": "C_AMBIG",
+      "importance": 0.7453931203931204,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "ambiguity_handling",
+      "bucket": "CAPS_DIMS"
+    },
+    {
+      "job_model_key": "data_analyst_l4",
+      "dimension": "CAPS",
+      "item_id": "C_PRIOR",
+      "importance": 0.2546068796068796,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "reprioritization",
+      "bucket": "CAPS_DIMS"
+    },
+    {
+      "job_model_key": "data_analyst_l4",
+      "dimension": "H",
+      "item_id": "H_OWN",
+      "importance": 0.3733370288248337,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "ownership",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "data_analyst_l4",
+      "dimension": "H",
+      "item_id": "H_COLLAB",
+      "importance": 0.2488913525498891,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "collaboration",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "data_analyst_l4",
+      "dimension": "H",
+      "item_id": "H_TIME",
+      "importance": 0.2488913525498891,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "time_management",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "data_analyst_l4",
+      "dimension": "H",
+      "item_id": "H_QUALITY",
+      "importance": 0.128880266075388,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "quality_mindset",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "data_analyst_l4",
+      "dimension": "K",
+      "item_id": "K_DATA",
+      "importance": 0.3810516406670253,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "data_metrics",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "data_analyst_l4",
+      "dimension": "K",
+      "item_id": "K_DOMAIN",
+      "importance": 0.2475793437331899,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "domain_knowledge",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "data_analyst_l4",
+      "dimension": "K",
+      "item_id": "K_REQ",
+      "importance": 0.2475793437331899,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "req_definition",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "data_analyst_l4",
+      "dimension": "K",
+      "item_id": "K_TECH",
+      "importance": 0.123789671866595,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "system_design_basics",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "data_analyst_l4",
+      "dimension": "S",
+      "item_id": "S_ANALYTICS",
+      "importance": 0.3041437453624338,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "analytics_sql_bi",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "data_analyst_l4",
+      "dimension": "S",
+      "item_id": "S_EXEC",
+      "importance": 0.2963142542793542,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "execution_delivery",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "data_analyst_l4",
+      "dimension": "S",
+      "item_id": "S_DOC",
+      "importance": 0.1975428361862361,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "documentation",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "data_analyst_l4",
+      "dimension": "S",
+      "item_id": "S_PROCESS",
+      "importance": 0.1032277460788578,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "process_standardize",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "data_analyst_l4",
+      "dimension": "S",
+      "item_id": "S_TOOL",
+      "importance": 0.09877141809311807,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "tooling",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "finance_manager_l4",
+      "dimension": "A",
+      "item_id": "A_COMMS",
+      "importance": 0.2307692307692307,
+      "target_value": 70,
+      "count_roles": 44,
+      "tag_key": "cross_team_alignment",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "finance_manager_l4",
+      "dimension": "A",
+      "item_id": "A_DECIDE",
+      "importance": 0.2307692307692307,
+      "target_value": 70,
+      "count_roles": 44,
+      "tag_key": "decision_making",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "finance_manager_l4",
+      "dimension": "A",
+      "item_id": "A_STRUCT",
+      "importance": 0.2307692307692307,
+      "target_value": 70,
+      "count_roles": 44,
+      "tag_key": "structured_thinking",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "finance_manager_l4",
+      "dimension": "A",
+      "item_id": "A_PLAN",
+      "importance": 0.1538461538461538,
+      "target_value": 70,
+      "count_roles": 44,
+      "tag_key": "planning_roadmap",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "finance_manager_l4",
+      "dimension": "A",
+      "item_id": "A_PROB",
+      "importance": 0.1538461538461538,
+      "target_value": 70,
+      "count_roles": 44,
+      "tag_key": "root_cause",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "finance_manager_l4",
+      "dimension": "CAPS",
+      "item_id": "C_ETHICS",
+      "importance": 0.5039880837978089,
+      "target_value": 70,
+      "count_roles": 44,
+      "tag_key": "ethics_grayzone",
+      "bucket": "CAPS_DIMS"
+    },
+    {
+      "job_model_key": "finance_manager_l4",
+      "dimension": "CAPS",
+      "item_id": "C_PRIOR",
+      "importance": 0.496011916202191,
+      "target_value": 70,
+      "count_roles": 44,
+      "tag_key": "reprioritization",
+      "bucket": "CAPS_DIMS"
+    },
+    {
+      "job_model_key": "finance_manager_l4",
+      "dimension": "H",
+      "item_id": "H_COMPLIANCE",
+      "importance": 0.2773676817739644,
+      "target_value": 70,
+      "count_roles": 44,
+      "tag_key": "compliance",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "finance_manager_l4",
+      "dimension": "H",
+      "item_id": "H_OWN",
+      "importance": 0.2683250568210059,
+      "target_value": 70,
+      "count_roles": 44,
+      "tag_key": "ownership",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "finance_manager_l4",
+      "dimension": "H",
+      "item_id": "H_COLLAB",
+      "importance": 0.1788833712140039,
+      "target_value": 70,
+      "count_roles": 44,
+      "tag_key": "collaboration",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "finance_manager_l4",
+      "dimension": "H",
+      "item_id": "H_TIME",
+      "importance": 0.1788833712140039,
+      "target_value": 70,
+      "count_roles": 44,
+      "tag_key": "time_management",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "finance_manager_l4",
+      "dimension": "H",
+      "item_id": "H_RISK",
+      "importance": 0.09654051897702177,
+      "target_value": 70,
+      "count_roles": 44,
+      "tag_key": "risk_awareness",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "finance_manager_l4",
+      "dimension": "K",
+      "item_id": "K_GOV",
+      "importance": 0.2360280659635766,
+      "target_value": 70,
+      "count_roles": 44,
+      "tag_key": "governance_audit",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "finance_manager_l4",
+      "dimension": "K",
+      "item_id": "K_FIN",
+      "importance": 0.2261466430386754,
+      "target_value": 70,
+      "count_roles": 44,
+      "tag_key": "finance_basics",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "finance_manager_l4",
+      "dimension": "K",
+      "item_id": "K_DATA",
+      "importance": 0.1548655906883491,
+      "target_value": 70,
+      "count_roles": 44,
+      "tag_key": "data_metrics",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "finance_manager_l4",
+      "dimension": "K",
+      "item_id": "K_DOMAIN",
+      "importance": 0.1507644286924503,
+      "target_value": 70,
+      "count_roles": 44,
+      "tag_key": "domain_knowledge",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "finance_manager_l4",
+      "dimension": "K",
+      "item_id": "K_REQ",
+      "importance": 0.1507644286924503,
+      "target_value": 70,
+      "count_roles": 44,
+      "tag_key": "req_definition",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "finance_manager_l4",
+      "dimension": "K",
+      "item_id": "K_RISK",
+      "importance": 0.081430842924498,
+      "target_value": 70,
+      "count_roles": 44,
+      "tag_key": "risk_management",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "finance_manager_l4",
+      "dimension": "S",
+      "item_id": "S_ANALYTICS",
+      "importance": 0.3374584352845222,
+      "target_value": 70,
+      "count_roles": 44,
+      "tag_key": "analytics_sql_bi",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "finance_manager_l4",
+      "dimension": "S",
+      "item_id": "S_EXEC",
+      "importance": 0.3288004266265135,
+      "target_value": 70,
+      "count_roles": 44,
+      "tag_key": "execution_delivery",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "finance_manager_l4",
+      "dimension": "S",
+      "item_id": "S_DOC",
+      "importance": 0.2192002844176757,
+      "target_value": 70,
+      "count_roles": 44,
+      "tag_key": "documentation",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "finance_manager_l4",
+      "dimension": "S",
+      "item_id": "S_PROCESS",
+      "importance": 0.1145408536712884,
+      "target_value": 70,
+      "count_roles": 44,
+      "tag_key": "process_standardize",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "itops_engineer_l3",
+      "dimension": "A",
+      "item_id": "A_COMMS",
+      "importance": 0.3,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "cross_team_alignment",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "itops_engineer_l3",
+      "dimension": "A",
+      "item_id": "A_STRUCT",
+      "importance": 0.3,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "structured_thinking",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "itops_engineer_l3",
+      "dimension": "A",
+      "item_id": "A_PLAN",
+      "importance": 0.2,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "planning_roadmap",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "itops_engineer_l3",
+      "dimension": "A",
+      "item_id": "A_PROB",
+      "importance": 0.2,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "root_cause",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "itops_engineer_l3",
+      "dimension": "CAPS",
+      "item_id": "C_CHANGE",
+      "importance": 1.0,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "change_management",
+      "bucket": "CAPS_DIMS"
+    },
+    {
+      "job_model_key": "itops_engineer_l3",
+      "dimension": "H",
+      "item_id": "H_QUALITY",
+      "importance": 0.2540391599896931,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "quality_mindset",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "itops_engineer_l3",
+      "dimension": "H",
+      "item_id": "H_OWN",
+      "importance": 0.2455164327169658,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "ownership",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "itops_engineer_l3",
+      "dimension": "H",
+      "item_id": "H_COLLAB",
+      "importance": 0.1636776218113105,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "collaboration",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "itops_engineer_l3",
+      "dimension": "H",
+      "item_id": "H_TIME",
+      "importance": 0.1636776218113105,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "time_management",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "itops_engineer_l3",
+      "dimension": "H",
+      "item_id": "H_RISK",
+      "importance": 0.08834540914612445,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "risk_awareness",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "itops_engineer_l3",
+      "dimension": "H",
+      "item_id": "H_COMPLIANCE",
+      "importance": 0.08474375452459539,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "compliance",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "itops_engineer_l3",
+      "dimension": "K",
+      "item_id": "K_DATA",
+      "importance": 0.223966711970651,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "data_metrics",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "itops_engineer_l3",
+      "dimension": "K",
+      "item_id": "K_DOMAIN",
+      "importance": 0.2181016093313548,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "domain_knowledge",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "itops_engineer_l3",
+      "dimension": "K",
+      "item_id": "K_REQ",
+      "importance": 0.2181016093313548,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "req_definition",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "itops_engineer_l3",
+      "dimension": "K",
+      "item_id": "K_RISK",
+      "importance": 0.1178599880817063,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "risk_management",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "itops_engineer_l3",
+      "dimension": "K",
+      "item_id": "K_SEC",
+      "importance": 0.1129192766192557,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "security_basics",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "itops_engineer_l3",
+      "dimension": "K",
+      "item_id": "K_TECH",
+      "importance": 0.1090508046656774,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "system_design_basics",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "itops_engineer_l3",
+      "dimension": "S",
+      "item_id": "S_RISKCTRL",
+      "importance": 0.2616587957497049,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "risk_control",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "itops_engineer_l3",
+      "dimension": "S",
+      "item_id": "S_PROCESS",
+      "importance": 0.2530007870916962,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "process_standardize",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "itops_engineer_l3",
+      "dimension": "S",
+      "item_id": "S_EXEC",
+      "importance": 0.2426702085792995,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "execution_delivery",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "itops_engineer_l3",
+      "dimension": "S",
+      "item_id": "S_DOC",
+      "importance": 0.1617801390528663,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "documentation",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "itops_engineer_l3",
+      "dimension": "S",
+      "item_id": "S_TOOL",
+      "importance": 0.08089006952643313,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "tooling",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "key_account_manager_l3",
+      "dimension": "A",
+      "item_id": "A_COMMS",
+      "importance": 0.2142857142857142,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "cross_team_alignment",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "key_account_manager_l3",
+      "dimension": "A",
+      "item_id": "A_STAKE",
+      "importance": 0.2142857142857142,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "stakeholder_mgmt",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "key_account_manager_l3",
+      "dimension": "A",
+      "item_id": "A_STRUCT",
+      "importance": 0.2142857142857142,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "structured_thinking",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "key_account_manager_l3",
+      "dimension": "A",
+      "item_id": "A_PLAN",
+      "importance": 0.1428571428571428,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "planning_roadmap",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "key_account_manager_l3",
+      "dimension": "A",
+      "item_id": "A_PROB",
+      "importance": 0.1428571428571428,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "root_cause",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "key_account_manager_l3",
+      "dimension": "A",
+      "item_id": "A_DECIDE",
+      "importance": 0.0714285714285714,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "decision_making",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "key_account_manager_l3",
+      "dimension": "CAPS",
+      "item_id": "C_CONFLICT",
+      "importance": 0.5958041958041957,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "conflict_handling",
+      "bucket": "CAPS_DIMS"
+    },
+    {
+      "job_model_key": "key_account_manager_l3",
+      "dimension": "CAPS",
+      "item_id": "C_STRESS",
+      "importance": 0.2055944055944056,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "stress_resilience",
+      "bucket": "CAPS_DIMS"
+    },
+    {
+      "job_model_key": "key_account_manager_l3",
+      "dimension": "CAPS",
+      "item_id": "C_CUSTOMER",
+      "importance": 0.1986013986013986,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "customer_incident",
+      "bucket": "CAPS_DIMS"
+    },
+    {
+      "job_model_key": "key_account_manager_l3",
+      "dimension": "H",
+      "item_id": "H_OWN",
+      "importance": 0.375,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "ownership",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "key_account_manager_l3",
+      "dimension": "H",
+      "item_id": "H_COLLAB",
+      "importance": 0.25,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "collaboration",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "key_account_manager_l3",
+      "dimension": "H",
+      "item_id": "H_TIME",
+      "importance": 0.25,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "time_management",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "key_account_manager_l3",
+      "dimension": "H",
+      "item_id": "H_FEEDBACK",
+      "importance": 0.125,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "feedback_iteration",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "key_account_manager_l3",
+      "dimension": "K",
+      "item_id": "K_DATA",
+      "importance": 0.3391053391053391,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "data_metrics",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "key_account_manager_l3",
+      "dimension": "K",
+      "item_id": "K_DOMAIN",
+      "importance": 0.3304473304473304,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "domain_knowledge",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "key_account_manager_l3",
+      "dimension": "K",
+      "item_id": "K_REQ",
+      "importance": 0.3304473304473304,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "req_definition",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "key_account_manager_l3",
+      "dimension": "S",
+      "item_id": "S_EXEC",
+      "importance": 0.3343605546995377,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "execution_delivery",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "key_account_manager_l3",
+      "dimension": "S",
+      "item_id": "S_CUSTOMER",
+      "importance": 0.3312788906009245,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "customer_solution",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "key_account_manager_l3",
+      "dimension": "S",
+      "item_id": "S_DOC",
+      "importance": 0.2229070364663585,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "documentation",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "key_account_manager_l3",
+      "dimension": "S",
+      "item_id": "S_TOOL",
+      "importance": 0.1114535182331792,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "tooling",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "legal_manager_l4",
+      "dimension": "A",
+      "item_id": "A_COMMS",
+      "importance": 0.2142857142857142,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "cross_team_alignment",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "legal_manager_l4",
+      "dimension": "A",
+      "item_id": "A_DECIDE",
+      "importance": 0.2142857142857142,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "decision_making",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "legal_manager_l4",
+      "dimension": "A",
+      "item_id": "A_STRUCT",
+      "importance": 0.2142857142857142,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "structured_thinking",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "legal_manager_l4",
+      "dimension": "A",
+      "item_id": "A_PLAN",
+      "importance": 0.1428571428571428,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "planning_roadmap",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "legal_manager_l4",
+      "dimension": "A",
+      "item_id": "A_PROB",
+      "importance": 0.1428571428571428,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "root_cause",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "legal_manager_l4",
+      "dimension": "A",
+      "item_id": "A_STAKE",
+      "importance": 0.0714285714285714,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "stakeholder_mgmt",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "legal_manager_l4",
+      "dimension": "CAPS",
+      "item_id": "C_ETHICS",
+      "importance": 0.5103305785123967,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "ethics_grayzone",
+      "bucket": "CAPS_DIMS"
+    },
+    {
+      "job_model_key": "legal_manager_l4",
+      "dimension": "CAPS",
+      "item_id": "C_CONFLICT",
+      "importance": 0.4896694214876032,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "conflict_handling",
+      "bucket": "CAPS_DIMS"
+    },
+    {
+      "job_model_key": "legal_manager_l4",
+      "dimension": "H",
+      "item_id": "H_COMPLIANCE",
+      "importance": 0.2773676817739644,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "compliance",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "legal_manager_l4",
+      "dimension": "H",
+      "item_id": "H_OWN",
+      "importance": 0.2683250568210059,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "ownership",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "legal_manager_l4",
+      "dimension": "H",
+      "item_id": "H_COLLAB",
+      "importance": 0.1788833712140039,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "collaboration",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "legal_manager_l4",
+      "dimension": "H",
+      "item_id": "H_TIME",
+      "importance": 0.1788833712140039,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "time_management",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "legal_manager_l4",
+      "dimension": "H",
+      "item_id": "H_RISK",
+      "importance": 0.09654051897702177,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "risk_awareness",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "legal_manager_l4",
+      "dimension": "K",
+      "item_id": "K_GOV",
+      "importance": 0.3049175362996037,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "governance_audit",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "legal_manager_l4",
+      "dimension": "K",
+      "item_id": "K_DATA",
+      "importance": 0.2001565243141485,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "data_metrics",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "legal_manager_l4",
+      "dimension": "K",
+      "item_id": "K_DOMAIN",
+      "importance": 0.1948608491155607,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "domain_knowledge",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "legal_manager_l4",
+      "dimension": "K",
+      "item_id": "K_REQ",
+      "importance": 0.1948608491155607,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "req_definition",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "legal_manager_l4",
+      "dimension": "K",
+      "item_id": "K_RISK",
+      "importance": 0.1052042411551264,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "risk_management",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "legal_manager_l4",
+      "dimension": "S",
+      "item_id": "S_DOC",
+      "importance": 0.4258658008658008,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "documentation",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "legal_manager_l4",
+      "dimension": "S",
+      "item_id": "S_EXEC",
+      "importance": 0.4258658008658008,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "execution_delivery",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "legal_manager_l4",
+      "dimension": "S",
+      "item_id": "S_PROCESS",
+      "importance": 0.1482683982683982,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "process_standardize",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "marketing_director_l5",
+      "dimension": "A",
+      "item_id": "A_SYSTEM",
+      "importance": 0.2187345526445872,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "systems_thinking",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "marketing_director_l5",
+      "dimension": "A",
+      "item_id": "A_COMMS",
+      "importance": 0.2130723947332943,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "cross_team_alignment",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "marketing_director_l5",
+      "dimension": "A",
+      "item_id": "A_STRUCT",
+      "importance": 0.2130723947332943,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "structured_thinking",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "marketing_director_l5",
+      "dimension": "A",
+      "item_id": "A_PLAN",
+      "importance": 0.1420482631555295,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "planning_roadmap",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "marketing_director_l5",
+      "dimension": "A",
+      "item_id": "A_PROB",
+      "importance": 0.1420482631555295,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "root_cause",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "marketing_director_l5",
+      "dimension": "A",
+      "item_id": "A_DECIDE",
+      "importance": 0.07102413157776476,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "decision_making",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "marketing_director_l5",
+      "dimension": "CAPS",
+      "item_id": "C_AMBIG",
+      "importance": 0.7453931203931204,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "ambiguity_handling",
+      "bucket": "CAPS_DIMS"
+    },
+    {
+      "job_model_key": "marketing_director_l5",
+      "dimension": "CAPS",
+      "item_id": "C_PRIOR",
+      "importance": 0.2546068796068796,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "reprioritization",
+      "bucket": "CAPS_DIMS"
+    },
+    {
+      "job_model_key": "marketing_director_l5",
+      "dimension": "H",
+      "item_id": "H_OWN",
+      "importance": 0.375,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "ownership",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "marketing_director_l5",
+      "dimension": "H",
+      "item_id": "H_COLLAB",
+      "importance": 0.25,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "collaboration",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "marketing_director_l5",
+      "dimension": "H",
+      "item_id": "H_TIME",
+      "importance": 0.25,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "time_management",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "marketing_director_l5",
+      "dimension": "H",
+      "item_id": "H_FEEDBACK",
+      "importance": 0.125,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "feedback_iteration",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "marketing_director_l5",
+      "dimension": "K",
+      "item_id": "K_DATA",
+      "importance": 0.4348470321624683,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "data_metrics",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "marketing_director_l5",
+      "dimension": "K",
+      "item_id": "K_DOMAIN",
+      "importance": 0.2825764839187658,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "domain_knowledge",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "marketing_director_l5",
+      "dimension": "K",
+      "item_id": "K_REQ",
+      "importance": 0.2825764839187658,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "req_definition",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "marketing_director_l5",
+      "dimension": "S",
+      "item_id": "S_ANALYTICS",
+      "importance": 0.3391053391053391,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "analytics_sql_bi",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "marketing_director_l5",
+      "dimension": "S",
+      "item_id": "S_EXEC",
+      "importance": 0.3304473304473304,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "execution_delivery",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "marketing_director_l5",
+      "dimension": "S",
+      "item_id": "S_DOC",
+      "importance": 0.2202982202982203,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "documentation",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "marketing_director_l5",
+      "dimension": "S",
+      "item_id": "S_TOOL",
+      "importance": 0.1101491101491101,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "tooling",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "product_manager_l4",
+      "dimension": "A",
+      "item_id": "A_COMMS",
+      "importance": 0.1875,
+      "target_value": 82,
+      "count_roles": 21,
+      "tag_key": "cross_team_alignment",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "product_manager_l4",
+      "dimension": "A",
+      "item_id": "A_DECIDE",
+      "importance": 0.1875,
+      "target_value": 82,
+      "count_roles": 21,
+      "tag_key": "decision_making",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "product_manager_l4",
+      "dimension": "A",
+      "item_id": "A_STAKE",
+      "importance": 0.1875,
+      "target_value": 82,
+      "count_roles": 21,
+      "tag_key": "stakeholder_mgmt",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "product_manager_l4",
+      "dimension": "A",
+      "item_id": "A_STRUCT",
+      "importance": 0.1875,
+      "target_value": 82,
+      "count_roles": 21,
+      "tag_key": "structured_thinking",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "product_manager_l4",
+      "dimension": "A",
+      "item_id": "A_PLAN",
+      "importance": 0.125,
+      "target_value": 82,
+      "count_roles": 21,
+      "tag_key": "planning_roadmap",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "product_manager_l4",
+      "dimension": "A",
+      "item_id": "A_PROB",
+      "importance": 0.125,
+      "target_value": 82,
+      "count_roles": 21,
+      "tag_key": "root_cause",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "product_manager_l4",
+      "dimension": "CAPS",
+      "item_id": "C_CHANGE",
+      "importance": 0.7540736284843147,
+      "target_value": 82,
+      "count_roles": 21,
+      "tag_key": "change_management",
+      "bucket": "CAPS_DIMS"
+    },
+    {
+      "job_model_key": "product_manager_l4",
+      "dimension": "CAPS",
+      "item_id": "C_AMBIG",
+      "importance": 0.2459263715156852,
+      "target_value": 82,
+      "count_roles": 21,
+      "tag_key": "ambiguity_handling",
+      "bucket": "CAPS_DIMS"
+    },
+    {
+      "job_model_key": "product_manager_l4",
+      "dimension": "H",
+      "item_id": "H_RISK",
+      "importance": 0.2863063295558912,
+      "target_value": 82,
+      "count_roles": 21,
+      "tag_key": "risk_awareness",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "product_manager_l4",
+      "dimension": "H",
+      "item_id": "H_OWN",
+      "importance": 0.2667271361017708,
+      "target_value": 82,
+      "count_roles": 21,
+      "tag_key": "ownership",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "product_manager_l4",
+      "dimension": "H",
+      "item_id": "H_COLLAB",
+      "importance": 0.1778180907345139,
+      "target_value": 82,
+      "count_roles": 21,
+      "tag_key": "collaboration",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "product_manager_l4",
+      "dimension": "H",
+      "item_id": "H_TIME",
+      "importance": 0.1778180907345139,
+      "target_value": 82,
+      "count_roles": 21,
+      "tag_key": "time_management",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "product_manager_l4",
+      "dimension": "H",
+      "item_id": "H_QUALITY",
+      "importance": 0.09133035287331019,
+      "target_value": 82,
+      "count_roles": 21,
+      "tag_key": "quality_mindset",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "product_manager_l4",
+      "dimension": "K",
+      "item_id": "K_DATA",
+      "importance": 0.2537117109553195,
+      "target_value": 82,
+      "count_roles": 21,
+      "tag_key": "data_metrics",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "product_manager_l4",
+      "dimension": "K",
+      "item_id": "K_DOMAIN",
+      "importance": 0.2468270293718428,
+      "target_value": 82,
+      "count_roles": 21,
+      "tag_key": "domain_knowledge",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "product_manager_l4",
+      "dimension": "K",
+      "item_id": "K_REQ",
+      "importance": 0.2468270293718428,
+      "target_value": 82,
+      "count_roles": 21,
+      "tag_key": "req_definition",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "product_manager_l4",
+      "dimension": "K",
+      "item_id": "K_GOV",
+      "importance": 0.1292207156150735,
+      "target_value": 82,
+      "count_roles": 21,
+      "tag_key": "governance_audit",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "product_manager_l4",
+      "dimension": "K",
+      "item_id": "K_TECH",
+      "importance": 0.1234135146859214,
+      "target_value": 82,
+      "count_roles": 21,
+      "tag_key": "system_design_basics",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "product_manager_l4",
+      "dimension": "S",
+      "item_id": "S_EXEC",
+      "importance": 0.4257369614512471,
+      "target_value": 82,
+      "count_roles": 21,
+      "tag_key": "execution_delivery",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "product_manager_l4",
+      "dimension": "S",
+      "item_id": "S_DOC",
+      "importance": 0.2838246409674981,
+      "target_value": 82,
+      "count_roles": 21,
+      "tag_key": "documentation",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "product_manager_l4",
+      "dimension": "S",
+      "item_id": "S_PROCESS",
+      "importance": 0.1485260770975056,
+      "target_value": 82,
+      "count_roles": 21,
+      "tag_key": "process_standardize",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "product_manager_l4",
+      "dimension": "S",
+      "item_id": "S_TOOL",
+      "importance": 0.141912320483749,
+      "target_value": 82,
+      "count_roles": 21,
+      "tag_key": "tooling",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "project_manager_l4",
+      "dimension": "A",
+      "item_id": "A_COMMS",
+      "importance": 0.1875,
+      "target_value": 82,
+      "count_roles": 1,
+      "tag_key": "cross_team_alignment",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "project_manager_l4",
+      "dimension": "A",
+      "item_id": "A_DECIDE",
+      "importance": 0.1875,
+      "target_value": 82,
+      "count_roles": 1,
+      "tag_key": "decision_making",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "project_manager_l4",
+      "dimension": "A",
+      "item_id": "A_STAKE",
+      "importance": 0.1875,
+      "target_value": 82,
+      "count_roles": 1,
+      "tag_key": "stakeholder_mgmt",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "project_manager_l4",
+      "dimension": "A",
+      "item_id": "A_STRUCT",
+      "importance": 0.1875,
+      "target_value": 82,
+      "count_roles": 1,
+      "tag_key": "structured_thinking",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "project_manager_l4",
+      "dimension": "A",
+      "item_id": "A_PLAN",
+      "importance": 0.125,
+      "target_value": 82,
+      "count_roles": 1,
+      "tag_key": "planning_roadmap",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "project_manager_l4",
+      "dimension": "A",
+      "item_id": "A_PROB",
+      "importance": 0.125,
+      "target_value": 82,
+      "count_roles": 1,
+      "tag_key": "root_cause",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "project_manager_l4",
+      "dimension": "CAPS",
+      "item_id": "C_CHANGE",
+      "importance": 0.782608695652174,
+      "target_value": 82,
+      "count_roles": 1,
+      "tag_key": "change_management",
+      "bucket": "CAPS_DIMS"
+    },
+    {
+      "job_model_key": "project_manager_l4",
+      "dimension": "CAPS",
+      "item_id": "C_AMBIG",
+      "importance": 0.2173913043478261,
+      "target_value": 82,
+      "count_roles": 1,
+      "tag_key": "ambiguity_handling",
+      "bucket": "CAPS_DIMS"
+    },
+    {
+      "job_model_key": "project_manager_l4",
+      "dimension": "H",
+      "item_id": "H_RISK",
+      "importance": 0.3050847457627119,
+      "target_value": 82,
+      "count_roles": 1,
+      "tag_key": "risk_awareness",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "project_manager_l4",
+      "dimension": "H",
+      "item_id": "H_OWN",
+      "importance": 0.2542372881355932,
+      "target_value": 82,
+      "count_roles": 1,
+      "tag_key": "ownership",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "project_manager_l4",
+      "dimension": "H",
+      "item_id": "H_COLLAB",
+      "importance": 0.1694915254237288,
+      "target_value": 82,
+      "count_roles": 1,
+      "tag_key": "collaboration",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "project_manager_l4",
+      "dimension": "H",
+      "item_id": "H_TIME",
+      "importance": 0.1694915254237288,
+      "target_value": 82,
+      "count_roles": 1,
+      "tag_key": "time_management",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "project_manager_l4",
+      "dimension": "H",
+      "item_id": "H_QUALITY",
+      "importance": 0.1016949152542373,
+      "target_value": 82,
+      "count_roles": 1,
+      "tag_key": "quality_mindset",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "project_manager_l4",
+      "dimension": "K",
+      "item_id": "K_DATA",
+      "importance": 0.25,
+      "target_value": 82,
+      "count_roles": 1,
+      "tag_key": "data_metrics",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "project_manager_l4",
+      "dimension": "K",
+      "item_id": "K_DOMAIN",
+      "importance": 0.25,
+      "target_value": 82,
+      "count_roles": 1,
+      "tag_key": "domain_knowledge",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "project_manager_l4",
+      "dimension": "K",
+      "item_id": "K_REQ",
+      "importance": 0.25,
+      "target_value": 82,
+      "count_roles": 1,
+      "tag_key": "req_definition",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "project_manager_l4",
+      "dimension": "K",
+      "item_id": "K_GOV",
+      "importance": 0.125,
+      "target_value": 82,
+      "count_roles": 1,
+      "tag_key": "governance_audit",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "project_manager_l4",
+      "dimension": "K",
+      "item_id": "K_TECH",
+      "importance": 0.125,
+      "target_value": 82,
+      "count_roles": 1,
+      "tag_key": "system_design_basics",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "project_manager_l4",
+      "dimension": "S",
+      "item_id": "S_EXEC",
+      "importance": 0.4285714285714285,
+      "target_value": 82,
+      "count_roles": 1,
+      "tag_key": "execution_delivery",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "project_manager_l4",
+      "dimension": "S",
+      "item_id": "S_DOC",
+      "importance": 0.2857142857142857,
+      "target_value": 82,
+      "count_roles": 1,
+      "tag_key": "documentation",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "project_manager_l4",
+      "dimension": "S",
+      "item_id": "S_PROCESS",
+      "importance": 0.1428571428571428,
+      "target_value": 82,
+      "count_roles": 1,
+      "tag_key": "process_standardize",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "project_manager_l4",
+      "dimension": "S",
+      "item_id": "S_TOOL",
+      "importance": 0.1428571428571428,
+      "target_value": 82,
+      "count_roles": 1,
+      "tag_key": "tooling",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "risk_specialist_l3",
+      "dimension": "A",
+      "item_id": "A_COMMS",
+      "importance": 0.2494388327721661,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "cross_team_alignment",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "risk_specialist_l3",
+      "dimension": "A",
+      "item_id": "A_STRUCT",
+      "importance": 0.2494388327721661,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "structured_thinking",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "risk_specialist_l3",
+      "dimension": "A",
+      "item_id": "A_PLAN",
+      "importance": 0.166292555181444,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "planning_roadmap",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "risk_specialist_l3",
+      "dimension": "A",
+      "item_id": "A_PROB",
+      "importance": 0.166292555181444,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "root_cause",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "risk_specialist_l3",
+      "dimension": "A",
+      "item_id": "A_SYSTEM",
+      "importance": 0.08539094650205757,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "systems_thinking",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "risk_specialist_l3",
+      "dimension": "A",
+      "item_id": "A_DECIDE",
+      "importance": 0.083146277590722,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "decision_making",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "risk_specialist_l3",
+      "dimension": "CAPS",
+      "item_id": "C_ETHICS",
+      "importance": 0.5020661157024793,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "ethics_grayzone",
+      "bucket": "CAPS_DIMS"
+    },
+    {
+      "job_model_key": "risk_specialist_l3",
+      "dimension": "CAPS",
+      "item_id": "C_STRESS",
+      "importance": 0.4979338842975206,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "stress_resilience",
+      "bucket": "CAPS_DIMS"
+    },
+    {
+      "job_model_key": "risk_specialist_l3",
+      "dimension": "H",
+      "item_id": "H_RISK",
+      "importance": 0.3162092624356775,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "risk_awareness",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "risk_specialist_l3",
+      "dimension": "H",
+      "item_id": "H_OWN",
+      "importance": 0.2930531732418525,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "ownership",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "risk_specialist_l3",
+      "dimension": "H",
+      "item_id": "H_COLLAB",
+      "importance": 0.195368782161235,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "collaboration",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "risk_specialist_l3",
+      "dimension": "H",
+      "item_id": "H_TIME",
+      "importance": 0.195368782161235,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "time_management",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "risk_specialist_l3",
+      "dimension": "K",
+      "item_id": "K_RISK",
+      "importance": 0.3131911716542601,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "risk_management",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "risk_specialist_l3",
+      "dimension": "K",
+      "item_id": "K_DATA",
+      "importance": 0.1988112177524158,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "data_metrics",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "risk_specialist_l3",
+      "dimension": "K",
+      "item_id": "K_DOMAIN",
+      "importance": 0.1935155425538279,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "domain_knowledge",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "risk_specialist_l3",
+      "dimension": "K",
+      "item_id": "K_REQ",
+      "importance": 0.1935155425538279,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "req_definition",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "risk_specialist_l3",
+      "dimension": "K",
+      "item_id": "K_GOV",
+      "importance": 0.1009665254856682,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "governance_audit",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "risk_specialist_l3",
+      "dimension": "S",
+      "item_id": "S_RISKCTRL",
+      "importance": 0.2846474405393157,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "risk_control",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "risk_specialist_l3",
+      "dimension": "S",
+      "item_id": "S_PROCESS",
+      "importance": 0.2752430518245822,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "process_standardize",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "risk_specialist_l3",
+      "dimension": "S",
+      "item_id": "S_EXEC",
+      "importance": 0.2640657045816612,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "execution_delivery",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "risk_specialist_l3",
+      "dimension": "S",
+      "item_id": "S_DOC",
+      "importance": 0.1760438030544408,
+      "target_value": 75,
+      "count_roles": 22,
+      "tag_key": "documentation",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "security_manager_l4",
+      "dimension": "A",
+      "item_id": "A_COMMS",
+      "importance": 0.2720601860430641,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "cross_team_alignment",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "security_manager_l4",
+      "dimension": "A",
+      "item_id": "A_STRUCT",
+      "importance": 0.2720601860430641,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "structured_thinking",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "security_manager_l4",
+      "dimension": "A",
+      "item_id": "A_PLAN",
+      "importance": 0.1813734573620427,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "planning_roadmap",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "security_manager_l4",
+      "dimension": "A",
+      "item_id": "A_PROB",
+      "importance": 0.1813734573620427,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "root_cause",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "security_manager_l4",
+      "dimension": "A",
+      "item_id": "A_SYSTEM",
+      "importance": 0.09313271318978612,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "systems_thinking",
+      "bucket": "A_TAGS"
+    },
+    {
+      "job_model_key": "security_manager_l4",
+      "dimension": "CAPS",
+      "item_id": "C_STRESS",
+      "importance": 1.0,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "stress_resilience",
+      "bucket": "CAPS_DIMS"
+    },
+    {
+      "job_model_key": "security_manager_l4",
+      "dimension": "H",
+      "item_id": "H_COMPLIANCE",
+      "importance": 0.2773676817739644,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "compliance",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "security_manager_l4",
+      "dimension": "H",
+      "item_id": "H_OWN",
+      "importance": 0.2683250568210059,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "ownership",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "security_manager_l4",
+      "dimension": "H",
+      "item_id": "H_COLLAB",
+      "importance": 0.1788833712140039,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "collaboration",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "security_manager_l4",
+      "dimension": "H",
+      "item_id": "H_TIME",
+      "importance": 0.1788833712140039,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "time_management",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "security_manager_l4",
+      "dimension": "H",
+      "item_id": "H_RISK",
+      "importance": 0.09654051897702175,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "risk_awareness",
+      "bucket": "H_DIMS"
+    },
+    {
+      "job_model_key": "security_manager_l4",
+      "dimension": "K",
+      "item_id": "K_SEC",
+      "importance": 0.2761871388425856,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "security_basics",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "security_manager_l4",
+      "dimension": "K",
+      "item_id": "K_DATA",
+      "importance": 0.1827884624068678,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "data_metrics",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "security_manager_l4",
+      "dimension": "K",
+      "item_id": "K_DOMAIN",
+      "importance": 0.1779614310311639,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "domain_knowledge",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "security_manager_l4",
+      "dimension": "K",
+      "item_id": "K_REQ",
+      "importance": 0.1779614310311639,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "req_definition",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "security_manager_l4",
+      "dimension": "K",
+      "item_id": "K_RISK",
+      "importance": 0.09612082117263675,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "risk_management",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "security_manager_l4",
+      "dimension": "K",
+      "item_id": "K_TECH",
+      "importance": 0.08898071551558193,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "system_design_basics",
+      "bucket": "K_TAGS"
+    },
+    {
+      "job_model_key": "security_manager_l4",
+      "dimension": "S",
+      "item_id": "S_RISKCTRL",
+      "importance": 0.3147798742138365,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "risk_control",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "security_manager_l4",
+      "dimension": "S",
+      "item_id": "S_EXEC",
+      "importance": 0.2918620163903183,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "execution_delivery",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "security_manager_l4",
+      "dimension": "S",
+      "item_id": "S_DOC",
+      "importance": 0.1945746775935455,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "documentation",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "security_manager_l4",
+      "dimension": "S",
+      "item_id": "S_PROCESS",
+      "importance": 0.101496093005527,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "process_standardize",
+      "bucket": "S_TAGS"
+    },
+    {
+      "job_model_key": "security_manager_l4",
+      "dimension": "S",
+      "item_id": "S_TOOL",
+      "importance": 0.09728733879677276,
+      "target_value": 65,
+      "count_roles": 22,
+      "tag_key": "tooling",
+      "bucket": "S_TAGS"
+    }
+  ]
+}

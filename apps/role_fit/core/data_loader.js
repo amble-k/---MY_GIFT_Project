@@ -213,3 +213,27 @@ export async function loadStandardRoleIndex(url = DEFAULT_STANDARD_ROLE_INDEX_UR
     throw e;
   }
 }
+
+// ---- RoleFit Step6/7 SSOT packs (v0.2.1) ----
+const DEFAULT_SSOT_TAG_ITEM_TAXONOMY_URL = "/apps/role_fit/data/json/role_fit_ssot_tag_item_taxonomy_v0_2_1.json";
+const DEFAULT_ROLECODE_TO_JOBMODELKEY_MAP_URL = "/apps/role_fit/data/json/role_fit_rolecode_to_jobmodelkey_mapping_v0_2_1.json";
+const DEFAULT_EVIDENCE_RULES_ITEMID_URL = "/apps/role_fit/data/json/role_fit_evidence_rules_itemid_v0_2_1.json";
+const DEFAULT_REQUIRED_TAGS_OUTPUT_URL = "/apps/role_fit/data/json/role_fit_required_tags_output_v0_2_1.json";
+const DEFAULT_REQUIRED_ITEMS_AUDIT_URL = "/apps/role_fit/data/json/role_fit_required_items_audit_v0_2_1.json";
+
+export async function loadSsotTagItemTaxonomy(url = DEFAULT_SSOT_TAG_ITEM_TAXONOMY_URL){
+  return fetchJson(url);
+}
+export async function loadRoleCodeToJobModelKeyMap(url = DEFAULT_ROLECODE_TO_JOBMODELKEY_MAP_URL){
+  return fetchJson(url);
+}
+export async function loadEvidenceRulesItemId(url = DEFAULT_EVIDENCE_RULES_ITEMID_URL){
+  return fetchJson(url);
+}
+export async function loadRequiredTagsOutput(url = DEFAULT_REQUIRED_TAGS_OUTPUT_URL){
+  return fetchJson(url);
+}
+export async function loadRequiredItemsAudit(url = DEFAULT_REQUIRED_ITEMS_AUDIT_URL){
+  return fetchJson(url);
+}
+
